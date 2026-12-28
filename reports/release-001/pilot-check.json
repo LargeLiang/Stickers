@@ -1,0 +1,38 @@
+{
+  "checked": "2026-12-28T17:14:26Z",
+  "releaseId": "review-01-pilot",
+  "manifestSha256": "c19bc18894f09e5668552b6564badc38088f19cbf613cf6d16e32ef0da09394f",
+  "units": 2,
+  "assets": 201,
+  "uniqueContent": 201,
+  "formats": {
+    "ZIP": 4,
+    "HTML": 2,
+    "PNG": 195
+  },
+  "mappingRows": 255,
+  "printCoverage": {
+    "faze": 44,
+    "blue": 136
+  },
+  "imageCount": 195,
+  "bytes": 998096670,
+  "entries": 190,
+  "recovered": 136,
+  "rejectedTests": [
+    "path=../unsafe.png",
+    "path=C:/unsafe.png",
+    "path=A.png",
+    "path=con.png",
+    "id=bad_id",
+    "id=conflict",
+    "path=conflict",
+    "link=conflict"
+  ],
+  "issues": [],
+  "duplicates": 0,
+  "missingReferences": 0,
+  "unmapped": 0,
+  "unexplained": 0,
+  "conflicts": 0
+}

@@ -1,0 +1,3082 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "collections-gold",
+  "groupIds": [
+    "gold"
+  ],
+  "nameZh": "金色印花选集",
+  "aliases": [
+    "Gold"
+  ],
+  "assets": [
+    {
+      "id": "collections-gold-packages-gold-cologne",
+      "path": "packages/gold-cologne.zip",
+      "nameZh": "科隆2026-21张金色印花.zip",
+      "origin": {
+        "file": "金色印花/科隆2026-21张金色印花.zip",
+        "sha256": "7a0aa66c4fb11d2bea9efe18e5435606b7eb739149541e06e91f9a82ad9d9298"
+      },
+      "entries": [
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-l4rge-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-01-L4rGE-金色.png",
+          "bytes": 6157597,
+          "crc32": "7188277c",
+          "sha256": "163deedf5ec8ecb315843c6c31be529ec81ee9fa7f0832ca07bdc4ab341fcff9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-l4rge-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-c-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-02-3kcat-金色.png",
+          "bytes": 6122732,
+          "crc32": "6668f45a",
+          "sha256": "c4bd75710b32eddd512fe5b25111515a62e7973848e716abc7ca8c46a93c1695",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-c-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-d-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-03-签名 D-金色.png",
+          "bytes": 6167819,
+          "crc32": "e746e453",
+          "sha256": "842620b17a1b44a8536a39e9bdd7db2f3dd262dc6db7bec6f14fff3442084166",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-d-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-e-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-04-Reverser-金色.png",
+          "bytes": 6111572,
+          "crc32": "befba89b",
+          "sha256": "ec1a25ccce1156c834d64bf44e9f7722e52cc1d57b03bf37c5c43ba002035a0b",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-e-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-original-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-05-三千猫-金色.png",
+          "bytes": 6128089,
+          "crc32": "6fe399e9",
+          "sha256": "f2e9cfbf4fe983d848587d796eca519b671691baed0ff70e5bc40fbb57e71ea9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-original-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-a-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-06-签名 A-金色.png",
+          "bytes": 6145743,
+          "crc32": "843f7eb8",
+          "sha256": "726738deab2ae7da166449b4dd167bc566591f40983522e8b2a81d4f1adafb43",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-a-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-b-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-07-签名 B-金色.png",
+          "bytes": 6077290,
+          "crc32": "ec85e9ad",
+          "sha256": "a49aa437d73958f6bd9b392a0252bf8188b56a16af0dc613dc60c913a64f11d9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-b-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/falcons-signature-f-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-08-feng-金色.png",
+          "bytes": 6152473,
+          "crc32": "2ac27414",
+          "sha256": "33f3bb013ae0bef2be022df80b4598b8d786d5f99a1535aac84f827b0d300090",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-falcons-signature-f-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/falcons-signature-g-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-09-apostata-金色.png",
+          "bytes": 6106300,
+          "crc32": "0e767954",
+          "sha256": "d7700efe0fd5ef60ef00db91ef01828e67cb46441683a743ac90d109f509cdc9",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-falcons-signature-g-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/falcons-signature-h-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-10-签名 H-金色.png",
+          "bytes": 6175634,
+          "crc32": "3f78f0a2",
+          "sha256": "b005292a739830154eae609b510c9b5cca0e9a7eae1d06cf9a66c57fbdac6a81",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-falcons-signature-h-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-l4rge-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-01-L4rGE-金色.png",
+          "bytes": 6022671,
+          "crc32": "60f28d44",
+          "sha256": "790aedf2409694fdaec3a00701bdff5687ef03d3fd8fa1203a66ae1c0bdcbe86",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-l4rge-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-c-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-02-3kcat-金色.png",
+          "bytes": 6006190,
+          "crc32": "bd23bf74",
+          "sha256": "8fe7362e624a9e0e16951e1c29a59a212ad8808344f00cbeac78bc9853513c06",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-c-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-d-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-03-签名 D-金色.png",
+          "bytes": 6073992,
+          "crc32": "c584c9ba",
+          "sha256": "f47c80ec1b5266fee90453f2b35c0f6630216dc34a73c8251a764b3be141cd13",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-d-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-e-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-04-Reverser-金色.png",
+          "bytes": 6040815,
+          "crc32": "44ec37a5",
+          "sha256": "2784919ea1bfe541934cd2589c8e7b6990862408e1fdf978bdaefafdf5d7f15a",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-e-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-original-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-05-三千猫-金色.png",
+          "bytes": 6003863,
+          "crc32": "ae597450",
+          "sha256": "53adac4d5f052502caeb14a409f465d0f913b4431f8abffa755b23475cbc24cc",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-original-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-a-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-06-签名 A-金色.png",
+          "bytes": 6015387,
+          "crc32": "9afd4cb2",
+          "sha256": "e9243aa664d87d8e972f9409324fc58c49c5ae28357d092ca856202ef4503e32",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-a-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-b-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-07-签名 B-金色.png",
+          "bytes": 5968180,
+          "crc32": "1b4fe1e2",
+          "sha256": "bcf6e4c51956869aaf57c5efe81f5f37267c1a853b2377b43232b0860d337bc8",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-b-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-f-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-08-feng-金色.png",
+          "bytes": 6038610,
+          "crc32": "aaa28604",
+          "sha256": "0e5ce0281400508b8a8d1c15a409be5e9c85c58cdf88f616d777eab2ef5d301c",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-f-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-g-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-09-apostata-金色.png",
+          "bytes": 5984649,
+          "crc32": "57d15072",
+          "sha256": "c2d6d926d87a47baae3d8702ec3d9bfad924e68836d4a6de2df20cbf0be231e6",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-g-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-h-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-10-签名 H-金色.png",
+          "bytes": 6100899,
+          "crc32": "44a5d91d",
+          "sha256": "028b85f18c2f419fc414ecd8471f9e36fa1d902c55b392fc390b182f0a6830b0",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-h-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-team-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-战队-金色.png",
+          "bytes": 6321054,
+          "crc32": "48768f7e",
+          "sha256": "4698977bffa02396b14eacc7fe991834e08d019a65bccb57c2167e136a746d81",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-team-gold"
+        }
+      ],
+      "bytes": 127925573,
+      "sha256": "4a6096b2bee4a99cc2f2963266f3a1768421b4eb4ea4373140ac7f4fa33631f7",
+      "role": "package",
+      "expected": 21
+    },
+    {
+      "id": "collections-gold-previews-lighting",
+      "path": "previews/lighting.png",
+      "nameZh": "科隆2026-金色光照对照.png",
+      "role": "preview-lighting",
+      "origin": {
+        "file": "金色印花/科隆2026-金色光照对照.png"
+      },
+      "bytes": 4418902,
+      "sha256": "a410fba8f6617205441256790f8f0fc4569b1589ce8e23102634ebef572b9d1e",
+      "width": 2086,
+      "height": 1995
+    },
+    {
+      "id": "collections-gold-packages-gold-collection",
+      "path": "packages/gold-collection.zip",
+      "nameZh": "金色印花-116张合集.zip",
+      "origin": {
+        "file": "金色印花/金色印花-116张合集.zip",
+        "sha256": "f39804340716274278a5429e7899a96e6c29ea3c7b4f042d67ddf11ea5662441"
+      },
+      "entries": [
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-l4rge-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-01-L4rGE-金色.png",
+          "bytes": 6157597,
+          "crc32": "7188277c",
+          "sha256": "163deedf5ec8ecb315843c6c31be529ec81ee9fa7f0832ca07bdc4ab341fcff9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-l4rge-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-c-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-02-3kcat-金色.png",
+          "bytes": 6122732,
+          "crc32": "6668f45a",
+          "sha256": "c4bd75710b32eddd512fe5b25111515a62e7973848e716abc7ca8c46a93c1695",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-c-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-d-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-03-签名 D-金色.png",
+          "bytes": 6167819,
+          "crc32": "e746e453",
+          "sha256": "842620b17a1b44a8536a39e9bdd7db2f3dd262dc6db7bec6f14fff3442084166",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-d-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-e-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-04-Reverser-金色.png",
+          "bytes": 6111572,
+          "crc32": "befba89b",
+          "sha256": "ec1a25ccce1156c834d64bf44e9f7722e52cc1d57b03bf37c5c43ba002035a0b",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-e-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-original-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-05-三千猫-金色.png",
+          "bytes": 6128089,
+          "crc32": "6fe399e9",
+          "sha256": "f2e9cfbf4fe983d848587d796eca519b671691baed0ff70e5bc40fbb57e71ea9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-original-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-a-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-06-签名 A-金色.png",
+          "bytes": 6145743,
+          "crc32": "843f7eb8",
+          "sha256": "726738deab2ae7da166449b4dd167bc566591f40983522e8b2a81d4f1adafb43",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-a-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-b-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-07-签名 B-金色.png",
+          "bytes": 6077290,
+          "crc32": "ec85e9ad",
+          "sha256": "a49aa437d73958f6bd9b392a0252bf8188b56a16af0dc613dc60c913a64f11d9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-b-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/falcons-signature-f-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-08-feng-金色.png",
+          "bytes": 6152473,
+          "crc32": "2ac27414",
+          "sha256": "33f3bb013ae0bef2be022df80b4598b8d786d5f99a1535aac84f827b0d300090",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-falcons-signature-f-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/falcons-signature-g-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-09-apostata-金色.png",
+          "bytes": 6106300,
+          "crc32": "0e767954",
+          "sha256": "d7700efe0fd5ef60ef00db91ef01828e67cb46441683a743ac90d109f509cdc9",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-falcons-signature-g-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/falcons-signature-h-gold.png",
+          "previous": "科隆/Falcons/科隆2026-Falcons-10-签名 H-金色.png",
+          "bytes": 6175634,
+          "crc32": "3f78f0a2",
+          "sha256": "b005292a739830154eae609b510c9b5cca0e9a7eae1d06cf9a66c57fbdac6a81",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-falcons-signature-h-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-l4rge-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-01-L4rGE-金色.png",
+          "bytes": 6022671,
+          "crc32": "60f28d44",
+          "sha256": "790aedf2409694fdaec3a00701bdff5687ef03d3fd8fa1203a66ae1c0bdcbe86",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-l4rge-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-c-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-02-3kcat-金色.png",
+          "bytes": 6006190,
+          "crc32": "bd23bf74",
+          "sha256": "8fe7362e624a9e0e16951e1c29a59a212ad8808344f00cbeac78bc9853513c06",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-c-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-d-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-03-签名 D-金色.png",
+          "bytes": 6073992,
+          "crc32": "c584c9ba",
+          "sha256": "f47c80ec1b5266fee90453f2b35c0f6630216dc34a73c8251a764b3be141cd13",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-d-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-e-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-04-Reverser-金色.png",
+          "bytes": 6040815,
+          "crc32": "44ec37a5",
+          "sha256": "2784919ea1bfe541934cd2589c8e7b6990862408e1fdf978bdaefafdf5d7f15a",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-e-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-original-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-05-三千猫-金色.png",
+          "bytes": 6003863,
+          "crc32": "ae597450",
+          "sha256": "53adac4d5f052502caeb14a409f465d0f913b4431f8abffa755b23475cbc24cc",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-original-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-a-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-06-签名 A-金色.png",
+          "bytes": 6015387,
+          "crc32": "9afd4cb2",
+          "sha256": "e9243aa664d87d8e972f9409324fc58c49c5ae28357d092ca856202ef4503e32",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-a-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-b-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-07-签名 B-金色.png",
+          "bytes": 5968180,
+          "crc32": "1b4fe1e2",
+          "sha256": "bcf6e4c51956869aaf57c5efe81f5f37267c1a853b2377b43232b0860d337bc8",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-b-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-f-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-08-feng-金色.png",
+          "bytes": 6038610,
+          "crc32": "aaa28604",
+          "sha256": "0e5ce0281400508b8a8d1c15a409be5e9c85c58cdf88f616d777eab2ef5d301c",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-f-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-g-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-09-apostata-金色.png",
+          "bytes": 5984649,
+          "crc32": "57d15072",
+          "sha256": "c2d6d926d87a47baae3d8702ec3d9bfad924e68836d4a6de2df20cbf0be231e6",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-g-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-h-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-10-签名 H-金色.png",
+          "bytes": 6100899,
+          "crc32": "44a5d91d",
+          "sha256": "028b85f18c2f419fc414ecd8471f9e36fa1d902c55b392fc390b182f0a6830b0",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-h-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-team-gold.png",
+          "previous": "科隆/FaZe/科隆2026-FaZe-战队-金色.png",
+          "bytes": 6321054,
+          "crc32": "48768f7e",
+          "sha256": "4698977bffa02396b14eacc7fe991834e08d019a65bccb57c2167e136a746d81",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-team-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/re-ignition-l4rge-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-01-L4rGE-金色.png",
+          "bytes": 6018429,
+          "crc32": "eafa1247",
+          "sha256": "099c66d5f0264bd32487d8fc14f63ce38f8d3591d92a8e39d025d58c7ae219cb",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-re-ignition-l4rge-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/re-ignition-signature-c-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-02-3kcat-金色.png",
+          "bytes": 5953930,
+          "crc32": "a9288e51",
+          "sha256": "d4c0c3912abea528be98dd3bf134cf8d844a21e0eff22c01f2ad1944c927efb4",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-re-ignition-signature-c-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/re-ignition-signature-d-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-03-签名 D-金色.png",
+          "bytes": 5953692,
+          "crc32": "a402a245",
+          "sha256": "8a62a61e16d74a60e8d96f0079396726ef4001ba1b10598765d8d2886807b320",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-re-ignition-signature-d-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/re-ignition-signature-e-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-04-Reverser-金色.png",
+          "bytes": 5966518,
+          "crc32": "538142ec",
+          "sha256": "052f033cbcd08aa6a7ae4d377caadcbebb50cba472043eb0db0a521be35ee045",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-re-ignition-signature-e-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/re-ignition-signature-original-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-05-三千猫-金色.png",
+          "bytes": 5957384,
+          "crc32": "c006040f",
+          "sha256": "39d4e63fa46535189900b7a06502823d81416aed3397882aadce3567ac81f065",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-re-ignition-signature-original-gold"
+        },
+        {
+          "path": "personal/signature-a/prints/gold/re-ignition-signature-a-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-06-签名 A-金色.png",
+          "bytes": 5939996,
+          "crc32": "ff480af1",
+          "sha256": "3c10b14e4a18fe29c7313b1d484c3ec0c0c3b9c85166cf58f42c074d8e79d562",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-gold-re-ignition-signature-a-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/re-ignition-signature-b-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-07-签名 B-金色.png",
+          "bytes": 5933671,
+          "crc32": "2066f8de",
+          "sha256": "1dbdc38f3bf5bfd3388feeeb4d4a024ebbdfa9f9bd07f2467571fcec0bed36cc",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-re-ignition-signature-b-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/re-ignition-signature-f-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-08-feng-金色.png",
+          "bytes": 5962249,
+          "crc32": "3b144edd",
+          "sha256": "a1b94636e4040894a6a72dbc642a410f65f389037de85ccec2a06790f2e1ef6d",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-re-ignition-signature-f-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/re-ignition-signature-g-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-09-apostata-金色.png",
+          "bytes": 5969417,
+          "crc32": "ad18691c",
+          "sha256": "7f9e4b5f8d818dcbad8d67a5be6c67221745222f2a1da31171234d28174f957f",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-re-ignition-signature-g-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/re-ignition-signature-h-gold.png",
+          "previous": "个人/重燃测试作战/重燃测试作战-10-签名 H-金色.png",
+          "bytes": 5964155,
+          "crc32": "4497b5d5",
+          "sha256": "5a62ff33e6cf81cacca8c21ee3c3a852d4916f779f0fdb343e56e00f8e2e9301",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-re-ignition-signature-h-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/indigo-l4rge-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-01-L4rGE-金色.png",
+          "bytes": 5523723,
+          "crc32": "f9282c80",
+          "sha256": "f40fb6062aa088c250e6077ed9c37ebb6a8b6b7b9e46915ad45ff955954ae2c7",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-indigo-l4rge-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/indigo-signature-c-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-02-3kcat-金色.png",
+          "bytes": 5442381,
+          "crc32": "43df5ac0",
+          "sha256": "c8d1fd88e234b9d5012c7e8e7246864591ecdb82aba9be045ab9876b09accd76",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-indigo-signature-c-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/indigo-signature-d-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-03-签名 D-金色.png",
+          "bytes": 5463107,
+          "crc32": "f24c5865",
+          "sha256": "83d92c9ac789810a4032638a53ec44b989832ee4a4cd6d8bff88c1cfb7525068",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-indigo-signature-d-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/indigo-signature-e-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-04-Reverser-金色.png",
+          "bytes": 5466885,
+          "crc32": "ba3e3cec",
+          "sha256": "4f3a399cdcf0433a382086818281710ad9f192b548b0f50e4e3a64f690a3b36e",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-indigo-signature-e-gold"
+        },
+        {
+          "path": "personal/signature-original/prints/gold/indigo-signature-original-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-05-三千猫-金色.png",
+          "bytes": 5463745,
+          "crc32": "22ef9665",
+          "sha256": "1234963568ca5e2c933e716319e1b7ba54859e3e4d3d4997abc26e5f4d681733",
+          "unitId": "personal-signature-original",
+          "assetId": "personal-signature-original-prints-gold-indigo-signature-original-gold"
+        },
+        {
+          "path": "personal/signature-a/prints/gold/indigo-signature-a-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-06-签名 A-金色.png",
+          "bytes": 5442531,
+          "crc32": "45e69782",
+          "sha256": "914257eb77e8f838c5fcbaced7d7cd59e29490c2f5635bc28de9020a05a2cfd0",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-gold-indigo-signature-a-gold"
+        },
+        {
+          "path": "collections/multi-series/prints/gold/indigo-signature-b-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-07-签名 B-金色.png",
+          "bytes": 5408735,
+          "crc32": "90041826",
+          "sha256": "1a7512daad5d0a230f019c9c52a28e34ce661e085dddaf7c7c5708124673c89a",
+          "unitId": "collections-multi-series",
+          "assetId": "collections-multi-series-prints-gold-indigo-signature-b-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/indigo-signature-f-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-08-feng-金色.png",
+          "bytes": 5473299,
+          "crc32": "5819a13e",
+          "sha256": "4ccd780b74689cdc2c929b778da43ec8c37f48d958455f275a30a019c164f929",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-indigo-signature-f-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/indigo-signature-g-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-09-apostata-金色.png",
+          "bytes": 5466783,
+          "crc32": "600cd87a",
+          "sha256": "c58092a73d8fc1aa69fbe5a20e4c6f5618b7726c59fb1b3c7ada96d0fb3fe6c4",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-indigo-signature-g-gold"
+        },
+        {
+          "path": "collections/gold/prints/gold/indigo-signature-h-gold.png",
+          "previous": "个人/浸蓝测试作战/浸蓝测试作战-10-签名 H-金色.png",
+          "bytes": 5471084,
+          "crc32": "fb12d913",
+          "sha256": "b5798145f81c7deeb43fab57fb6d12cac13e07b49cc6d21004ad0c7315cc6741",
+          "unitId": "collections-gold",
+          "assetId": "collections-gold-prints-gold-indigo-signature-h-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/re-ignition-l4rge-slant-gold.png",
+          "previous": "个人/L4rGE其他笔迹/重燃测试作战-01-L4rGE-斜锋-金色.png",
+          "bytes": 5983225,
+          "crc32": "5be8ec2d",
+          "sha256": "5a8d76677514c9aa7a10290ac3ad19fbabdc2a28eaf4c499eecb7f80bd500c71",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-slant-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/indigo-l4rge-slant-gold.png",
+          "previous": "个人/L4rGE其他笔迹/浸蓝测试作战-02-L4rGE-斜锋-金色.png",
+          "bytes": 5475078,
+          "crc32": "c69f291d",
+          "sha256": "b0d4a54125e40f2ee22d3cd8a3bec049dbb5c8062674ff7428ba48a482bf9328",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-indigo-l4rge-slant-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/re-ignition-l4rge-loop-gold.png",
+          "previous": "个人/L4rGE其他笔迹/重燃测试作战-01-L4rGE-回环-金色.png",
+          "bytes": 5984965,
+          "crc32": "5dfa9ed8",
+          "sha256": "2563a3873f6ae83b4ae4de401cc7f2b8d311bc3d980f30c30424225aaeab3aea",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-loop-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/indigo-l4rge-loop-gold.png",
+          "previous": "个人/L4rGE其他笔迹/浸蓝测试作战-02-L4rGE-回环-金色.png",
+          "bytes": 5482278,
+          "crc32": "bbdf70fb",
+          "sha256": "01fa51bc36260d5109330c0fa9385da87b054beed178bf7a9dcfcc0ae9f80e5f",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-indigo-l4rge-loop-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/re-ignition-l4rge-flow-gold.png",
+          "previous": "个人/L4rGE其他笔迹/重燃测试作战-01-L4rGE-流线-金色.png",
+          "bytes": 5979214,
+          "crc32": "587d5be0",
+          "sha256": "63178cdb2b3ea5f4688a37f18f2c3ca066a98f359e9e14bc7a0c81867fae00f0",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-flow-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/indigo-l4rge-flow-gold.png",
+          "previous": "个人/L4rGE其他笔迹/浸蓝测试作战-02-L4rGE-流线-金色.png",
+          "bytes": 5472477,
+          "crc32": "42fb217d",
+          "sha256": "332924832eb73aa6143f3d7ce5dbcc52cd6857e2ccec8c79e8347125387f41e2",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-indigo-l4rge-flow-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-endministrator-gold.png",
+          "previous": "干员/重燃/01-管理员-金色.png",
+          "bytes": 1687313,
+          "crc32": "dfe1e7cb",
+          "sha256": "c5bebb1f89dd7b76854a02cc6a57b00ca9d6a7187a60fe403aea5fbe11a68f5a",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-endministrator-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-chen-qianyu-gold.png",
+          "previous": "干员/重燃/02-陈千语-金色.png",
+          "bytes": 1691953,
+          "crc32": "6b92f274",
+          "sha256": "908272c008f212ed89ea251c3ef8e176c8963cc52a6e07e3e59dc731d889f6be",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-chen-qianyu-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-perlica-gold.png",
+          "previous": "干员/重燃/03-佩丽卡-金色.png",
+          "bytes": 1703833,
+          "crc32": "e89a2e49",
+          "sha256": "330aecd2eed54364139b1606ce4637c5d618a19cc13122b8c89425bebd126199",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-perlica-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-lifeng-gold.png",
+          "previous": "干员/重燃/04-黎风-金色.png",
+          "bytes": 1692326,
+          "crc32": "cf2a4aec",
+          "sha256": "66ff1d0bac3dd6ad5256210a02885bc21500baa915250e314df37899250a5e82",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-lifeng-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-arclight-gold.png",
+          "previous": "干员/重燃/05-弧光-金色.png",
+          "bytes": 1691207,
+          "crc32": "c41d630e",
+          "sha256": "e5cca8423cbcf6175409e9dc7e56edd0da0ef4266667256622bb01ecf6c09473",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-arclight-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-alesh-gold.png",
+          "previous": "干员/重燃/06-阿列什-金色.png",
+          "bytes": 1695546,
+          "crc32": "8ed34ba1",
+          "sha256": "464841e029e3b2b1002a9def24c4f25ab3462e2a7a06b02239a8d42dc706eab0",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-alesh-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-yvonne-gold.png",
+          "previous": "干员/重燃/07-伊冯-金色.png",
+          "bytes": 1699293,
+          "crc32": "557bf2da",
+          "sha256": "0efb8a8e6db84b5bd9d700881145e7cbb3e876ed0abfa8fe57a7d8994ae2cbb6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-yvonne-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-last-rite-gold.png",
+          "previous": "干员/重燃/08-别礼-金色.png",
+          "bytes": 1690174,
+          "crc32": "1c6c722b",
+          "sha256": "30722254b44efd5a156c83d4af6f694417aa1b4e063d43cc1b745f8a9cbd3cb6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-last-rite-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-pogranichnik-gold.png",
+          "previous": "干员/重燃/09-骏卫-金色.png",
+          "bytes": 1704013,
+          "crc32": "950ef496",
+          "sha256": "d69f5532f370b445841c1364cd4b2d4e78df743257096760c13b4b32423f7b3e",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-pogranichnik-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-ember-gold.png",
+          "previous": "干员/重燃/10-余烬-金色.png",
+          "bytes": 1690579,
+          "crc32": "c873cba4",
+          "sha256": "81f0af9e1d5ce13c334a192e7cf5751f2a311c769268d6024c851cbbf3d69124",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ember-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-laevatain-gold.png",
+          "previous": "干员/重燃/11-莱万汀-金色.png",
+          "bytes": 1695329,
+          "crc32": "9ba3e2e9",
+          "sha256": "8b839ff2fc1f976668c1cb70394694f62a2a85e56ae40a4007c828906a26a850",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-laevatain-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-snowshine-gold.png",
+          "previous": "干员/重燃/12-昼雪-金色.png",
+          "bytes": 1699871,
+          "crc32": "ccfa267b",
+          "sha256": "10a46d507f0ea45d6e3a6d607eddc22b02b57ac18b8c938397830c1d83711ee9",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-snowshine-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-wulfgard-gold.png",
+          "previous": "干员/重燃/13-狼卫-金色.png",
+          "bytes": 1692536,
+          "crc32": "dfad1d17",
+          "sha256": "f1b91f1a4e8acd548f0392ac98bd0e6bcf1d11e045c1a127c2d1f16013786afd",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-wulfgard-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-antal-gold.png",
+          "previous": "干员/重燃/14-安塔尔-金色.png",
+          "bytes": 1687144,
+          "crc32": "50267442",
+          "sha256": "74a28a3e15f9f56a6fae80a3c1f970d5f7dcc82e2006246c15b984366bf14a26",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-antal-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-gilberta-gold.png",
+          "previous": "干员/重燃/15-洁尔佩塔-金色.png",
+          "bytes": 1702102,
+          "crc32": "d0572012",
+          "sha256": "2f4d91754589857744c4edbac5f5cd44a5786fc4feb584aef6cbd22f226facb3",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-gilberta-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-ardelia-gold.png",
+          "previous": "干员/重燃/16-艾尔黛拉-金色.png",
+          "bytes": 1687589,
+          "crc32": "8d7b35c5",
+          "sha256": "cf36d788809e469051c8f1f6ffcb32bf8cf7baa1252b0505134ad8533ebb7707",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ardelia-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-tangtang-gold.png",
+          "previous": "干员/重燃/17-汤汤-金色.png",
+          "bytes": 1696797,
+          "crc32": "1fb5c093",
+          "sha256": "ebccd01434e968592a88ab4f36d85bbba9945fbeff6c188820520d0e9135c0fa",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-tangtang-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-camille-gold.png",
+          "previous": "干员/重燃/18-卡缪-金色.png",
+          "bytes": 1702633,
+          "crc32": "6f21ace7",
+          "sha256": "b5933a1d74d734489b3d3feaccd4daff505347357e02c86f6ee4f5c1359a0803",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-camille-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-zhuang-fangyi-gold.png",
+          "previous": "干员/重燃/19-庄方宜-金色.png",
+          "bytes": 1699222,
+          "crc32": "ae28feae",
+          "sha256": "a2a67fc1d68f0c59e90a25a84392cbdb6f07f30a63f8148b286ed711e77371a6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-zhuang-fangyi-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-rossi-gold.png",
+          "previous": "干员/重燃/20-洛茜-金色.png",
+          "bytes": 1701300,
+          "crc32": "b919663e",
+          "sha256": "6df6514c5bb4eebe7d667d6fba73603dab849f3648a9e2178147b7df584b2bb6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-rossi-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-avywenna-gold.png",
+          "previous": "干员/重燃/21-艾维文娜-金色.png",
+          "bytes": 1690097,
+          "crc32": "689ab0c3",
+          "sha256": "56bb89cfa2fc9ed29ad39502ba7d3a20d91ca419c5cc42640344268309f517b2",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-avywenna-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-fluorite-gold.png",
+          "previous": "干员/重燃/22-萤石-金色.png",
+          "bytes": 1702911,
+          "crc32": "0be81e9e",
+          "sha256": "d273f1636a102bf1155f9dfa6ae3b66ca8ac0a4b70afe2f8c47b39ca0694d47f",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-fluorite-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-mi-fu-gold.png",
+          "previous": "干员/重燃/23-弭弗-金色.png",
+          "bytes": 1690599,
+          "crc32": "86f7435d",
+          "sha256": "e754ef4ac64552ecd6c083aff3d86ad022384f07c099bf8d19faa54eadaddc7f",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-mi-fu-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-akekuri-gold.png",
+          "previous": "干员/重燃/24-秋栗-金色.png",
+          "bytes": 1694082,
+          "crc32": "e25d9f0c",
+          "sha256": "09a4863b27b3ac0a2c129ba0b54fd440e68a30fca4524e2e072b2b5b63923656",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-akekuri-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-xaihi-gold.png",
+          "previous": "干员/重燃/25-赛希-金色.png",
+          "bytes": 1703696,
+          "crc32": "2952589b",
+          "sha256": "709ed1090479a04b8ce7f5d7006f2d8b52749df6c6177c26296244ab1ac57d3c",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-xaihi-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-da-pan-gold.png",
+          "previous": "干员/重燃/26-大潘-金色.png",
+          "bytes": 1694541,
+          "crc32": "c6c612f7",
+          "sha256": "46aa379ade30af94eab385ac83a614362b7a7ebbb8175f76a44357b6c24a2381",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-da-pan-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-catcher-gold.png",
+          "previous": "干员/重燃/27-卡契尔-金色.png",
+          "bytes": 1696646,
+          "crc32": "2f74217e",
+          "sha256": "d830d79d5cc64bebb092ee7d7c91a0716282945d340003428616e0e86126fa13",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-catcher-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-estella-gold.png",
+          "previous": "干员/重燃/28-埃特拉-金色.png",
+          "bytes": 1693522,
+          "crc32": "5a05beaf",
+          "sha256": "db38e182924b2cff027a8d524493e66310ce6d7804a5b6cc700aaa1739d83a2e",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-estella-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-endministrator-gold.png",
+          "previous": "干员/浸蓝/01-管理员-金色.png",
+          "bytes": 1543186,
+          "crc32": "9fb208eb",
+          "sha256": "eb799ae7e60a5bea8a9918ddf91bb2b2dea56c3692b7e75738ed4515b81c4c4e",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-endministrator-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-chen-qianyu-gold.png",
+          "previous": "干员/浸蓝/02-陈千语-金色.png",
+          "bytes": 1550567,
+          "crc32": "76fa35a8",
+          "sha256": "04cc7369d939c2137e08cb969a6227ceb34a2cbf1938d152fe231dd0b254ad7f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-chen-qianyu-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-perlica-gold.png",
+          "previous": "干员/浸蓝/03-佩丽卡-金色.png",
+          "bytes": 1557682,
+          "crc32": "e03d76a0",
+          "sha256": "fccc7a0c4ad380583a6436e7ecbfd0c27a63efd0a2155e9753c38e79902b7b14",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-perlica-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-yvonne-gold.png",
+          "previous": "干员/浸蓝/04-伊冯-金色.png",
+          "bytes": 1554942,
+          "crc32": "df62705a",
+          "sha256": "4bd063bf3d651e941a8032a89d6e2499cc900243ef004e0b4b916cb2611ea88f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-yvonne-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-pogranichnik-gold.png",
+          "previous": "干员/浸蓝/05-骏卫-金色.png",
+          "bytes": 1556489,
+          "crc32": "56efc28b",
+          "sha256": "4de94ed8fcccf6f284714f3ecd982b7b30e449b587afdc41658c00757105eb8c",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-pogranichnik-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-ember-gold.png",
+          "previous": "干员/浸蓝/06-余烬-金色.png",
+          "bytes": 1548850,
+          "crc32": "bd9a4eef",
+          "sha256": "e4d598f790281fdf3b87710983fefaf94f622b52819857121a7163f4ba5f787f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ember-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-lifeng-gold.png",
+          "previous": "干员/浸蓝/07-黎风-金色.png",
+          "bytes": 1554965,
+          "crc32": "5b088686",
+          "sha256": "1eeeb22db98477a7e73c0b435585c5472f58c71eb6f69d8421f92cab06bcc3f8",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-lifeng-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-last-rite-gold.png",
+          "previous": "干员/浸蓝/08-别礼-金色.png",
+          "bytes": 1551920,
+          "crc32": "cba86e75",
+          "sha256": "9ac111cd06e4def7df2e396a3a30cad32303b8928b944d908a7669dd603e62d1",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-last-rite-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-arclight-gold.png",
+          "previous": "干员/浸蓝/09-弧光-金色.png",
+          "bytes": 1547667,
+          "crc32": "e00c58c1",
+          "sha256": "9ee1ef31d4884cbd975152865b1ed491f28df77f155cefe2e81e6c5d28e954d0",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arclight-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-ardelia-gold.png",
+          "previous": "干员/浸蓝/10-艾尔黛拉-金色.png",
+          "bytes": 1545175,
+          "crc32": "554ba497",
+          "sha256": "2c31f0ab03ccac940c487480c4e74adf1405a4364899c02202e4be5dffee326b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ardelia-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-tangtang-gold.png",
+          "previous": "干员/浸蓝/11-汤汤-金色.png",
+          "bytes": 1560461,
+          "crc32": "71fe8897",
+          "sha256": "feaba629aab050c030d49e56f6088faa677ff45d82634e0a7c005e771964e07f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-tangtang-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-arcane-gold.png",
+          "previous": "干员/浸蓝/12-诀-金色.png",
+          "bytes": 1549446,
+          "crc32": "44686292",
+          "sha256": "1d40fac43d3e72ca4bb0a0819350a057c00b9d0eaeb3a558d03741954c3d6e02",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arcane-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-typhoeus-gold.png",
+          "previous": "干员/浸蓝/13-提弗洛斯-金色.png",
+          "bytes": 1555585,
+          "crc32": "17534cf8",
+          "sha256": "6f4afc734e76d8b298f8bf1d199079cc6f5dc8f02d09f82eca3bc416e83eb426",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-typhoeus-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-si-gold.png",
+          "previous": "干员/浸蓝/14-祀-金色.png",
+          "bytes": 1545618,
+          "crc32": "258938ee",
+          "sha256": "8c273c59bc2182b59229713b733041290c3d8f6c9c11f31de99d3c795c046c86",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-si-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-purrchena-gold.png",
+          "previous": "干员/浸蓝/15-噗切娜-金色.png",
+          "bytes": 1569182,
+          "crc32": "e446d777",
+          "sha256": "0aa26f4b8b1f269fa2056aaf3c8fa48895b6c7c5eb724fe62ebd4468af16ac3d",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-purrchena-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-argent-flow-gold.png",
+          "previous": "干员/浸蓝/16-明河-金色.png",
+          "bytes": 1553613,
+          "crc32": "cc819c17",
+          "sha256": "1b03982bd14a45c868931f115cfea8f4b3ee94964fc3612b29286c2c985e7018",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-argent-flow-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-xaihi-gold.png",
+          "previous": "干员/浸蓝/17-赛希-金色.png",
+          "bytes": 1558528,
+          "crc32": "67abdd6e",
+          "sha256": "e7405e4a563cf6826e0260e7e9ef143c2e3163d829785c04b9dcdac3148ac41f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-xaihi-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-rossi-gold.png",
+          "previous": "干员/浸蓝/18-洛茜-金色.png",
+          "bytes": 1552144,
+          "crc32": "98bb293e",
+          "sha256": "ec1c8710d3de7d70194d1e96d4ecaa6900a60b2848c161c60b40c904d1caf328",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-rossi-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-alesh-gold.png",
+          "previous": "干员/浸蓝/19-阿列什-金色.png",
+          "bytes": 1545534,
+          "crc32": "43110e70",
+          "sha256": "cf1d6c0f60fda61061cc3fb08ec07e18ec1735a3f0a0d1ae6449ee538d355828",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-alesh-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-camille-gold.png",
+          "previous": "干员/浸蓝/20-卡缪-金色.png",
+          "bytes": 1559527,
+          "crc32": "602a5c22",
+          "sha256": "9a4a8ab33d975ccb75a65d9949a9878201dfb516c57b7333e277f2042b4a3e6d",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-camille-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-zhuang-fangyi-gold.png",
+          "previous": "干员/浸蓝/21-庄方宜-金色.png",
+          "bytes": 1556875,
+          "crc32": "751674d3",
+          "sha256": "e71bf6aaa892ed5a5f425c6c0438c437ea324bce61b15a35bf5212517c013e68",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-zhuang-fangyi-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-mi-fu-gold.png",
+          "previous": "干员/浸蓝/22-弭弗-金色.png",
+          "bytes": 1547593,
+          "crc32": "aa85b239",
+          "sha256": "bc9cfb4eea1b09d73329343fdbe54dfabe4ec077c0ef14aa6d5417451b892d11",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-mi-fu-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-wulfgard-gold.png",
+          "previous": "干员/浸蓝/23-狼卫-金色.png",
+          "bytes": 1550558,
+          "crc32": "d1e94380",
+          "sha256": "5a42dadccda3ee634fde1ff2fb2c8fe2da787613d0605ae36d4888812fdd91b0",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-wulfgard-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-liino-gold.png",
+          "previous": "干员/浸蓝/24-梨诺-金色.png",
+          "bytes": 1560423,
+          "crc32": "43762a4e",
+          "sha256": "ddd6d423fc26e99f0a8b291787f9d8dffef5b9a4b4448bcc9ed0e53d90514681",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-liino-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-laevatain-gold.png",
+          "previous": "干员/浸蓝/25-莱万汀-金色.png",
+          "bytes": 1550279,
+          "crc32": "5f7828fe",
+          "sha256": "1874d1d78556e4835aa3284adc70f9f6ae5c5474919d4a93801c4947ccdd0af4",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-laevatain-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-snowshine-gold.png",
+          "previous": "干员/浸蓝/26-昼雪-金色.png",
+          "bytes": 1554600,
+          "crc32": "2783b1bb",
+          "sha256": "b93ba30273216ed824ed2e42969a016670347a8fb370de75bcf048da6cc8ed71",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-snowshine-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-da-pan-gold.png",
+          "previous": "干员/浸蓝/27-大潘-金色.png",
+          "bytes": 1556748,
+          "crc32": "6238adf4",
+          "sha256": "fcc878b63af47f0f29034981d31867c0dbe5f4b64d22d3c7833ff5c7f9d1085d",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-da-pan-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-avywenna-gold.png",
+          "previous": "干员/浸蓝/28-艾维文娜-金色.png",
+          "bytes": 1545951,
+          "crc32": "54817739",
+          "sha256": "7307a9649bf15df989853893e679f6fe4d33c82ff5bc7b4a2126791217321f89",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-avywenna-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-fluorite-gold.png",
+          "previous": "干员/浸蓝/29-萤石-金色.png",
+          "bytes": 1562056,
+          "crc32": "d1e34ca8",
+          "sha256": "37c9b4753d77016d1acb25d7c2b80f92e32ccbea8b951461796700681217a8d9",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-fluorite-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-akekuri-gold.png",
+          "previous": "干员/浸蓝/30-秋栗-金色.png",
+          "bytes": 1548688,
+          "crc32": "056847fc",
+          "sha256": "f8a2377b45f45b8e9f8bbfb7b5e6676459a05d387a36d777d687bbee4158608b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-akekuri-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-catcher-gold.png",
+          "previous": "干员/浸蓝/31-卡契尔-金色.png",
+          "bytes": 1551461,
+          "crc32": "c2d0f6e1",
+          "sha256": "e4a3138a85ecd49aa87d636af465eea3cdea5395a94ff6d5ccd3213678ccc4ba",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-catcher-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-estella-gold.png",
+          "previous": "干员/浸蓝/32-埃特拉-金色.png",
+          "bytes": 1554947,
+          "crc32": "44f1c0d7",
+          "sha256": "58c5244c2d389e40efd114238f94dd63b311529d0c474a1342bc29c0b722cf21",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-estella-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-antal-gold.png",
+          "previous": "干员/浸蓝/33-安塔尔-金色.png",
+          "bytes": 1542301,
+          "crc32": "6af806aa",
+          "sha256": "1ff65efa12d1e4f8e8121414121d2ddc7a342f67f5822a161f81c894804d4991",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-antal-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-gilberta-gold.png",
+          "previous": "干员/浸蓝/34-洁尔佩塔-金色.png",
+          "bytes": 1561589,
+          "crc32": "12b7eef6",
+          "sha256": "79d7a92d350064a3d2fc73e4597a38264ec2302dcc1eff1d6a991b2503f9a994",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-gilberta-gold"
+        },
+        {
+          "path": "campus/jlu/feather/prints/gold/jlu-feather-signature-b-gold.png",
+          "previous": "校园/吉林大学/吉林大学-01-No1Ta-金色.png",
+          "bytes": 6244994,
+          "crc32": "aa15ed26",
+          "sha256": "d851aaf5c46d16c4a720a5e73ab8fe4ba7bd472bee30cd999678c6f1f36f28cb",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-b-gold"
+        },
+        {
+          "path": "campus/jlu/feather/prints/gold/jlu-feather-signature-f-gold.png",
+          "previous": "校园/吉林大学/吉林大学-02-feng-金色.png",
+          "bytes": 6275477,
+          "crc32": "726e8b93",
+          "sha256": "de0425c7b37326f492374c6e700116a4a7005c233ff0118ff6440681c1ec1208",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-f-gold"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/gold/jlu-palace-signature-b-gold.png",
+          "previous": "校园/吉林大学/吉林大学-地质宫-01-No1Ta-金色.png",
+          "bytes": 5955228,
+          "crc32": "934509f9",
+          "sha256": "cd20e088ab15e5fbcf1e6bd4b8fefaeacfb96788692910c9cd800ca16a6409d3",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-b-gold"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/gold/jlu-palace-signature-f-gold.png",
+          "previous": "校园/吉林大学/吉林大学-地质宫-02-feng-金色.png",
+          "bytes": 6075457,
+          "crc32": "c0082ace",
+          "sha256": "4ad4d693cf67733719ab7fce72f74be260abace801e7e7a9a4fa9950e69308b1",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-f-gold"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/gold/jlu-lakes-signature-b-gold.png",
+          "previous": "校园/吉林大学/吉林大学-清晏双湖-01-No1Ta-金色.png",
+          "bytes": 5912290,
+          "crc32": "dcf5e9db",
+          "sha256": "8ef89b4063c062c23665d1eeddec6e461565a2695d714294f25a6aa00f1cc9d2",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-b-gold"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/gold/jlu-lakes-signature-f-gold.png",
+          "previous": "校园/吉林大学/吉林大学-清晏双湖-02-feng-金色.png",
+          "bytes": 5914357,
+          "crc32": "0dad25a9",
+          "sha256": "bf52dd3d91e5f9f93d7f040a4f9fd47ec1202115ff96f0b9026fb87285d78e74",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-f-gold"
+        },
+        {
+          "path": "campus/nju/tower-solo/prints/gold/nju-tower-solo-signature-d-gold.png",
+          "previous": "校园/南京大学/南京大学-签名D-金色.png",
+          "bytes": 6078754,
+          "crc32": "2913c238",
+          "sha256": "a3d4ef1d07bb1a7e8c8f8357e7f19624d7d4aa471f42d28e2d1619b9b2d95520",
+          "unitId": "campus-nju-tower-solo",
+          "assetId": "campus-nju-tower-solo-prints-gold-nju-tower-solo-signature-d-gold"
+        }
+      ],
+      "bytes": 419303989,
+      "sha256": "9872644628ef0c6ae576059f16626fee29b024ed4530a3490457128a5dba8ea9",
+      "role": "package",
+      "expected": 116
+    },
+    {
+      "id": "collections-gold-prints-gold-falcons-signature-f-gold",
+      "path": "prints/gold/falcons-signature-f-gold.png",
+      "nameZh": "科隆2026-Falcons-08-feng-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "科隆/Falcons/科隆2026-Falcons-08-feng-金色.png"
+      },
+      "bytes": 6152473,
+      "sha256": "33f3bb013ae0bef2be022df80b4598b8d786d5f99a1535aac84f827b0d300090",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "collections-gold-prints-gold-falcons-signature-g-gold",
+      "path": "prints/gold/falcons-signature-g-gold.png",
+      "nameZh": "科隆2026-Falcons-09-apostata-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-g",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "科隆/Falcons/科隆2026-Falcons-09-apostata-金色.png"
+      },
+      "bytes": 6106300,
+      "sha256": "d7700efe0fd5ef60ef00db91ef01828e67cb46441683a743ac90d109f509cdc9",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "collections-gold-prints-gold-falcons-signature-h-gold",
+      "path": "prints/gold/falcons-signature-h-gold.png",
+      "nameZh": "科隆2026-Falcons-10-签名 H-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "科隆/Falcons/科隆2026-Falcons-10-签名 H-金色.png"
+      },
+      "bytes": 6175634,
+      "sha256": "b005292a739830154eae609b510c9b5cca0e9a7eae1d06cf9a66c57fbdac6a81",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "collections-gold-prints-gold-re-ignition-signature-f-gold",
+      "path": "prints/gold/re-ignition-signature-f-gold.png",
+      "nameZh": "重燃测试作战-08-feng-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "个人/重燃测试作战/重燃测试作战-08-feng-金色.png"
+      },
+      "bytes": 5962249,
+      "sha256": "a1b94636e4040894a6a72dbc642a410f65f389037de85ccec2a06790f2e1ef6d",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "collections-gold-prints-gold-re-ignition-signature-g-gold",
+      "path": "prints/gold/re-ignition-signature-g-gold.png",
+      "nameZh": "重燃测试作战-09-apostata-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "signature-g",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "个人/重燃测试作战/重燃测试作战-09-apostata-金色.png"
+      },
+      "bytes": 5969417,
+      "sha256": "7f9e4b5f8d818dcbad8d67a5be6c67221745222f2a1da31171234d28174f957f",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "collections-gold-prints-gold-re-ignition-signature-h-gold",
+      "path": "prints/gold/re-ignition-signature-h-gold.png",
+      "nameZh": "重燃测试作战-10-签名 H-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "个人/重燃测试作战/重燃测试作战-10-签名 H-金色.png"
+      },
+      "bytes": 5964155,
+      "sha256": "5a62ff33e6cf81cacca8c21ee3c3a852d4916f779f0fdb343e56e00f8e2e9301",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "collections-gold-prints-gold-indigo-signature-f-gold",
+      "path": "prints/gold/indigo-signature-f-gold.png",
+      "nameZh": "浸蓝测试作战-08-feng-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "个人/浸蓝测试作战/浸蓝测试作战-08-feng-金色.png"
+      },
+      "bytes": 5473299,
+      "sha256": "4ccd780b74689cdc2c929b778da43ec8c37f48d958455f275a30a019c164f929",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "collections-gold-prints-gold-indigo-signature-g-gold",
+      "path": "prints/gold/indigo-signature-g-gold.png",
+      "nameZh": "浸蓝测试作战-09-apostata-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "signature-g",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "个人/浸蓝测试作战/浸蓝测试作战-09-apostata-金色.png"
+      },
+      "bytes": 5466783,
+      "sha256": "c58092a73d8fc1aa69fbe5a20e4c6f5618b7726c59fb1b3c7ada96d0fb3fe6c4",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "collections-gold-prints-gold-indigo-signature-h-gold",
+      "path": "prints/gold/indigo-signature-h-gold.png",
+      "nameZh": "浸蓝测试作战-10-签名 H-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "金色印花/金色印花-116张合集.zip",
+        "entry": "个人/浸蓝测试作战/浸蓝测试作战-10-签名 H-金色.png"
+      },
+      "bytes": 5471084,
+      "sha256": "b5798145f81c7deeb43fab57fb6d12cac13e07b49cc6d21004ad0c7315cc6741",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "faze-team",
+      "nameZh": "FaZe 纯队徽",
+      "aliases": [
+        "战队"
+      ]
+    },
+    {
+      "id": "l4rge",
+      "nameZh": "L4rGE",
+      "aliases": [
+        "连锋"
+      ]
+    },
+    {
+      "id": "l4rge-flow",
+      "nameZh": "L4rGE · 流线",
+      "aliases": [
+        "流线"
+      ]
+    },
+    {
+      "id": "l4rge-loop",
+      "nameZh": "L4rGE · 回环",
+      "aliases": [
+        "回环"
+      ]
+    },
+    {
+      "id": "l4rge-slant",
+      "nameZh": "L4rGE · 斜锋",
+      "aliases": [
+        "斜锋"
+      ]
+    },
+    {
+      "id": "operator-akekuri",
+      "nameZh": "秋栗",
+      "aliases": [
+        "Akekuri"
+      ]
+    },
+    {
+      "id": "operator-alesh",
+      "nameZh": "阿列什",
+      "aliases": [
+        "Alesh"
+      ]
+    },
+    {
+      "id": "operator-antal",
+      "nameZh": "安塔尔",
+      "aliases": [
+        "Antal"
+      ]
+    },
+    {
+      "id": "operator-arcane",
+      "nameZh": "诀",
+      "aliases": [
+        "Arcane"
+      ]
+    },
+    {
+      "id": "operator-arclight",
+      "nameZh": "弧光",
+      "aliases": [
+        "Arclight"
+      ]
+    },
+    {
+      "id": "operator-ardelia",
+      "nameZh": "艾尔黛拉",
+      "aliases": [
+        "Ardelia"
+      ]
+    },
+    {
+      "id": "operator-argent-flow",
+      "nameZh": "明河",
+      "aliases": [
+        "Argent Flow"
+      ]
+    },
+    {
+      "id": "operator-avywenna",
+      "nameZh": "艾维文娜",
+      "aliases": [
+        "Avywenna"
+      ]
+    },
+    {
+      "id": "operator-camille",
+      "nameZh": "卡缪",
+      "aliases": [
+        "Camille"
+      ]
+    },
+    {
+      "id": "operator-catcher",
+      "nameZh": "卡契尔",
+      "aliases": [
+        "Catcher"
+      ]
+    },
+    {
+      "id": "operator-chen-qianyu",
+      "nameZh": "陈千语",
+      "aliases": [
+        "Chen Qianyu"
+      ]
+    },
+    {
+      "id": "operator-da-pan",
+      "nameZh": "大潘",
+      "aliases": [
+        "Da Pan"
+      ]
+    },
+    {
+      "id": "operator-ember",
+      "nameZh": "余烬",
+      "aliases": [
+        "Ember"
+      ]
+    },
+    {
+      "id": "operator-endministrator",
+      "nameZh": "管理员",
+      "aliases": [
+        "Endministrator"
+      ]
+    },
+    {
+      "id": "operator-estella",
+      "nameZh": "埃特拉",
+      "aliases": [
+        "Estella"
+      ]
+    },
+    {
+      "id": "operator-fluorite",
+      "nameZh": "萤石",
+      "aliases": [
+        "Fluorite"
+      ]
+    },
+    {
+      "id": "operator-gilberta",
+      "nameZh": "洁尔佩塔",
+      "aliases": [
+        "Gilberta"
+      ]
+    },
+    {
+      "id": "operator-laevatain",
+      "nameZh": "莱万汀",
+      "aliases": [
+        "Laevatain"
+      ]
+    },
+    {
+      "id": "operator-last-rite",
+      "nameZh": "别礼",
+      "aliases": [
+        "Last Rite"
+      ]
+    },
+    {
+      "id": "operator-lifeng",
+      "nameZh": "黎风",
+      "aliases": [
+        "Lifeng"
+      ]
+    },
+    {
+      "id": "operator-liino",
+      "nameZh": "梨诺",
+      "aliases": [
+        "Liino"
+      ]
+    },
+    {
+      "id": "operator-mi-fu",
+      "nameZh": "弭弗",
+      "aliases": [
+        "Mi Fu"
+      ]
+    },
+    {
+      "id": "operator-perlica",
+      "nameZh": "佩丽卡",
+      "aliases": [
+        "Perlica"
+      ]
+    },
+    {
+      "id": "operator-pogranichnik",
+      "nameZh": "骏卫",
+      "aliases": [
+        "Pogranichnik"
+      ]
+    },
+    {
+      "id": "operator-purrchena",
+      "nameZh": "噗切娜",
+      "aliases": [
+        "Purrchena"
+      ]
+    },
+    {
+      "id": "operator-rossi",
+      "nameZh": "洛茜",
+      "aliases": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "operator-si",
+      "nameZh": "祀",
+      "aliases": [
+        "Si"
+      ]
+    },
+    {
+      "id": "operator-snowshine",
+      "nameZh": "昼雪",
+      "aliases": [
+        "Snowshine"
+      ]
+    },
+    {
+      "id": "operator-tangtang",
+      "nameZh": "汤汤",
+      "aliases": [
+        "Tangtang"
+      ]
+    },
+    {
+      "id": "operator-typhoeus",
+      "nameZh": "提弗洛斯",
+      "aliases": [
+        "Typhoeus"
+      ]
+    },
+    {
+      "id": "operator-wulfgard",
+      "nameZh": "狼卫",
+      "aliases": [
+        "Wulfgard"
+      ]
+    },
+    {
+      "id": "operator-xaihi",
+      "nameZh": "赛希",
+      "aliases": [
+        "Xaihi"
+      ]
+    },
+    {
+      "id": "operator-yvonne",
+      "nameZh": "伊冯",
+      "aliases": [
+        "Yvonne"
+      ]
+    },
+    {
+      "id": "operator-zhuang-fangyi",
+      "nameZh": "庄方宜",
+      "aliases": [
+        "Zhuang Fangyi"
+      ]
+    },
+    {
+      "id": "signature-a",
+      "nameZh": "签名 A",
+      "aliases": [
+        "A"
+      ]
+    },
+    {
+      "id": "signature-b",
+      "nameZh": "签名 B",
+      "aliases": [
+        "B",
+        "No1Ta"
+      ]
+    },
+    {
+      "id": "signature-c",
+      "nameZh": "3kcat",
+      "aliases": [
+        "签名 C",
+        "C"
+      ]
+    },
+    {
+      "id": "signature-d",
+      "nameZh": "签名 D",
+      "aliases": [
+        "D"
+      ]
+    },
+    {
+      "id": "signature-e",
+      "nameZh": "Reverser",
+      "aliases": [
+        "签名 E",
+        "E"
+      ]
+    },
+    {
+      "id": "signature-f",
+      "nameZh": "feng",
+      "aliases": [
+        "签名 F",
+        "F"
+      ]
+    },
+    {
+      "id": "signature-g",
+      "nameZh": "apostata",
+      "aliases": [
+        "签名 G",
+        "G"
+      ]
+    },
+    {
+      "id": "signature-h",
+      "nameZh": "签名 H",
+      "aliases": [
+        "H"
+      ]
+    },
+    {
+      "id": "signature-original",
+      "nameZh": "三千猫",
+      "aliases": [
+        "专属签名",
+        "原版"
+      ]
+    }
+  ],
+  "scenes": [
+    "falcons",
+    "faze",
+    "indigo",
+    "jlu-feather",
+    "jlu-lakes",
+    "jlu-palace",
+    "nju-tower-solo",
+    "re-ignition"
+  ],
+  "finishes": [
+    "gold"
+  ],
+  "variants": [
+    "flow",
+    "linked",
+    "loop",
+    "slant"
+  ],
+  "references": [
+    {
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-l4rge-gold"
+    },
+    {
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-c-gold"
+    },
+    {
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-d-gold"
+    },
+    {
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-e-gold"
+    },
+    {
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-original-gold"
+    },
+    {
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-a-gold"
+    },
+    {
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-b-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-l4rge-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-c-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-d-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-e-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-original-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-a-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-b-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-f-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-g-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-h-gold"
+    },
+    {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-team-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-l4rge-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-c-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-d-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-e-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-original-gold"
+    },
+    {
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-gold-re-ignition-signature-a-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-b-gold"
+    },
+    {
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-indigo-signature-c-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-indigo-signature-d-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-indigo-signature-e-gold"
+    },
+    {
+      "unitId": "personal-signature-original",
+      "assetId": "personal-signature-original-prints-gold-indigo-signature-original-gold"
+    },
+    {
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-gold-indigo-signature-a-gold"
+    },
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-indigo-signature-b-gold"
+    },
+    {
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-slant-gold"
+    },
+    {
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-slant-gold"
+    },
+    {
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-loop-gold"
+    },
+    {
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-loop-gold"
+    },
+    {
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-flow-gold"
+    },
+    {
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-flow-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-endministrator-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-chen-qianyu-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-perlica-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-lifeng-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-arclight-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-alesh-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-yvonne-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-last-rite-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-pogranichnik-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ember-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-laevatain-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-snowshine-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-wulfgard-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-antal-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-gilberta-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ardelia-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-tangtang-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-camille-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-zhuang-fangyi-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-rossi-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-avywenna-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-fluorite-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-mi-fu-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-akekuri-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-xaihi-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-da-pan-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-catcher-gold"
+    },
+    {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-estella-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-endministrator-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-chen-qianyu-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-perlica-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-yvonne-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-pogranichnik-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ember-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-lifeng-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-last-rite-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arclight-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ardelia-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-tangtang-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arcane-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-typhoeus-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-si-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-purrchena-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-argent-flow-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-xaihi-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-rossi-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-alesh-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-camille-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-zhuang-fangyi-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-mi-fu-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-wulfgard-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-liino-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-laevatain-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-snowshine-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-da-pan-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-avywenna-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-fluorite-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-akekuri-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-catcher-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-estella-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-antal-gold"
+    },
+    {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-gilberta-gold"
+    },
+    {
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-b-gold"
+    },
+    {
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-f-gold"
+    },
+    {
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-b-gold"
+    },
+    {
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-f-gold"
+    },
+    {
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-b-gold"
+    },
+    {
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-f-gold"
+    },
+    {
+      "unitId": "campus-nju-tower-solo",
+      "assetId": "campus-nju-tower-solo-prints-gold-nju-tower-solo-signature-d-gold"
+    }
+  ],
+  "display": {
+    "id": "gold",
+    "category": "专题合集",
+    "title": "金色印花选集",
+    "subtitle": "科隆 21 张 · 跨系列 116 张",
+    "note": "116 张选集已含科隆 21 张，另收干员 62 张、个人签名 26 张、校园 7 张。南大仅收单人 D 版，新增款见「南京大学 · 双人双版」。",
+    "color": "#ecb044",
+    "proofRef": {
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-previews-lighting"
+    },
+    "coverRefs": [
+      {
+        "unitId": "cologne-2026-faze",
+        "assetId": "cologne-2026-faze-prints-gold-faze-team-gold"
+      }
+    ],
+    "aliases": [
+      "Gold"
+    ]
+  },
+  "prints": [
+    {
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-l4rge-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-c-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-d-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-e-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-original-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-a-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-b-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-falcons-signature-f-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-g",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-falcons-signature-g-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-h",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-falcons-signature-h-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-l4rge-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-c-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-d-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-e-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-original-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-a-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-b-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-f-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-g-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-h-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-team-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-l4rge-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-c",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-c-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-d-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-e",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-e-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-original",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-original-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "finish": "gold",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-gold-re-ignition-signature-a-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-re-ignition-signature-b-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-re-ignition-signature-f-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-g",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-re-ignition-signature-g-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-h",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-re-ignition-signature-h-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-c",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-indigo-signature-c-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-indigo-signature-d-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-e",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-indigo-signature-e-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-original",
+      "finish": "gold",
+      "unitId": "personal-signature-original",
+      "assetId": "personal-signature-original-prints-gold-indigo-signature-original-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "finish": "gold",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-gold-indigo-signature-a-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-gold-indigo-signature-b-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-indigo-signature-f-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-g",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-indigo-signature-g-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-h",
+      "finish": "gold",
+      "unitId": "collections-gold",
+      "assetId": "collections-gold-prints-gold-indigo-signature-h-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-slant-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-slant-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-loop-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-loop-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-flow-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-flow-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-endministrator-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-chen-qianyu-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-perlica-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-lifeng-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-arclight-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-alesh-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-yvonne-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-last-rite-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-pogranichnik-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ember-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-laevatain-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-snowshine-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-wulfgard-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-antal-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-gilberta-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ardelia-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-tangtang-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-camille-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-zhuang-fangyi-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-rossi-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-avywenna-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-fluorite-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-mi-fu-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-akekuri-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-xaihi-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-da-pan-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-catcher-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-estella-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-endministrator-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-chen-qianyu-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-perlica-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-yvonne-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-pogranichnik-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ember-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-lifeng-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-last-rite-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arclight-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ardelia-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-tangtang-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arcane-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-typhoeus-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-si-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-purrchena-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-argent-flow-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-xaihi-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-rossi-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-alesh-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-camille-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-zhuang-fangyi-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-mi-fu-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-wulfgard-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-liino-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-laevatain-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-snowshine-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-da-pan-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-avywenna-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-fluorite-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-akekuri-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-catcher-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-estella-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-antal-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-gilberta-gold"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-b-gold"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-f-gold"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-b-gold"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-f-gold"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-b-gold"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-f-gold"
+    },
+    {
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "campus-nju-tower-solo",
+      "assetId": "campus-nju-tower-solo-prints-gold-nju-tower-solo-signature-d-gold"
+    }
+  ]
+}

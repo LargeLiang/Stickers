@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "layouts": [
+    {"project":"falcons","scene":"re-ignition","subjectId":"B","x":20,"y":-16,"scale":0.96,"rotation":-7},
+    {"project":"falcons","scene":"indigo","subjectId":"B","x":-12,"y":4,"scale":0.93,"rotation":6},
+    {"project":"falcons","scene":"cologne","subjectId":"B","x":0,"y":-10,"scale":0.95,"rotation":3},
+    {"project":"faze","scene":"cologne","subjectId":"B","x":-4,"y":-20,"scale":0.92,"rotation":-5},
+    {"project":"jlu-duo","scene":"lakes","subjectId":"B","x":5,"y":2,"scale":1,"rotation":0}
+  ]
+}

@@ -1,0 +1,2005 @@
+<!doctype html>
+<html data-personal lang="zh-CN" data-edition="re-ignition">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>重燃测试作战 · 危机合约专属签名印花 · L4rGE</title>
+  <style>
+:root{--accent:#f8ee23;--text:#f4f5f5;--mute:#9da2a8;--line:#ffffff20;--mono:'Bahnschrift',Consolas,monospace;--pad:clamp(22px,3.05vw,66px);font-family:"Microsoft YaHei UI","PingFang SC","Microsoft YaHei",sans-serif;background:#101114;color:var(--text)}
+*{box-sizing:border-box}
+body{margin:0;min-height:630px;height:100vh;height:100dvh;display:grid;grid-template-rows:clamp(64px,8.3vh,90px) minmax(0,1fr) clamp(115px,16.3vh,174px)}
+button,input,select{color:inherit;font:inherit}
+button{cursor:pointer;appearance:none;border:none;line-height:1.2;background:none;display:flex;justify-content:center;align-items:center;gap:9px;padding:0;transition:color .16s,background-color .16s,border-color .16s}
+button:disabled{cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,.platform:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round;flex:none}
+.symbols{position:fixed;width:0;height:0}
+canvas{display:block}
+h1,h2,p{margin:0}
+[hidden]{display:none!important}
+header,footer,.brand,.actions,.stage-nav,.tools,.modes,.collection,.subhead,.byline,.footnote,.focusBar,.dlgHead,.search,.exportIntro,.resolution{display:flex;align-items:center}
+header{padding:0 var(--pad);justify-content:space-between;background:#101114;border-bottom:1px solid var(--line);position:relative;z-index:2}
+#crest{width:43px;height:40px;margin-right:12px}
+.brand b{font-size:22px;letter-spacing:.04em;font-weight:900;transform:skewX(-6deg)}
+.brand i{width:1px;background:#48494e;height:17px;margin:0 17px}
+.brand span{font-size:14px;letter-spacing:.09em;color:#c3c6cc}
+.actions{gap:clamp(22px,2.3vw,46px)}
+.actions button{font-size:14px;font-weight:600;height:39px}
+.counter{font:13px var(--mono);color:#aeb1b6;padding:3px 6px;background:#27292d}
+#catalogue:hover,.tools button:hover,footer>button:hover,.dismiss:hover{color:var(--accent)}
+.primary{background:var(--accent);clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%);color:#0d0e10}
+.primary:hover{background:#fffa86}
+.primary svg{stroke-width:2}
+#export{padding:0 21px;gap:0}
+#export svg{margin-right:9px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(410px,34vw,660px);min-height:0}
+#stage{isolation:isolate;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#414952 0%,#2c333d 34%,#1c2027 67%,#14161b 100%)}
+#stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff15 .84px,transparent 1px);background-size:6px 6px;mask-image:radial-gradient(ellipse,transparent 18%,black 96%);z-index:-1}
+.isobars{position:absolute;width:100%;height:100%;opacity:.115;stroke-width:.7;stroke:#a5bad9;z-index:-1}
+.stage-nav{position:absolute;inset:clamp(20px,3.2vh,42px) var(--pad) auto;justify-content:space-between;z-index:3;pointer-events:none}
+.modes,.tools{pointer-events:auto}
+.modes{padding:3px;gap:2px;background:#0a0c1085;border:1px solid #ffffff24;border-radius:3px;backdrop-filter:blur(10px)}
+.modes button{color:#afb3bc;height:32px;font-size:13px;gap:7px;padding:0 14px;border-radius:2px}
+.modes button[aria-pressed=true]{background:#e8ebed;color:#111418;font-weight:600}
+.modes button[aria-pressed=false]:hover{color:#fff}
+.modes svg{width:16px;height:16px}
+#goldLight button[aria-pressed=true]{background:#f0cd86;color:#241e17}
+@media(max-width:560px){
+  #stage:has(#goldLight:not([hidden])) .modes button{padding-inline:7px;gap:4px}
+  #stage:has(#goldLight:not([hidden])) .modes svg{display:none}
+}
+@media(max-width:350px){
+  #stage:has(#goldLight:not([hidden])) .modes button{padding-inline:4px;font-size:11px}
+}
+.tools{gap:10px}
+.tools button,.dismiss{width:36px;height:36px;display:grid;place-items:center;color:#c1c5cc;border:1px solid #ffffff20;background:#10111560;border-radius:2px}
+.tools button:hover{background:#14161c}
+.platform{position:absolute;inset:0;display:grid;place-items:center;perspective:1450px;touch-action:none;outline-offset:-3px!important;container-type:size;user-select:none;cursor:grab}
+.platform:active{cursor:grabbing}
+.planar .platform{cursor:default;touch-action:pan-y}
+.model{position:relative;width:min(78%,73vh);width:min(83cqw,79cqh);aspect-ratio:1;will-change:transform;top:0.45%;filter:drop-shadow(0px 16px 12px #05071155)}
+.model canvas{width:100%;height:100%;pointer-events:none}
+.shadow{position:absolute;width:50%;height:6%;bottom:6.2%;border-radius:50%;background:radial-gradient(ellipse,#02020985 0%,transparent 73%);filter:blur(7px);pointer-events:none}
+.planar .model{filter:none}
+.planar .shadow,.planar .isobars{display:none}
+#stage.planar{background-color:#292c31;background-image:conic-gradient(#ffffff05 25%,transparent 25% 50%,#ffffff05 50% 75%,transparent 75%);background-size:30px 30px}
+.footnote,.focusBar{position:absolute;bottom:3.6%;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.065em;gap:9px;color:#c3c6cd;white-space:nowrap;pointer-events:none}
+.footnote svg{height:16px;width:16px}
+.sep{display:inline-block;width:3px;height:3px;border-radius:50%;vertical-align:middle;background:#858b92;margin:0 11px}
+.focusBar{display:none}
+body.focus main{position:fixed;inset:0;z-index:5;grid-template-columns:100%}
+.focus aside,.focus header,.focus footer,.focus .footnote{display:none}
+.focus .focusBar{pointer-events:auto;display:flex;gap:15px;background:#10111599;padding:6px}
+.focusBar button{width:30px;height:30px}
+.focus .model{width:min(91cqw,84cqh)}
+aside{min-width:0;padding:0 clamp(30px,3.15vw,74px);display:flex;align-items:center;background:linear-gradient(115deg,#1c1e23,#151619 78%);border-left:1px solid var(--line)}
+.panel{width:100%;max-width:520px;margin:auto;--space:clamp(16px,2.45vh,35px)}
+.collection{color:var(--accent);font-size:13px;gap:11px;font-weight:600;letter-spacing:.08em}
+.collection i{transform:skewX(-23deg);display:inline-block;width:4px;height:13px;background:currentColor;box-shadow:7px 0,14px 0;margin:0 14px 0 2px}
+.collection span{opacity:.48;font:15px var(--mono)}
+.byline{margin:clamp(13px,2.26vh,23px) 0 5px;justify-content:space-between;align-items:baseline}
+h1{font-size:clamp(38px,min(6.2vh,3.9vw),74px);font-weight:800;letter-spacing:.035em;line-height:1.22}
+#serial{align-self:flex-end;color:#888e96;font:14px var(--mono);letter-spacing:.09em;white-space:nowrap;margin-bottom:5px}
+#serial b{color:#eee;font-size:18px;font-weight:500}
+#english{font:500 clamp(13px,1.14vw,20px) var(--mono);text-transform:uppercase;letter-spacing:.21em;color:#a8adb3}
+.finishes,.lighting{margin-top:var(--space);padding-top:var(--space);border-top:1px solid var(--line)}
+.subhead{font-size:14px;font-weight:600;gap:9px;line-height:21px}
+#finishTitle,.light output,#auto{margin-left:auto}
+#finishTitle,.light output{font:500 14px var(--mono);letter-spacing:.08em}
+#finishTitle:before{content:"";display:inline-block;width:6px;height:6px;transform:rotate(45deg);margin-right:9px;vertical-align:2px;background:currentColor}
+#swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:clamp(12px,1.9vh,22px)}
+.swatch{position:relative;flex-direction:column;gap:6px;padding:7px 3px 10px;font-size:13px;background:linear-gradient(155deg,#2c2e34,#222327);border:1px solid #ffffff17;min-width:0;color:#c0c3c9;border-radius:2px}
+.swatch canvas{width:min(95%,9vh);aspect-ratio:1}
+.swatch:after{content:"";height:3px;position:absolute;inset:auto -1px -1px;background:var(--tier)}
+.swatch:hover,.tile:hover{background-color:#33373e;border-color:#ffffff60;color:white}
+.swatch[aria-pressed=true],.tile[aria-pressed=true]{background:#353529;color:var(--accent);border-color:var(--accent)}
+.swatch[aria-pressed=true]:after{inset:auto 0 0}
+.tag{display:none;position:absolute;right:0;top:0;width:22px;height:22px;color:black;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%)}
+.tag svg{position:absolute;right:1px;top:1px;width:12px;height:12px}
+[aria-pressed=true]>.tag{display:block}
+.light output{font-size:15px;color:#ddd;letter-spacing:0}
+.light input[type=range]{appearance:none;display:block;width:100%;height:22px;margin:12px 0 0;cursor:pointer;background:transparent;--value:50%}
+.light input[type=range]::-webkit-slider-runnable-track{height:3px;background:linear-gradient(to right,var(--accent) var(--value),#46484e var(--value))}
+.light input[type=range]::-webkit-slider-thumb{appearance:none;width:12px;height:16px;margin-top:-6.5px;background:#f6f6f6;border:2px solid #fff;border-radius:1px;box-shadow:0 0 0 2px #121216}
+.light input[type=range]::-moz-range-track{height:3px;background:#46484e}
+.light input[type=range]::-moz-range-progress{height:3px;background:var(--accent)}
+#autoRow{margin-top:clamp(14px,2.65vh,32px)}
+#auto{width:40px;height:21px;padding:3px;background:#42444a;border-radius:12px;justify-content:flex-start}
+#auto i{width:15px;height:15px;background:#f6f6f6;border-radius:50%;transition:transform .2s}
+#auto[aria-checked=true]{background:var(--accent)}
+#auto[aria-checked=true] i{background:#111;transform:translateX(19px)}
+#autoRow:has([disabled]){opacity:.4}
+footer{background:#101114;gap:12px;padding:clamp(11px,2.25vh,30px) clamp(12px,1.6vw,32px);border-top:1px solid var(--line);min-width:0}
+footer>button{height:100%;width:34px;color:#b9bfc5;flex:none}
+#strip{flex:1;display:flex;scrollbar-width:none;overflow:auto;height:100%;gap:10px;scroll-snap-type:x proximity}
+#strip::-webkit-scrollbar{display:none}
+.tile{position:relative;flex-direction:column;gap:clamp(4px,.84vh,12px);min-width:0;color:#acb0b9;background:#1c1e22;border:1px solid var(--line);border-radius:2px;font-size:13px;scroll-snap-align:start;outline-offset:-2px!important}
+#strip .tile{height:100%;flex:0 0 clamp(114px,9.7vw,180px)}
+.tile canvas{width:78%;height:54%;object-fit:contain}
+.tile[aria-pressed=true]{background:linear-gradient(150deg,#3b3920,#26261e);font-weight:600}
+dialog{max-width:calc(100vw - 26px);max-height:90dvh;color:white;background:#191b1e;border:1px solid #ffffff30;padding:26px;border-radius:4px;box-shadow:0 15px 90px #0007}
+dialog::backdrop{background:#050609b8;backdrop-filter:blur(7px)}
+#library{width:1080px}
+#library[open]{display:flex;flex-direction:column}
+.dlgHead{gap:12px;margin-bottom:21px;flex:none}
+h2{font-size:22px}
+.count{font:16px var(--mono);color:var(--accent)}
+.dismiss{margin-left:auto}
+.search{gap:11px;background:#101114;padding:11px 15px;color:var(--mute);font-size:14px;border:1px solid var(--line)}
+.search input{background:transparent;border:none;padding:0;flex:1;color:white;outline:none}
+.search:focus-within{border-color:var(--accent)}
+#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:9px;margin-top:20px;overflow:auto;scrollbar-width:thin}
+#gallery .tile{height:104px;background-color:#24262b}
+#empty{text-align:center;padding:35px;color:#bbb}
+#out{width:432px}
+.exportIntro{background:#111317;gap:21px;padding:10px 12px}
+#proof{width:90px;height:90px}
+.exportIntro strong{font-size:17px}
+.exportIntro p,#working p{color:#a8adb5;font-size:13px;margin-top:6px}
+.resolution{font-size:14px;justify-content:space-between;margin:22px 0}
+select{background:#27292e;border:1px solid #ffffff30;padding:6px 11px}
+#choices button{width:100%;justify-content:flex-start;padding:14px;font-weight:600;font-size:14px}
+#choices button:not(.primary){border:1px solid var(--line);margin-top:9px}
+#choices button:not(.primary):hover{background:#313339}
+#choices small{font-weight:400;opacity:.8;margin-left:auto}
+#working{padding:25px 0}
+progress{accent-color:var(--accent);width:100%}
+#status{position:fixed;z-index:9;bottom:24px;left:50%;transform:translateX(-50%);padding:12px 25px;background:#eee;color:black;font-size:14px;white-space:nowrap;box-shadow:0 2px 30px #0008}
+@media(max-height:720px) and (min-width:851px){
+ .panel{--space:17px}.byline{margin-top:11px}#autoRow{margin-top:12px}.model{width:min(72cqw,77cqh)}
+}
+@media(max-width:1000px) and (min-width:851px){
+ main{grid-template-columns:minmax(0,1fr) 362px}aside{padding:0 23px}.stage-nav{inset:18px 18px auto}
+}
+@media(max-width:850px){
+ body{height:auto;min-height:100dvh;display:flex;flex-direction:column}
+ header{height:60px;flex:none;padding:0 17px}
+ #crest{width:32px;height:30px;margin-right:8px}.brand b{font-size:18px}.brand i,.brand span,.counter,.wide{display:none}
+ .actions{gap:16px}.actions button{height:33px;font-size:13px;gap:6px}.actions svg{width:15px}
+ #export{padding:0 13px}#export svg{margin-right:6px}
+ main{display:contents}
+ #stage{height:clamp(340px,48svh,660px);flex:none}
+ .stage-nav{inset:14px 15px auto}.tools{gap:6px}.tools button{width:31px;height:31px}.tools svg{width:16px}
+ .modes button{font-size:12px;height:26px;padding:0 10px}.modes svg{width:14px}
+ .model{width:min(83cqw,75cqh);top:2.2%}.footnote{bottom:3%;font-size:11px}
+ aside{padding:18px 20px 21px;border:none;border-top:1px solid var(--line);flex:1}
+ .panel{max-width:620px;--space:15px}
+ .who{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px}
+ .collection{font-size:11px;gap:6px;grid-area:1 / 2}.collection i{height:10px}
+ .byline{margin:0;display:contents}h1{font-size:28px;grid-area:1 / 1}#serial{grid-area:2 / 2;text-align:right;align-self:center;font-size:11px;margin:0}#serial b{font-size:13px}
+ #english{font-size:11px;grid-area:2 / 1;letter-spacing:.14em}
+ .finishes{border:0;padding-top:0}.finishes .subhead{display:none}
+ #swatches{margin:0;gap:6px}.swatch{padding:5px 2px 8px;gap:3px;font-size:12px}.swatch canvas{width:min(85%,6.5svh)}
+ .lighting{display:flex;gap:22px;align-items:center;padding-top:12px}.light{flex:1}#autoRow{margin:0}#auto{margin-left:1px}
+ .light input[type=range]{margin-top:4px}.subhead{font-size:12px;gap:6px}.light output{font-size:12px}
+ .subhead svg{width:16px}
+ footer{height:105px;flex:none;padding:9px 5px;gap:3px}#strip{gap:6px}#strip .tile{flex-basis:96px;font-size:12px}footer>button{width:24px}
+ body.focus{height:100dvh;overflow:hidden}.focus main{display:block}.focus #stage{height:100dvh}
+ dialog{padding:17px}#gallery{grid-template-columns:repeat(auto-fill,minmax(91px,1fr));gap:6px}#gallery .tile{height:85px}
+}
+@media(max-width:380px){.brand b{font-size:16px}.actions{gap:10px}.actions button{font-size:12px}.collection i{display:none}.lighting{gap:14px}.lighting svg{display:none}h1{font-size:25px}.exportIntro{gap:10px}.exportIntro p{font-size:11px}}
+
+#editions{position:absolute;left:50%;transform:translateX(-50%);display:flex;height:100%;gap:28px}
+#editions button{position:relative;color:#a6a7ac;padding:0 9px;font-weight:700;letter-spacing:.06em;font-size:15px}
+#editions button[aria-pressed=true],#editions button:hover{color:var(--accent)}
+#editions b{font:600 13px var(--mono);letter-spacing:.01em}
+#editions button[aria-pressed=true]:after{content:"";position:absolute;bottom:0;width:100%;height:3px;background:var(--accent)}
+[data-edition=re-ignition]{--accent:#ff6452}
+[data-edition=re-ignition] #stage:not(.planar){background:radial-gradient(ellipse at 48% 44%,#61312e 0%,#3a2629 37%,#241a1e 68%,#141317 100%)}
+[data-edition=re-ignition] #stage:before{background-image:radial-gradient(#ffb3a41e 1px,transparent 1.35px);background-size:7px 7px}
+[data-edition=re-ignition] .isobars{stroke:#ff755d;opacity:.14}
+[data-edition=re-ignition] aside{background:linear-gradient(125deg,#221f21,#171617 75%)}
+[data-edition=re-ignition] .primary:hover{background:#ff9c87}
+[data-edition=re-ignition] .swatch[aria-pressed=true],[data-edition=re-ignition] .tile[aria-pressed=true]{background:linear-gradient(145deg,#482522,#2b1c1c)}
+@media(max-width:910px){#editions{gap:16px}#editions button{padding:0 6px;font-size:14px}}
+@media(max-width:620px){
+ .brand b,#editions b{display:none}#editions{left:65px;transform:none;gap:14px}
+}
+@media(max-width:380px){#editions{gap:6px;left:50px}#editions button{font-size:13px}header{padding:0 10px}}
+.brand b{display:flex;flex-direction:column;gap:2px}
+.brand small{font:700 9px var(--mono);letter-spacing:.035em;color:#bbc0c6}
+#operation{font:13px/1.3 var(--mono);color:#b0b4ba;margin-top:7px}
+.light+.light{margin-top:clamp(10px,1.6vh,20px)}
+.light input[type=range]{margin-top:7px}
+@media(min-width:851px) and (max-height:760px){
+ .panel{--space:14px}
+ .byline{margin-top:8px}.light+.light{margin-top:7px}
+ .light input[type=range]{margin-top:2px}#operation{margin-top:4px}
+ #autoRow{margin-top:9px}#swatches{margin-top:9px}
+}
+@media(max-width:850px){
+ #operation{grid-column:1/-1;grid-row:3;font-size:11px;margin-top:3px}
+ .light+.light{margin-top:0}
+ .lighting{gap:15px}
+ .light{min-width:0}
+ .light input[type=range]{margin-top:4px}
+ .light svg{display:none}
+ #autoRow{flex-direction:column;gap:5px;font-size:11px}#autoRow svg{display:none}
+ .light .subhead{font-size:12px}
+ #stage{height:clamp(320px,46svh,630px)}
+ .focus #stage{height:100dvh}
+}
+@media(max-width:620px){.brand b{display:none}.collection i{display:none}}
+@media(max-width:380px){
+ .lighting{gap:10px}.collection{font-size:10px;letter-spacing:0}.who{gap:3px}
+ .panel h1{font-size:23px}.light .subhead{gap:2px;font-size:11px}
+ aside{padding-inline:14px}
+}
+
+/* Personal editions use a hand-signed heading in place of the roster. */
+[data-personal] body{grid-template-rows:clamp(64px,8.3vh,90px) minmax(0,1fr)}
+[data-personal] :is(#catalogue,#serial,footer){display:none}
+[data-personal] #operator canvas{width:clamp(168px,22vh,240px);max-width:100%;height:auto;margin-left:-5%}
+.autographs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:7px;font:500 13px "Microsoft YaHei UI","PingFang SC","Microsoft YaHei",sans-serif;text-transform:none}
+.autographs button{height:35px;color:#c3c6cc;background:#ffffff08;border:1px solid var(--line);border-radius:2px}
+.autographs button:hover{border-color:#ffffff60;color:white}
+.autographs button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,transparent);font-weight:600}
+[data-personal]:has(.autographs) #exportName{text-wrap:balance;word-break:keep-all}
+@media(min-width:851px) and (max-height:760px){
+  .autographs button{height:30px}
+}
+@media(max-width:850px){
+  [data-personal] #operator canvas{width:117px}
+  [data-personal] .collection{grid-area:1/2/3/3;justify-self:end}
+  [data-personal] #english{font-size:10px}
+  .who:has(.autographs) .collection{grid-area:1/2}
+  #english:has(.autographs){grid-area:2/1/3/-1;margin-top:4px}
+  .autographs{gap:6px;font-size:12px}
+  .autographs button{height:36px}
+}
+@media(max-width:380px){
+  [data-personal]:has(.autographs) .focusBar{gap:6px;letter-spacing:0;font-size:11px}
+  [data-personal]:has(.autographs) #exportName{font-size:14px}
+}
+</style>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5 M3 15v5h18v-5"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7z M3 7l9 5 9-5 M12 12v10"/></symbol>
+  <symbol id="flat" viewBox="0 0 24 24"><path d="M4 4h16v16H4z M4 4l16 16"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M4 4v6h6 M4 10a8.5 8.5 0 1 1 .6 6"/></symbol>
+  <symbol id="fullscreen" viewBox="0 0 24 24"><path d="M4 10V4h6 M14 4h6v6 M20 14v6h-6 M10 20H4v-6"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M10 4v6H4 M14 4v6h6 M14 20v-6h6 M10 20v-6H4"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14 M19 5 5 19"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v4 M12 19v4 M1 12h4 M19 12h4 M4 4l3 3 M17 17l3 3 M4 20l3-3 M17 7l3-3"/></symbol>
+  <symbol id="spin" viewBox="0 0 24 24"><path d="M12 17C6 17 2 15 2 12s4-5 10-5 10 2 10 5q0 3-5 4 M9 14l3 3-3 3 M12 3v9"/></symbol>
+  <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11" stroke-width="3"/></symbol>
+</svg>
+<header>
+  <div class="brand"><canvas id="crest" width="148" height="138"></canvas><b>危机合约<small>CONTINGENCY CONTRACT</small></b><i></i><span>专属签名印花 · L4rGE</span></div>
+  <nav id="editions" aria-label="切换作战系列">
+    <button data-set="re-ignition" title="重燃测试作战"><b>01</b>重燃</button>
+    <button data-set="indigo" title="浸蓝测试作战"><b>02</b>浸蓝</button>
+  </nav>
+  <div class="actions">
+    <button id="catalogue"><svg><use href="#grid"/></svg>干员图鉴<span class="counter"></span></button>
+    <button class="primary" id="export"><svg><use href="#save"/></svg>导出<span class="wide">印花</span></button>
+  </div>
+</header>
+<main>
+  <section id="stage" aria-label="印花检视">
+    <svg class="isobars" viewBox="0 0 1000 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <div class="stage-nav">
+      <div class="modes" role="group" aria-label="预览方式">
+        <button id="three" aria-pressed="true"><svg><use href="#cube"/></svg>3D 检视</button>
+        <button id="two" aria-pressed="false"><svg><use href="#flat"/></svg>平面</button>
+      </div>
+      <div class="modes" id="goldLight" role="group" aria-label="金色印花反射环境" hidden>
+        <button id="studioGold" aria-pressed="true" title="仓库灯光与天窗">仓库</button>
+        <button id="dayGold" aria-pressed="false" title="室外日光与天空">室外</button>
+      </div>
+      <div class="tools">
+        <button id="resetView" title="复位角度、光照和签名大小" aria-label="复位角度、光照和签名大小"><svg><use href="#reset"/></svg></button>
+        <button id="focusView" title="放大检视" aria-label="放大检视" aria-pressed="false"><svg><use href="#fullscreen"/></svg></button>
+      </div>
+    </div>
+    <div class="platform" id="platform" tabindex="0" role="group" aria-label="拖动旋转印花，也可以使用方向键调整角度，回车复位">
+      <div class="shadow"></div><div class="model"><canvas id="sticker" width="960" height="960"></canvas></div>
+    </div>
+    <div class="footnote"><svg><use href="#mouse"/></svg><span id="hint">拖动旋转<span class="sep"></span>双击复位</span></div>
+    <div class="focusBar">
+      <button id="focusPrev" aria-label="上一款印花"><svg><use href="#left"/></svg></button>
+      <span id="focusTitle"></span>
+      <button id="focusNext" aria-label="下一款印花"><svg><use href="#right"/></svg></button>
+    </div>
+  </section>
+  <aside>
+    <div class="panel">
+      <div class="who" aria-live="polite">
+        <div class="collection"></div>
+        <div id="operation"></div>
+        <div class="byline"><h1 id="operator"></h1><div id="serial"></div></div>
+        <div id="english"></div>
+      </div>
+      <div class="finishes">
+        <div class="subhead">印花材质<span id="finishTitle"></span></div>
+        <div id="swatches" role="group" aria-label="印花材质"></div>
+      </div>
+      <div class="lighting">
+        <div class="light">
+          <label class="subhead" for="signatureSize"><svg><use href="#fullscreen"/></svg>签名大小<output id="sizeValue" for="signatureSize">100%</output></label>
+          <input id="signatureSize" type="range" min="75" max="115" step="1" value="100">
+        </div>
+        <div class="light">
+          <label class="subhead" for="angle"><svg><use href="#sun"/></svg>光照方向<output id="degrees" for="angle">0°</output></label>
+          <input id="angle" type="range" min="-90" max="90" step="1" value="0">
+        </div>
+        <div class="subhead" id="autoRow">
+          <svg><use href="#spin"/></svg>自动旋转
+          <button role="switch" aria-label="自动旋转" aria-checked="false" id="auto"><i></i></button>
+        </div>
+      </div>
+    </div>
+  </aside>
+</main>
+<footer aria-label="切换干员">
+  <button id="prev" aria-label="上一位干员"><svg><use href="#left"/></svg></button>
+  <div id="strip"></div>
+  <button id="next" aria-label="下一位干员"><svg><use href="#right"/></svg></button>
+</footer>
+<dialog id="library" aria-labelledby="libTitle">
+  <div class="dlgHead"><h2 id="libTitle">干员图鉴</h2><span class="count"></span><button title="关闭" aria-label="关闭" class="dismiss"><svg><use href="#close"/></svg></button></div>
+  <label class="search"><svg><use href="#find"/></svg><input type="search" id="search" placeholder="搜索干员中文名或英文名" autocomplete="off" aria-label="搜索干员"></label>
+  <div id="gallery"></div>
+  <div id="empty" hidden>未找到匹配的干员</div>
+</dialog>
+<dialog id="out" aria-labelledby="outTitle">
+  <div class="dlgHead"><h2 id="outTitle">导出印花</h2><button title="关闭" aria-label="关闭" class="dismiss"><svg><use href="#close"/></svg></button></div>
+  <div class="exportIntro"><canvas id="proof"></canvas><div><strong id="exportName"></strong><p>正面平面图 · 透明背景 PNG</p></div></div>
+  <label class="resolution">图片尺寸<select id="size"><option value="1024">1024 × 1024</option><option value="2048">2048 × 2048</option><option value="512">512 × 512</option></select></label>
+  <div id="choices">
+    <button class="primary" data-kind="one">保存当前印花 <small>PNG</small><svg><use href="#save"/></svg></button>
+    <button data-kind="four">本期四档印花 <small>4 张 · ZIP</small><svg><use href="#save"/></svg></button>
+    <button data-kind="both">两期全部印花 <small></small><svg><use href="#save"/></svg></button>
+  </div>
+  <div id="working" hidden><progress value="0"></progress><p role="status"></p></div>
+</dialog>
+<div id="status" role="status" hidden></div>
+<script>
+// Shared die finishing, operation type and signature layout on a 1000-unit artboard.
+(() => {
+  'use strict';
+  const dark='#000006',foil='#ff0000',ink='#00ff00';
+  const glyphs={
+    R:[86,'M0 0H68L84 16V48L68 61L86 94H56L39 64H26V94H0Z M26 21V44H53L58 39V26L53 21Z'],
+    E:[77,'M0 0H77V21H26V36H69V56H26V73H77V94H0Z'],
+    '-':[43,'M0 37H43V57H0Z'],
+    I:[27,'M0 0H27V94H0Z'],
+    G:[87,'M21 0H87V22H33L26 29V65L33 72H61V58H44V39H87V94H21L0 73V21Z'],
+    N:[85,'M0 0H27L60 48V0H85V94H59L25 47V94H0Z'],
+    T:[82,'M0 0H82V23H54V94H28V23H0Z'],
+    D:[85,'M0 0H63L85 21V73L63 94H0Z M26 22V72H50L58 64V30L50 22Z'],
+    O:[90,'M20 0H70L90 20V74L70 94H20L0 74V20Z M32 22L26 28V66L32 72H58L64 66V28L58 22Z']
+  };
+  const path=d=>typeof d==='string'?new Path2D(d):d;
+  const fill=(g,p,c,rule='evenodd')=>{g.fillStyle=c;g.fill(path(p),rule)};
+  const edge=(g,p,c,w)=>{g.strokeStyle=c;g.lineWidth=w;g.stroke(path(p))};
+  const bar=(g,x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+  const banner=path('M135 665H865L928 716L906 810L812 866H188L94 810L72 716Z');
+  const tail=path('M362 841L500 959L638 841Z');
+  function lettering(name){
+    const line=new Path2D(),tracking=name.length>7?10:22;
+    let cursor=0;
+    for(const ch of name.toUpperCase()){
+      const [width,d]=glyphs[ch];
+      line.addPath(path(d),new DOMMatrix().translate(cursor,0));
+      cursor+=width+tracking;
+    }
+    return {line,width:cursor-tracking,span:name.length>7?677:585};
+  }
+  // Centring on the ink, with a weaker contribution from a long tail or stray dot.
+  // Measure the actual rolled contours, not the poster's axis-aligned crop.
+  function fit({w,h,d,angle=-.105,maxHeight=310,baseline=620,rule='evenodd'},shape,
+               {span=646,area=146000,mid=500}={}){
+    const cs=Math.cos(angle),sn=Math.sin(angle);
+    const pts=d.match(/\d+/g).map(Number);
+    let x0=Infinity,x1=-Infinity,y0=Infinity,y1=-Infinity;
+    for(let j=0;j<pts.length;j+=2){
+      const x=cs*pts[j]-sn*pts[j+1],y=sn*pts[j]+cs*pts[j+1];
+      x0=Math.min(x,x0);x1=Math.max(x,x1);y0=Math.min(y,y0);y1=Math.max(y,y1);
+    }
+    const W=x1-x0,H=y1-y0;
+    const mask=document.createElement('canvas'),s=214/Math.max(w,h);
+    mask.width=Math.ceil(s*w);mask.height=Math.ceil(s*h);
+    const g=mask.getContext('2d',{willReadFrequently:true});
+    g.scale(s,s);g.fill(shape,rule);
+    const alpha=g.getImageData(0,0,mask.width,mask.height).data;
+    let mass=0,mx=0,my=0;
+    for(let i=0;i<alpha.length/4;i++){
+      const a=alpha[4*i+3]/255;
+      mass+=a;mx+=a*(i%mask.width+.5);my+=a*(Math.floor(i/mask.width)+.5);
+    }
+    const coverage=mass/(s*s*W*H),density=Math.max(.87,Math.min(1.11,(.165/coverage)**.18));
+    const size=Math.min(span/W,maxHeight/H,Math.sqrt(area/(W*H))*density);
+    const cx=(mx*cs-my*sn)/(mass*s),cy=(mx*sn+my*cs)/(mass*s);
+    const dx=.63*(x0+x1)*.5+.37*cx,dy=.62*(y0+y1)*.5+.38*cy;
+    const extra=Math.max(.45,Math.min(3.4,4.6-16*coverage));
+    return (scale=1)=>{
+      const k=size*scale;
+      const X=500-Math.max(-23,Math.min(23,k*(dx-(x0+x1)*.5)))-k*(x0+x1)*.5;
+      const Y=Math.min(mid-dy*k,baseline-y1*k);
+      return {angle,x:X,y:Y,k,extra,width:W*k,height:H*k,bottom:Y+y1*k};
+    };
+  }
+  function dieEdge(g,p){
+    g.lineCap='round';g.lineJoin='round';
+    edge(g,p,dark,28);edge(g,p,foil,18);edge(g,p,dark,8);fill(g,p,dark);
+  }
+  function crest(g,p,top,scale){
+    g.save();g.translate(500,top);g.scale(scale,scale);
+    edge(g,p,dark,27/scale);edge(g,p,foil,15/scale);edge(g,p,dark,9/scale);
+    g.fillStyle='#00f';g.fill(p);edge(g,p,'#00f',1.45/scale);
+    g.restore();
+  }
+  function caption(g,text,y,width,height,color,center=500){
+    g.save();
+    g.font='bold 36px "Arial",sans-serif';g.textAlign='center';g.textBaseline='alphabetic';
+    const lengths=Array.from(text,ch=>g.measureText(ch).width);
+    const tracking=text.length>2?4:2;
+    const extent=lengths.reduce((a,b)=>a+b,0)+tracking*(text.length-1);
+    g.translate(center,y);g.scale(width/extent,height/26);g.fillStyle=color;
+    let x=-extent/2;
+    for(let i=0;i<text.length;i++){
+      g.fillText(text[i],x+lengths[i]/2,0);x+=lengths[i]+tracking;
+    }
+    g.restore();
+  }
+  function nameplate(g,title,number){
+    dieEdge(g,tail);
+    fill(g,'M400 853H600L500 938Z M437 861H563L500 915Z',foil);
+    fill(g,'M474 865H526L500 889Z',foil);
+    dieEdge(g,banner);
+    fill(g,'M108 804H892L810 852H190Z',foil);
+    for(const side of [-1,1]){
+      g.save();g.translate(500,0);g.scale(side,1);
+      bar(g,237,687,67,3,foil);
+      for(let j=0;j<3;j++){
+        const x=310+j*13;
+        fill(g,'M'+x+' 696l11 -16h7l-11 16Z',foil);
+      }
+      for(let j=0;j<2;j++){
+        const y=726+j*29;
+        fill(g,'M366 '+y+'l35 19 -4 18 -35 -19Z',foil);
+      }
+      bar(g,250,814,3,28,dark);
+      g.restore();
+    }
+    caption(g,'CONTINGENCY CONTRACT',698,446,19,foil);
+    g.save();
+    g.translate(509-title.span/2,714);
+    g.transform(title.span/title.width,0,-.19,.84,0,0);
+    fill(g,title.line,foil);
+    g.clip(title.line,'evenodd');
+    bar(g,-1,59,title.width+2,2.4,dark);
+    g.restore();
+    caption(g,'EXPERIMENTAL OPERATION',839,456,22,dark);
+    caption(g,'CC',840,39,23,dark,210);
+    caption(g,number,840,34,23,dark,790);
+  }
+  function make(inkData,op,number,layout){
+    const title=op&&lettering(op),shapes=inkData.map(o=>path(o.d));
+    const fits=inkData.map((o,i)=>fit(o,shapes[i],layout));
+    function finish(g,id,scale=1){
+      if(title)nameplate(g,title,number);
+      const {x,y,angle,k,extra}=fits[id](scale),p=shapes[id];
+      const {rule,outlinePixels:px}=inkData[id];
+      g.save();g.translate(x,y);g.rotate(angle);g.scale(k,k);
+      g.lineCap=g.lineJoin='round';
+      g.save();g.translate(0,7/k);edge(g,p,dark,25/k);fill(g,p,dark,rule);g.restore();
+      edge(g,p,layout?.keyline||'#86000a',25/k);edge(g,p,dark,21/k);fill(g,p,dark,rule);
+      // Limit the spread on detailed originals to about one output pixel:
+      // fine joins survive at icon size, dry-brush gaps stay open in the print.
+      const spread=(px?Math.min(2.7,px*1000/g.canvas.width):extra)+(layout?.weight||0);
+      fill(g,p,ink,rule);edge(g,p,ink,spread/k);
+      g.restore();
+    }
+    return {shapes,fits,finish};
+  }
+  window.StickerPrint={make,dieEdge,crest};
+})();
+</script>
+<script>
+// Editable cubic and quadratic ink outlines. Order matches preset.js.
+window.INK=[
+{w:1053,h:366,d:`
+M0 332 C35 275 102 170 151 89 L139 91 Q163 63 239 11 C205 58 109 202 71 268 C131 247 233 223 307 218 C272 237 235 250 187 263 C105 286 43 308 0 332 Z
+M209 205 L215 184 C260 144 352 71 396 31 Q399 28 402 31 L411 38 Q414 40 412 45 L366 147 C400 139 453 130 476 127 Q479 127 477 131 L461 161
+C474 149 495 129 508 130 Q520 131 516 150 Q524 152 547 132
+C591 78 675 10 743 7 C779 5 795 28 740 72 Q738 73 740 69 C761 37 770 26 745 27
+C702 29 630 74 577 129 C538 172 526 215 555 221 C587 230 688 172 739 126 C713 133 647 152 615 163 Q622 154 638 143 C675 127 745 105 770 101 Q774 100 777 105 L780 111 L770 119 Q733 169 692 233 Q681 216 712 171
+C657 212 594 248 553 243 C515 238 509 199 531 159 Q502 176 499 149
+C483 154 448 198 432 222 Q422 227 420 215 C427 191 443 163 454 141 Q413 156 356 169 C325 239 298 300 276 366 C279 325 303 237 329 176 Q276 189 214 209 Z
+M248 179 L340 153 L379 64 Q301 132 248 179 Z
+M801 65 L819 42 Q921 6 1000 0 L961 22 Q937 30 873 47 L832 109 Q900 87 945 82 L909 103 L815 136 L784 187 Q902 149 993 139 Q965 154 938 165 C881 180 805 203 757 220 L750 211 Q752 200 839 56 Z
+M338 344 Q351 328 369 320 C540 262 847 212 1053 207 C862 224 526 276 338 344 Z`},
+{w:1120,h:424,d:`
+M0 402 C1 370 59 327 105 292 C149 220 182 111 298 31 C343 0 372 12 336 74 C307 127 220 210 130 283 L94 340 C159 309 284 279 355 279 Q365 279 369 282 C304 287 148 327 63 374 C26 405 2 424 0 402 Z
+M14 388 Q50 366 89 315 Q32 358 14 388 Z
+M144 260 C209 205 297 125 328 55 Q343 23 324 36 C247 80 191 166 144 260 Z
+M266 267 Q266 259 272 254 Q340 189 443 103 Q461 94 449 127 L419 204 Q478 186 538 177 C495 193 452 206 413 222 Q387 286 373 325 Q370 309 387 251 L395 228 C354 240 299 263 274 271 Q266 273 266 267 Z
+M299 245 L401 210 L432 129 Q360 188 299 245 Z
+M459 269 Q463 257 489 206 C493 198 502 202 499 209 L489 230 C510 205 544 182 546 213 Q553 216 565 205
+C617 127 723 52 781 56 C813 58 807 89 766 122 Q762 124 766 118 C798 71 795 65 746 82
+C679 106 558 205 560 266 C562 323 709 234 760 176 Q700 195 627 225 Q631 217 649 204 C698 179 755 160 784 156 Q790 155 792 162 Q790 166 785 170 C764 207 739 243 712 292 Q709 272 729 230
+C686 269 613 315 571 303 C543 295 534 268 553 223 Q533 233 533 211 C511 220 483 253 469 277 Q460 283 459 269 Z
+M817 119 Q818 113 827 106 C884 80 963 60 992 67 Q937 86 881 102 L844 159 C886 147 927 138 957 141 Q927 154 832 179 Q798 234 796 248 C840 240 1022 155 1120 103 C1067 146 863 252 805 264 C777 271 762 261 810 185 L790 189 Q794 177 821 166 L861 108 Q838 117 817 119 Z`},
+{w:1162,h:337,d:`
+M2 278 C0 239 57 201 145 210 Q177 167 200 133 Q155 150 143 123 Q164 142 206 123 C242 67 278 2 318 2 C361 2 344 69 212 128 Q190 165 156 211 C214 220 293 259 361 208 C315 266 212 234 149 219 C99 280 3 337 2 278 Z
+M10 279 C13 314 95 272 138 218 C71 210 9 241 10 279 Z
+M219 118 C330 63 355 0 310 12 C279 21 248 72 219 118 Z
+M290 197 C294 181 434 98 475 56 Q484 52 478 64 Q445 121 425 165 Q469 157 507 155 Q511 155 508 161 L497 182
+Q533 143 544 155 Q547 158 545 166 Q554 173 590 146 C638 81 725 29 773 30 C808 30 810 55 768 91 Q763 94 767 87 C807 39 796 30 752 43 C669 67 561 159 573 218 C584 278 731 187 770 138 C723 149 684 169 650 183 Q653 176 663 170 C704 146 781 121 815 127 L781 136 C767 156 703 244 695 272 Q691 254 739 181 C692 223 593 278 567 229 C559 215 561 191 578 163 Q539 189 537 161 C518 167 492 196 479 215 Q471 219 473 209 L501 160 Q469 164 420 173 C402 207 383 246 373 290 Q369 260 408 176 C360 184 318 203 295 203 Q289 203 290 197 Z
+M302 195 Q371 176 413 167 L462 77 Q395 127 302 195 Z
+M941 67 C981 26 931 42 899 58 C823 95 797 140 883 117 Q904 111 904 119 Q904 123 891 126 C816 150 764 226 829 217 C907 207 1072 110 1162 125 C1060 121 909 220 829 226 C757 232 793 159 855 131 C771 134 861 53 928 37 C974 27 967 52 941 67 Z`}
+];
+</script>
+<script>
+// L4rGE, a single pen movement. Each cubic has two control points, an end
+// point and nib radii for the middle and end of the movement.
+(() => {
+  const start=[2,297,.42];
+  const curves=[
+    // L: fine approach and a long, pressed return.
+    [88,230,247,62,284,60,2.9,4.1],
+    [311,74,28,266,53,261,6.6,4.3],
+    [106,243,196,206,246,202,3.9,2.6],
+    // 4: lead into the descender first, fold up and cross through it.
+    [284,195,147,314,164,313,3.9,3.6],
+    [198,298,380,78,425,54,5.2,3.2],
+    [425,59,242,139,181,201,5,4.4],
+    [155,226,431,130,481,122,3.2,3.5],
+    // Lowercase r, keeping its shoulder low and loose.
+    [492,123,386,205,383,221,5.8,3.6],
+    [420,199,492,113,535,101,3.2,3.7],
+    [548,98,491,150,545,122,4.5,2.6],
+    // G: a shallow counter, then the fastest downward sweep.
+    [585,95,755,52,731,31,2.9,3.9],
+    [709,2,432,218,512,204,6,4.4],
+    [591,186,708,82,693,88,3.2,3.9],
+    [667,93,591,115,573,136,4.8,3.6],
+    [559,152,672,99,691,90,2.6,3.3],
+    [678,114,453,321,480,327,6.1,3.3],
+    [502,330,724,74,811,41,3,3.8],
+    // E and the back-swept exit, all without a pen lift.
+    [868,20,968,1,963,17,3.8,3.5],
+    [958,28,846,41,816,40,4.3,3.5],
+    [793,44,704,136,721,136,5.5,3.5],
+    [743,131,871,71,857,68,3.1,3.6],
+    [835,66,643,203,660,208,5.6,4.1],
+    [743,196,953,112,1037,113,3.1,3.4],
+    [1060,124,568,221,273,319,4.1,.36]
+  ];
+  const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+  const mix=(a,b,t)=>a+(b-a)*t;
+  // Sample along arc length so slow reversals stay round at any resolution.
+  const samples=[start];
+  for(const [u,v,j,k,x,y,mid,r] of curves){
+    const [a,b,pressure]=samples.at(-1);
+    const count=Math.ceil((Math.hypot(u-a,v-b)+Math.hypot(j-u,k-v)+Math.hypot(x-j,y-k))*2);
+    let length=0,last=[a,b];
+    const row=[];
+    for(let i=1;i<=count;i++){
+      const t=i/count,s=1-t;
+      const p=[s**3*a+3*s*t*(s*u+t*j)+t**3*x,s**3*b+3*s*t*(s*v+t*k)+t**3*y];
+      length+=dist(last,p);
+      row.push([...p,length]);
+      last=p;
+    }
+    for(const [X,Y,d] of row){
+      const t=d/length;
+      const f=(.5-.5*Math.cos(2*Math.PI*t))**(pressure<1||r<1?.54:1);
+      samples.push([X,Y,t<.5?mix(pressure,mid,f):mix(r,mid,f)]);
+    }
+  }
+  const dots=[start];
+  let rest=1.35;
+  for(let i=1;i<samples.length;i++){
+    const a=samples[i-1],b=samples[i],length=dist(a,b);
+    while(rest<=length){
+      dots.push(a.map((v,j)=>mix(v,b[j],rest/length)));
+      rest+=1.35;
+    }
+    rest-=length;
+  }
+  if(dist(dots.at(-1),samples.at(-1))>.01)dots.push(samples.at(-1));
+
+  // Two rails around one centreline. Winding fill keeps the crossovers solid.
+  function rail(points){
+    const out=[];
+    let prior;
+    for(let i=0;i<points.length;i++){
+      const [x,y,r]=points[i],next=points[i+1];
+      const angle=next?Math.atan2(next[1]-y,next[0]-x):prior+Math.PI;
+      let turn=i?angle-prior:0;
+      if(turn>Math.PI)turn-=2*Math.PI;
+      if(turn< -Math.PI)turn+=2*Math.PI;
+      const steps=Math.max(1,Math.ceil(turn/.19));
+      for(let m=1;m<=steps;m++){
+        const a=angle-turn*(1-m/steps);
+        out.push([x+r*Math.sin(a),y-r*Math.cos(a)]);
+      }
+      prior=angle;
+    }
+    return out;
+  }
+  const hull=[...rail(dots),...rail([...dots].reverse())];
+  // Remove redundant points on the long, nearly straight strokes.
+  const border=[hull[0]];
+  function compact(a,b){
+    const [x,y]=hull[a],dx=hull[b][0]-x,dy=hull[b][1]-y;
+    let pos=-1,max=.075;
+    for(let i=a+1;i<b;i++){
+      const X=hull[i][0]-x,Y=hull[i][1]-y;
+      const t=Math.max(0,Math.min(1,(X*dx+Y*dy)/(dx*dx+dy*dy||1)));
+      const error=Math.hypot(X-dx*t,Y-dy*t);
+      if(error>max){pos=i;max=error}
+    }
+    if(pos<0)border.push(hull[b]);
+    else {compact(a,pos);compact(pos,b)}
+  }
+  compact(0,hull.length-1);
+  const axis=j=>border.map(p=>p[j]);
+  const x0=Math.min(...axis(0))-2,y0=Math.min(...axis(1))-2;
+  const w=Math.ceil((Math.max(...axis(0))-x0+2)*10),h=Math.ceil((Math.max(...axis(1))-y0+2)*10);
+  const pair=([x,y])=>[Math.round((x-x0)*10),Math.round((y-y0)*10)];
+  const points=dots.map(([x,y,r])=>[(x-x0)*10,(y-y0)*10,r*10]);
+  const center='M'+pair(start).join(' ')+' C'+curves.flatMap(([u,v,j,k,x,y])=>[...pair([u,v]),...pair([j,k]),...pair([x,y])]).join(' ');
+  const d='M'+border.map(p=>pair(p).join(' ')).join(' L')+'Z';
+  window.L4pen={w,h,center,d,points};
+})();
+</script>
+<script>
+// Keep the original slant of each signed version. The wider monoline style
+// needs a little more stroke support when the print is reduced to icon size.
+window.ROSTER=['斜锋','回环','流线'].map(style=>({name:'L4rGE-'+style,en:'L4rGE',style}));
+Object.assign(INK[0],{angle:-.012,outlinePixels:1.35});
+Object.assign(INK[1],{angle:0,outlinePixels:1.8});
+Object.assign(INK[2],{angle:-.013,outlinePixels:3.9});
+const {w,h,d}=window.L4pen;
+window.INK.unshift({w,h,d,rule:'nonzero',angle:0,outlinePixels:1.65});
+window.ROSTER.unshift({name:'L4rGE-连锋',en:'L4rGE',style:'连锋'});
+</script>
+<script>
+// One print plate, three material channels. Red = foil, green = signature, blue = enamel.
+// Geometry in a 1000 unit square. Transparent pixels are outside the die.
+(() => {
+  const INK=window.INK,roster=window.ROSTER;
+  const tau = Math.PI * 2;
+  const foil = '#f00', carbon = '#000006';
+  const die = 'M469 56Q500 30 531 56L688 193L750 137L815 146L805 206L857 262H898V335L963 397Q987 421 965 448L739 693L500 823L261 693L35 448Q13 421 37 397L102 335V262H143L195 206L185 146L250 137L312 193Z';
+  // This half of the mark is drawn in poster coordinates, around the vertical centre.
+  const left = [
+    'M1905 431H1916V524H1905Z M1880 524H1905V554H1880Z',
+    'M1893 478V507Q1886 510 1880 518L1860 499Q1874 484 1893 478Z',
+    'M1777 443H1804C1804 473 1830 499 1861 499V554H1833V522C1800 511 1777 480 1777 443Z',
+    'M1768 485H1789V506H1768Z M1714 528H1742V506H1767Q1783 553 1837 554L1863 601Q1847 597 1828 609L1796 554H1714Z',
+    'M1773 554H1786L1821 615Q1801 636 1811 665L1786 679Q1775 655 1784 622H1813Z',
+    'M1770 597H1798L1784 622Z M1728 712L1786 679L1794 692L1736 725Z',
+    'M1794 692L1819 678Q1837 696 1866 691L1920 786V809L1858 701L1847 720Q1813 717 1794 692Z',
+    'M1758 745H1782L1770 766Z M1782 728H1813L1798 755Z',
+    'M1862 601H1876V619H1885Q1888 628 1896 634H1887Q1878 628 1876 619H1868V631L1858 637Q1855 625 1869 612Z',
+    'M1876 601Q1880 581 1905 568V554H1920V565Q1894 565 1885 601Z',
+    'M1867 651L1875 646H1896L1920 666H1898L1893 654Q1879 657 1867 651Z',
+    'M1873 689Q1891 682 1898 666L1920 704V771Z'
+  ].join(' ');
+  const core = 'M1905 568Q1920 562 1935 568L1935 584Q1946 590 1948 601H1956V619H1948Q1943 632 1935 634H1944V646L1920 666L1896 646V634H1905Q1897 632 1892 619H1884V601H1892Q1895 590 1905 584Z M1911 637H1929L1920 643Z M1896 634L1920 655L1944 634V646L1920 666L1896 646Z';
+  const emblem = new Path2D();
+  const translate = (x,y,s,t=s) => new DOMMatrix([s,0,0,t,x,y]);
+  for (let s of [1,-1]) emblem.addPath(new Path2D(left), translate(-1920*s,-431,s,1));
+  emblem.addPath(new Path2D(core), translate(-1920,-431,1));
+  const operation='Indigo';
+  const print=StickerPrint.make(INK,operation,'02');
+  function plate(c,id,scale=1) {
+    const ctx = c.getContext('2d');
+    const k = c.width/1000;
+    ctx.setTransform(k,0,0,k,0,0);
+    ctx.clearRect(0,0,1000,1000);
+    ctx.lineJoin='round';
+    function draw(d,color,sw=0,stroke=carbon,rule='nonzero'){
+      const p=typeof d==='string' ? new Path2D(d) : d;
+      if(sw){ctx.strokeStyle=stroke;ctx.lineWidth=sw;ctx.stroke(p)}
+      if(color){ctx.fillStyle=color;ctx.fill(p,rule)}
+    }
+    function group(x,y,sx,sy,fn){
+      ctx.save(); ctx.translate(x,y); ctx.scale(sx,sy);fn();ctx.restore();
+    }
+    const ring=(x,y,r,w,color)=>{
+      ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.strokeStyle=color;ctx.lineWidth=w;ctx.stroke();
+    };
+    const chip = (x,y,w,h,color)=>{ctx.fillStyle=color;ctx.fillRect(x,y,w,h)};
+    const dot = (x,y,r,color)=>{
+      ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fillStyle=color;ctx.fill();
+    };
+    StickerPrint.dieEdge(ctx,die);
+    ctx.save();ctx.clip(new Path2D(die));
+    draw('M500 53L960 426L500 925L40 426Z','#250020',6,foil);
+    for(let i=0;i<18;i++) ring(500,409,154+i*15,i%4===0?3:1.6,'#7a000c');
+    for(let s of [-1,1]){
+      group(500,0,s,1,()=>{
+        draw('M20 109L419 437L26 872L14 860L400 437L16 119Z',foil);
+        for(let j=0;j<20;j++){
+          let x=40+j*18,y=117+j*14.8;
+          draw('M'+x+' '+y+'l13 11 -22 12 -10 -9Z',j%4===1?foil:'#800013');
+        }
+        // Small nested wave crests climbing the flanks.
+        for(let j=0;j<7;j++)for(let i=-1;i<4;i++){
+          let x=130+i*140+(j%2)*70,y=347+j*54;
+          ctx.beginPath();ctx.arc(x,y,70,Math.PI,2*Math.PI);
+          ctx.fillStyle='#15001c';ctx.fill();
+          for(let m=0;m<5;m++){
+            ctx.beginPath();ctx.arc(x,y,68-m*12,Math.PI,2*Math.PI);
+            ctx.lineWidth=m===0?5:2.5;ctx.strokeStyle=m===0?foil:'#99000e';ctx.stroke();
+          }
+          dot(x,y,7,foil);
+        }
+        // Drawn wave with a forked tip, foam and parallel engraved lines.
+        group(27,5,1,1,()=>{
+          draw('M27 532C128 413 220 520 284 403C308 362 376 360 398 407Q370 390 351 405Q393 416 374 449Q369 428 344 434Q360 450 343 461C339 427 292 493 331 547C393 621 431 572 469 568L466 793H31Z',carbon,9,foil);
+          draw('M65 548C140 460 245 512 287 423Q299 403 324 398Q280 427 289 492C239 496 163 591 65 548Z',foil);
+          for(let j=0;j<14;j++){
+            let y=568+j*13;
+            draw('M60 '+y+' C170 '+(y-44)+' '+(222-j*3)+' '+(576+j*12)+' '+(275-j*2)+' '+(477+j*16)+' C'+(301-j*3)+' '+(576+j*10)+' 347 '+(640+j*12)+' 452 '+(586+j*11),null,j%4===0?6:2.6,j%3===0?foil:'#920005');
+          }
+          draw('M119 612C143 549 213 583 223 517Q268 561 228 613C231 572 202 609 189 579Q184 611 156 595L153 621Z',foil);
+          for(const [x,y,r] of [[257,409,6],[271,389,9],[316,360,5],[227,440,3],[293,370,3],[365,467,6],[357,488,3],[155,539,8],[235,526,5],[183,542,4],[120,541,3]])dot(x,y,r,foil);
+        });
+      });
+    }
+    // The centre stays dark, separating the crest from the wave engraving.
+    draw('M500 81L810 382L500 754L190 382Z',carbon,12,carbon);
+    draw('M500 89L792 382L500 735L208 382Z','#00002a',4,foil);
+    for(let r of [205,215,225,251])ring(500,400,r,3,r===225?foil:'#49002f');
+    for(let i=0;i<96;i++){
+      group(500,400,1,1,()=>{
+        ctx.rotate(tau*i/96);
+        chip(-1.6,226,3.2,i%6?7:22,i%6?'#850003':foil);
+      });
+    }
+    for(let i=0;i<14;i++) for(let j=0;j<27;j++){
+      let x=500+(j-13)*13+(i%2)*6.5;
+      if(Math.abs(x-500)<i*13+10)dot(x,146+i*13,1.3+i*.14,'#000076');
+    }
+    ctx.restore();
+    // Enamel inlay traced from the supplied INDIGO mark.
+    StickerPrint.crest(ctx,emblem,98,1.71);
+    print.finish(ctx,id,scale);
+  }
+  window.StickerArt={plate,emblem,shapes:print.shapes,fits:print.fits,red:false};
+  window.EDITIONS={};
+  window.EDITIONS['indigo']={name:'浸蓝测试作战',operation,
+    slogan:'潮起云涌',art:window.StickerArt,ink:INK,roster,first:'陈千语'};
+})();
+</script>
+
+
+<script>
+// Original 1125 × 2436 poster coordinates. The vertical rails and halftone are separate.
+window.RE_IGNITION_MARK = [
+  // Broken perimeter and twin diagonal bars.
+  'M332.5 1613.6L448.6 1613.6L465 1635L375 1635L432.2 1734.5L419.7 1764.8Z',
+  'M666.6 1613.6L800.4 1613.6L766 1672.9L735.7 1674.2L758.2 1635L661.7 1635Z',
+  'M496.4 1897.6L515.8 1879.8L566.3 1967.2L597.3 1913.5L611.1 1941.5L566.3 2018.8Z',
+  'M491.5 1553.9L524.6 1528.7L614.8 1646.7L592.7 1685.5Z',
+  'M449.4 1585.8L482.5 1560.6L586.8 1696.6L564.7 1734.9Z',
+  'M468.5 1692.2L518.9 1678.4L431.5 1889.9L393.2 1874.4Z',
+  'M508.4 1734.8L552.8 1722.6L545.1 1753.6L522.8 1806.8L466.6 1904.5L442 1894.6Z',
+  // Small facets around the central motif.
+  'M611.3 1613.6L628 1613.6L621 1626.2Z',
+  'M603.2 1692L649.1 1613.6L634.6 1675.2Z',
+  'M710.1 1738.5L734.9 1726L700.9 1785.9L684.2 1768.5C696.6 1760.8 705.7 1750.7 710.1 1738.5Z',
+  'M623.7 1768.3L659.7 1767.6L703.7 1814.8L640.9 1800.1Z',
+  'M652.5 1820.5L677.6 1826.4L642 1887.8L641 1859.2C649.7 1848.2 653.3 1835.7 652.5 1820.5Z',
+  'M501.2 1869.5L547.9 1788.4L548.3 1825.3Z',
+  // Both round heads, their tapered points and the curved hub share a single outline.
+  'M560.1 1767.7L591 1713.6C597.4 1717.6 602.1 1723.3 604.6 1730.1L622.2 1716.7C623 1696.8 638.9 1681.3 659.5 1681.3C670 1681.3 679.8 1685.6 686.8 1693.6L765.5 1689.7L696.3 1725.4C693.2 1742.9 678.4 1755.7 659.3 1755.7C645.8 1755.7 633.9 1749 627.4 1737.9L605.7 1735.3C609.1 1750 601.6 1763.2 587.8 1768.9L588.4 1774.5L600.3 1788C620.2 1788.9 635.6 1804.9 635.6 1825.1C635.6 1836.4 630.8 1845.8 623.2 1852.7L626.6 1930.3L591.1 1861.7C574.1 1858.3 561.1 1843.5 561.1 1825.1C561.1 1812.1 567.5 1800.8 577.7 1794.1L581.1 1771.1C574.3 1772.4 566.2 1771 560.1 1767.7Z',
+  // Upper left and right wings.
+  'M279 1578.3L318 1600.8L300.2 1600.8L304.5 1608.8L272.2 1590.1Z',
+  'M280 1617.1L325 1643.1L338.6 1666.6L273.2 1628.9Z',
+  'M276.4 1634.1L341.6 1671.8L355.2 1695.3L271.9 1647.2Z',
+  'M241 1632.8L358 1700.4L371.6 1723.9L234.2 1644.6Z',
+  'M813 1600.8L861 1573L867.8 1584.8L825 1609.5L830 1600.8Z',
+  'M805 1643.6L892 1593.4L898.8 1605.1L791.4 1667.2Z',
+  'M788.5 1672.2L820 1654.1L826.8 1665.8L774.9 1695.8Z',
+  'M772 1700.9L839 1662.2L845.8 1674L758.4 1724.4Z',
+  // Lower left and right wings.
+  'M349 1868.7L384.5 1848.2L376 1868.8L355.8 1880.4Z',
+  'M275 1930.5L374.4 1873.1L368.6 1887.2L373.9 1889.1L281.8 1942.3Z',
+  'M316.6 1925.6L376 1891.3L393.5 1896.9L323.4 1937.4Z',
+  'M341.6 1930.3L396.3 1898.7L414 1904.2L348.4 1942Z',
+  'M264.3 1994L416 1906.4L433.5 1912L271.1 2005.8Z',
+  'M701.5 1822.2L893.5 1933.1L886.7 1944.9L694.7 1834Z',
+  'M693.2 1836.6L768.5 1880L761.7 1891.8L686.4 1848.3Z',
+  'M684.9 1850.9L871.5 1958.6L864.7 1970.4L678.1 1862.6Z',
+  'M676.6 1865.2L880 1982.6L873.2 1994.4L669.8 1877Z',
+  'M668.3 1879.5L857.9 1989L851.1 2000.7L661.5 1891.3Z'
+].join(' ');
+</script>
+<script>
+// Artwork masks. Foil (R), handwritten ink (G) and the operation insignia (B)
+// receive different lighting from the material shader.
+(() => {
+  const INK=window.INK,roster=window.ROSTER;
+  const black='#000006',foil='#ff0000';
+
+  const emblem=new Path2D();
+  emblem.addPath(new Path2D(RE_IGNITION_MARK),new DOMMatrix().scale(.615).translate(-566.5,-1528.7));
+  // The cut follows the fire tips above and the descending chevrons below.
+  const die=new Path2D(
+    'M28 238L69 198L140 229L117 124Q234 153 316 220L307 133L366 152Q376 101 504 33Q483 103 534 130L592 68L670 162L659 220Q746 152 900 110L866 245L943 211L971 257L885 386L940 362L912 483L970 600L843 693L500 823L143 693L30 612L90 478L55 362L111 393Z');
+  const operation='Re-Ignition';
+  const print=StickerPrint.make(INK,operation,'01');
+  function plate(c,id,scale=1) {
+    const ctx=c.getContext('2d'),dpi=c.width/1000;
+    ctx.setTransform(dpi,0,0,dpi,0,0);ctx.clearRect(0,0,1000,1000);
+    ctx.lineJoin='round';ctx.lineCap='round';
+    const draw=(d,fill,weight=0,outline=black,rule='nonzero')=>{
+      const path=typeof d==='string'?new Path2D(d):d;
+      if(weight){ctx.strokeStyle=outline;ctx.lineWidth=weight;ctx.stroke(path)}
+      if(fill){ctx.fillStyle=fill;ctx.fill(path,rule)}
+    };
+    function group(x,y,s,t,fn){
+      ctx.save();ctx.translate(x,y);ctx.scale(s,t);fn();ctx.restore();
+    }
+    function dot(x,y,r,color){
+      ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();
+    }
+    function flare(x,y,sz){
+      group(x,y,sz,sz,()=>draw('M0 -19Q1 -1 12 0Q1 1 0 19Q-1 1 -12 0Q-1 -1 0 -19Z',foil));
+    }
+    StickerPrint.dieEdge(ctx,die);
+    ctx.save();ctx.clip(die);
+    // A spot screen fades towards the centre of the emblem.
+    draw('M74 200L109 83L450 245L500 47L590 172L941 80L947 392L820 733H201L55 397Z','#260011');
+    for(let j=0;j<38;j++){
+      for(let i=0;i<58;i++){
+        const x=37+16*i+(j%2)*8,y=120+j*16;
+        const r=1+5.1*Math.abs(x-500)/500;
+        dot(x,y,r,'#810004');
+      }
+    }
+    // The three rising slashes on the operation poster continue through the crest.
+    draw('M338 223C376 123 387 127 494 51C461 124 542 141 515 190C567 146 541 116 594 89C572 168 675 173 661 253L541 331Z',foil,13,black);
+    draw('M395 188Q419 128 466 107Q436 133 474 175L483 230Z M546 200Q595 153 584 128C587 171 665 221 605 261Z',black);
+    draw('M108 265L500 147L894 265L746 673L500 917L252 673Z',black,5,foil);
+    for(const side of [-1,1]){
+      group(500,0,side,1,()=>{
+        // Engraved housing and speed stripes.
+        draw('M0 152L236 224L321 296L0 786Z','#170012',3,'#890014');
+        draw('M0 168L189 229H0Z','#66000e');
+        for(let j=0;j<7;j++){
+          const x=49+j*20;
+          draw('M'+x+' 239l13 0 -60 105 -13 0Z','#340006');
+        }
+        for(let j=0;j<10;j++){
+          const x=295+j*21;
+          draw('M'+x+' 396l11 -6 45 109 -19 0Z','#660010');
+        }
+        // Each side is a cut flame with two curling ribbons of foil.
+        draw('M291 669C301 539 505 535 463 576Q478 521 393 465Q397 507 369 501C357 454 453 474 419 390C393 431 352 412 383 364L461 249L368 273C348 244 367 177 381 131C290 181 284 207 272 250C263 211 239 196 197 194C239 239 221 272 243 308C207 302 192 279 180 262C176 375 309 416 278 493Q243 456 194 452C242 490 177 599 291 669Z',foil,8,black);
+        draw('M305 620Q304 553 390 515C373 540 392 542 408 541Q357 568 305 620Z M321 457Q328 421 351 400Q321 411 287 378C317 410 290 429 321 457Z M246 257Q303 291 318 217L354 165C308 260 359 274 314 354Q318 306 246 257Z',black);
+        draw('M414 311C355 381 373 439 330 486C369 418 340 397 414 311Z M291 590C317 539 370 530 345 468Q389 510 328 551Z M415 417Q416 457 392 475Z',black);
+        draw('M366 348L370 368L353 380Z M384 533L404 511L385 522Z M399 293L392 309L410 297Z',black);
+        for(let i=0;i<5;i++)dot(310+i*6,519-i*10,4-i*.52,black);
+        draw('M280 683C310 596 395 593 460 591L425 623L337 663L395 625Q345 638 280 683Z',foil);
+        draw('M212 645Q142 606 153 562Q168 577 178 571Q135 509 192 475Q176 507 208 516L245 603Z',foil);
+        draw('M149 636L88 588L45 591Z M340 229L360 199L357 232Z M294 178L302 147L330 141Z',foil);
+        for(let j=0;j<7;j++){
+          const x=310+j*19;
+          draw('M'+x+' 682l29 -17 7 0 -29 17Z',foil);
+        }
+        for(const [x,y,z] of [[95,226,.6],[390,446,.95],[355,540,.47],[299,326,.47],[406,579,1.12],[156,625,.53],[65,596,1.3]])flare(x,y,z);
+        for(let j=0;j<23;j++){
+          const x=119+(j*79)%298,y=274+(j*68)%366;
+          draw('M'+x+' '+y+'l'+(6+j%4)+' -14 -1 10Z',j%3?'#ad0002':foil);
+        }
+      });
+    }
+    // Recess behind the operation mark.
+    draw('M213 247H787L500 744Z',black,10,'#6c0007');
+    draw('M247 266H753L500 709Z','#35000b',4,foil);
+    for(let i=0;i<12;i++)draw('M'+(256+i*9)+' '+(278+i*5)+'H'+(744-i*9)+'L500 '+(697-i*10)+'Z',null,1.8,'#78000e');
+    ctx.restore();
+    StickerPrint.crest(ctx,emblem,116,2.04);
+    print.finish(ctx,id,scale);
+  }
+  window.StickerArt={plate,emblem,shapes:print.shapes,fits:print.fits,red:true};
+  window.EDITIONS['re-ignition']={name:'重燃测试作战',operation,
+    slogan:'所谓极限，只存在于突破之前',art:window.StickerArt,ink:INK,roster,first:'余烬'};
+})();
+</script>
+<script>
+// Directional lighting, spectral diffraction and glitter. The controls are physical tilts in degrees.
+(() => {
+const vertex = `
+attribute vec2 pt;
+varying vec2 uv;
+void main(){
+  gl_Position=vec4(pt,0.,1.);
+  uv=vec2(pt.x,-pt.y)*.5+.5;
+}`;
+const fragment = `
+precision highp float;
+uniform vec2 tilt;
+uniform float pitch;
+uniform int style;
+uniform bool red;
+uniform sampler2D plate;
+varying vec2 uv;
+float hash(vec2 p){
+  vec3 q=fract(vec3(p.xyx)*vec3(.1031,.1030,.0973));
+  q+=dot(q,q.yzx+33.33);
+  return fract((q.x+q.y)*q.z);
+}
+float peak(float x, float w){return exp(-x*x/(w*w));}
+vec3 spectrum(float phase){
+  vec3 p=.5+.5*cos(6.283185*(phase-vec3(0.,.333,.667)));
+  return .065+1.05*pow(p,vec3(.82));
+}
+float sparkle(vec2 p,vec2 t){
+  vec2 cell=floor(p);
+  vec2 pos=fract(p)-.5;
+  float seed=hash(cell);
+  float light=peak(sin(seed*175.4+6.*t.x+7.*t.y),.18);
+  return light*(1.-smoothstep(.1,.47,length(pos)))*step(.48,seed);
+}
+void main(){
+  vec4 p=texture2D(plate,uv);
+  if(p.a<.005){gl_FragColor=vec4(0.);return;}
+  vec2 q=uv-.5;
+  vec2 t=tilt;
+  float grain=hash(floor(uv*1360.))-.5;
+  float s=dot(q,vec2(.86,-.52))-.225+.94*t.x+.63*t.y;
+  float spec=peak(s,.12)+.5*peak(s+.48,.06);
+  float shine=peak(s,.024)+.6*peak(s-.058,.009);
+  float diffuse=.5+.5*cos(5.*q.y+1.1+dot(t,vec2(2.,3.)));
+  float axis=dot(q,vec2(.64,.73))+.74*t.x-.57*t.y;
+  float angle=atan(q.y+.09,q.x+.00001);
+  float fine=sin(1360.*axis)*.02;
+  vec3 metal,signet,enamel,reflection=vec3(0.);
+  vec3 ground=mix(vec3(.013,.019,.038),vec3(.074,.091,.142),diffuse);
+  float metalMask=p.r,ink=p.g,coat=p.b,blank=max(0.,1.-p.r-p.g-p.b);
+  float grainPower=.04;
+  if(red && style==0){
+    ground=vec3(.054,.015,.021);
+    metal=mix(vec3(1.,.088,.041),vec3(.895,.027,.052),smoothstep(.1,.55,uv.y));
+    if(uv.y>.676 && uv.y<.796)metal=vec3(1.,.953,.889);
+    enamel=vec3(.92,.85,.79)+.08*diffuse;
+    signet=vec3(1.,.993,.95);
+    reflection+=.03*spec;
+  } else if(red && style==1){
+    float grit=hash(floor(uv*340.));
+    float flash=sparkle(uv*151.,t)+.7*sparkle(uv*248.,-t.yx);
+    vec3 spark=vec3(1.,.84,.69);
+    metal=mix(vec3(.69,.032,.095),vec3(1.,.501,.278),.46*grit+.26*diffuse+.35*spec);
+    if(uv.y>.676 && uv.y<.796)metal=mix(vec3(.99,.50,.33),vec3(1.,.94,.85),.3+.28*spec+.38*grit);
+    if(uv.y>=.798 && uv.y<.84)metal=mix(metal,vec3(1.,.56,.24),.64);
+    metal+=flash*spark*1.85;
+    enamel=mix(vec3(.88,.074,.18),vec3(1.,.77,.61),.41*diffuse+.46*grit)+flash*spark;
+    ground=vec3(.062,.013,.023)+vec3(.34,.017,.035)*pow(grit,2.)+.37*flash*spark;
+    signet=vec3(1.,.951,.882)+.22*spec;
+    reflection+=(.145*spec+.24*shine)*spark;
+    grainPower=.11;
+  } else if(red && style==2){
+    // Reflect the two cut foil wings around a glowing, warmer centre.
+    float u=abs(q.x)+.54*q.y;
+    float ph=.055+.77*q.x+.16*q.y+.04*sin(24.*u+3.*t.y)+.64*t.x-.48*t.y;
+    float facets=fract(9.*(q.x+q.y*.81)+.67*t.x);
+    if(uv.y>.665)ph=.024+.26*q.x+.025*floor(facets*4.)+.58*t.x-.39*t.y;
+    vec3 rainbow=spectrum(ph);
+    metal=rainbow*(.97+.19*diffuse+fine)+vec3(.085,.028,.022);
+    metal=mix(metal,vec3(1.,.96,.85),.29*peak(s+.18,.034)+.42*shine);
+    float ph2=.075-.75*q.x+.25*q.y-.75*t.y+.42*t.x;
+    signet=mix(spectrum(ph2),vec3(1.,.97,.89),.44+.24*spec);
+    enamel=mix(vec3(.065,.037,.087),vec3(.235,.122,.15),diffuse)+.17*rainbow;
+    enamel+=vec3(.43,.36,.39)*spec;
+    ground=vec3(.035,.021,.034)+vec3(.07,.02,.04)*diffuse+.037*rainbow;
+    reflection+=(.25*spec+.31*shine)*(.26+.74*(metalMask+ink))*mix(vec3(1.),rainbow,.33);
+    grainPower=.056;
+  } else if(style==0){
+    // Opaque offset inks. Preserve the saturated blue of the supplied vertical poster.
+    ground=vec3(.018,.034,.115);
+    metal=mix(vec3(.18,.40,.99),vec3(.13,.28,.84),smoothstep(.0,.5,q.y+.13));
+    if(uv.y>.676)metal=vec3(1.,.925,.048);
+    enamel=vec3(.99,.875,.036)+.07*diffuse;
+    signet=vec3(.99,.99,.975);
+    reflection+=.04*spec;
+  } else if(style==1){
+    // Crushed silver flakes over a cobalt base.
+    float grit=hash(floor(uv*340.));
+    float flash=sparkle(uv*151.,t)+.7*sparkle(uv*248.,-t.yx);
+    vec3 ice=vec3(.55,.78,1.);
+    metal=mix(vec3(.10,.22,.64),ice,.28+.28*spec+.39*grit)+vec3(flash*1.7);
+    enamel=mix(vec3(.24,.38,.95),vec3(.68,.91,1.),.65*diffuse+.3*grit)+.86*flash;
+    signet=vec3(.86,.93,1.)+.5*spec;
+    ground=vec3(.019,.032,.12)+vec3(.024,.061,.18)*grit+.25*flash;
+    reflection+=(.08*spec+.16*shine)*ice;
+    grainPower=.11;
+  } else {
+    // Separate grating directions for the engraved foil and the overprinted name.
+    float ph=.663+.967*axis+.041*sin(angle*3.+2.*t.x)+.033*sin(19.*axis);
+    float bars=fract(9.*(q.x*.92+q.y*.35)+.7*t.x);
+    if(uv.y>.665)ph=.48+.26*q.x+.025*floor(bars*4.)+.58*t.x-.39*t.y;
+    vec3 rainbow=spectrum(ph);
+    metal=rainbow*(.93+.14*diffuse+.11*spec+fine)+.09*vec3(.67,.72,1.);
+    metal=mix(metal,vec3(1.),.24*peak(s+.18,.032)+.36*shine);
+    float ph2=.492-.67*q.x+.25*q.y-.75*t.y+.42*t.x;
+    signet=mix(spectrum(ph2),vec3(.91,1.,1.),.44+.24*spec);
+    enamel=mix(vec3(.071,.079,.122),vec3(.21,.25,.33),diffuse)+.07*rainbow;
+    enamel+=vec3(.29,.32,.4)*spec;
+    reflection+=(.24*spec+.33*shine)*mix(.3,1.,metalMask+ink)*mix(vec3(1.),rainbow,.27);
+    ground+=rainbow*.036;
+    grainPower=.065;
+  }
+  // Keep the small type and its negative space readable at grazing angles.
+  if(uv.y>.66){
+    ground*=.53;
+    metal=mix(metal,vec3(1.,.96,.86),style==0?.04:.12);
+    if(uv.y>.799 && uv.y<.855)metal=mix(metal,vec3(1.),style==0?.1:.21);
+    reflection*=.58;
+  }
+  // A narrow bevel on ink creates a moving polished edge.
+  vec2 dp=vec2(.81,.96)*pitch;
+  vec3 bevel=texture2D(plate,uv+dp).rgb-texture2D(plate,uv-dp).rgb;
+  vec3 col=metal*metalMask+signet*ink+enamel*coat+ground*blank;
+  float b=dot(bevel,vec3(.135,.28,.17))*(style==0?.2:1.);
+  vec2 light=(q-vec2(.21,-.21)+vec2(.89,-.71)*t);
+  float hot=exp(-42.*dot(light,light));
+  col+=reflection+grainPower*grain+b+hot*(style==0?.05:.39)*(.23+.77*(ink+metalMask));
+  gl_FragColor=vec4(clamp(col,0.,1.)*p.a,p.a);
+}`;
+// Gold is a separate finish shared by all the dies. The sides of an
+// embossed line see a different light from its flat face. In particular,
+// the cut lines in the dark enamel can glint even when the rim is in shade.
+const goldFragment=`
+precision highp float;
+uniform vec2 tilt;
+uniform float pitch;
+uniform bool outdoor, cologne, teamOnly, extraInks;
+uniform sampler2D plate, overprint;
+varying vec2 uv;
+float sat(float x){return clamp(x,0.,1.);}
+float light(vec2 p){return exp(-dot(p,p));}
+float hash(vec2 p){
+  vec3 u=fract(vec3(p.xyx)*vec3(.1031,.1030,.0973));
+  u+=dot(u,u.yzx+33.33);
+  return fract((u.x+u.y)*u.z);
+}
+float cloud(vec2 p){
+  vec2 x=floor(p),f=fract(p);
+  f=f*f*(3.-2.*f);
+  return mix(mix(hash(x),hash(x+vec2(1.,0.)),f.x),
+             mix(hash(x+vec2(0.,1.)),hash(x+1.),f.x),f.y)-.5;
+}
+float hollow(vec3 p){return max(0.,1.-p.r-p.g-p.b);}
+float profile(vec4 p,vec4 o){
+  if(cologne){
+    float base=.12+.48*hollow(p.rgb)+.073*p.b;
+    return p.a*(base*(1.-o.a)+.61*o.a-.50*o.r+.43*o.g+.057*o.b);
+  }
+  if(extraInks)return p.a*(.10+.49*p.r+.92*p.g+.13*p.b-.65*p.g*max(p.r,p.b));
+  return p.a*(.13+.50*p.r+.94*p.g+.16*p.b);
+}
+float heightAt(vec2 pos){
+  return profile(texture2D(plate,pos),cologne?texture2D(overprint,pos):vec4(0.));
+}
+vec4 neighbors(vec2 pos,float w){
+  vec2 d=vec2(w,0.);
+  return vec4(heightAt(pos+d),heightAt(pos-d),heightAt(pos+d.yx),heightAt(pos-d.yx));
+}
+vec3 gilt(float e){
+  vec3 c=mix(vec3(.202,.137,.057),vec3(.691,.513,.242),smoothstep(.0,.58,e));
+  c=mix(c,vec3(1.,.820,.454),smoothstep(.52,.94,e));
+  return mix(c,vec3(1.,.991,.823),smoothstep(.92,1.43,e));
+}
+void main(){
+  vec4 p=texture2D(plate,uv);
+  if(p.a<(extraInks?.004:.002)){gl_FragColor=vec4(0.);return;}
+  vec4 o=cologne?texture2D(overprint,uv):vec4(0.);
+  vec2 q=uv-.5;
+  float h=profile(p,o);
+  vec4 n=neighbors(uv,pitch);
+  vec4 shoulder=neighbors(uv,max(.0031,2.*pitch));
+  vec2 g=n.xz-n.yw, lip=shoulder.xz-shoulder.yw;
+  float cavity=max(0.,dot(shoulder,vec4(.25))-h);
+  float crown=h-dot(n,vec4(.25));
+  float grain=hash(floor(uv*1770.))-.5;
+  // Rolled metal has a coarse undulation and a finer, directional crease.
+  // Both are fixed to the artwork. Only their reflected scene travels.
+  float skin=cloud(uv*37.)+.52*cloud(uv*82.);
+  float fold=cloud(vec2(uv.x*92.,uv.y*211.)+skin*1.83);
+  float peen=cloud(uv*165.+vec2(fold,skin)*.78);
+  float tooth=cloud(uv*352.+skin*1.73);
+  float fleck=.53*fold+.45*peen+.28*tooth;
+  float foil=.60*skin+.40*fleck;
+  float incidence=dot(tilt,tilt);
+  vec2 view=vec2(tilt.x,-tilt.y);
+  vec2 e=view+q*vec2(.31,.295)+vec2(.014,-.012)*foil;
+  vec2 rag=e+vec2(.035*peen+.023*skin,.032*fold+.018*tooth);
+  vec2 key=normalize(vec2(.78,.86)+vec2(-.97,.84)*tilt);
+  // Rectangular cool skylight and warm strip lights reflected by the die.
+  float studio=light((e-vec2(-.255,.131))*vec2(3.66,3.4));
+  float left=light((e-vec2(-.343,-.024))*vec2(6.0,3.15));
+  float rail=light((e-vec2(.54,-.246))*vec2(4.15,5.3));
+  float bounce=light((e-vec2(.203,.57))*vec2(3.1,5.8));
+  float pin=light((e+vec2(.186,.199))*vec2(11.,10.));
+  float bank=light((e+vec2(.221,.219))*vec2(6.12,6.09));
+  float noon=light((e-vec2(.395,.224))*vec2(8.,6.5));
+  float cold=light((rag-vec2(-.36,-.014))*vec2(7.5,5.7))
+             +.87*light((rag-vec2(.027,.482))*vec2(4.85,7.93));
+  float panel=1.-smoothstep(.059,.085,abs(rag.x+.387+.13*rag.y));
+  panel*=1.-smoothstep(.121,.162,abs(rag.y-.007));
+  float sheen=light((rag-vec2(-.513,.106))*vec2(15.,13.))
+            +light((rag-vec2(.261,.133))*vec2(12.,16.));
+  float silver=light((rag+vec2(.162,.219))*vec2(12.,12.))+.42*sheen;
+  float grazing=smoothstep(.46,1.1,incidence);
+  float wash=.169+.63*studio+.09*left+.49*rail+.39*bounce+.31*noon
+             +.251*e.y-.16*e.x+.085*grazing;
+  float exposure=.122+.68*studio+.186*left+.49*bank+.49*rail+.31*bounce+.23*noon-.075*incidence;
+  float glint=1.14*pin+.44*bank+.21*noon;
+  float foilLight=wash+.373*bank+.21*pin+.012*grain+.027*foil;
+  vec3 metal=gilt(foilLight);
+  vec3 ink=mix(vec3(.511,.425,.186),vec3(.991,.909,.480),smoothstep(-.11,.66,exposure));
+  ink=mix(ink,vec3(1.,1.,.791),smoothstep(.61,1.19,exposure+.54*glint));
+  ink+=vec3(.063,.065,.104)*(foil+.33*grain)+.072*pin;
+  vec3 band=mix(vec3(.098,.094,.108),vec3(.464,.432,.440),sat(.16+.65*exposure+.27*glint));
+  vec3 enamel=vec3(.042,.040,.049)+vec3(.242,.232,.235)*sat(.93*wash+.095*bank);
+  enamel+=vec3(.132,.180,.278)*cold+vec3(.093,.122,.217)*panel;
+  enamel+=vec3(.335,.225,.173)*sheen+vec3(.057,.063,.097)*rail;
+  vec3 hammered=gilt(wash+.23*bank+.104*foil+.033*grain)*vec3(.85,.836,.793);
+  hammered+=vec3(.345,.317,.257)*sat(.53*cold+.38*panel+sheen+.35*silver);
+  if(outdoor){
+    float sky=smoothstep(.13,.35,rag.y+.045*sin(rag.x*13.));
+    float wall=smoothstep(.095,.292,-e.y+.043*e.x);
+    float palm=light((rag-vec2(-.30,.016))*vec2(4.7,6.4));
+    float sun=light((rag-vec2(-.461,-.173))*vec2(8.,10.));
+    float sand=light((e-vec2(.619,-.183))*vec2(4.2,3.8))+.42*wall;
+    vec3 warm=vec3(.215,.165,.116)+.142*wall+.085*sand+.115*palm;
+    enamel=mix(warm,vec3(.155,.263,.406)+.122*e.y+.12*palm,sky);
+    enamel+=.42*sun+(.04+.067*sky)*foil;
+    metal=mix(gilt(.422+.214*wall+.066*sand+.036*foil),vec3(.57,.577,.377),sky*.88)+.21*sun;
+    ink=mix(vec3(.636,.535,.219)+.128*wall,vec3(.620,.637,.325),sky)+.036*foil+.12*sun;
+    band=mix(vec3(.206,.164,.142)+.052*wall,vec3(.086,.165,.259),sky);
+    hammered=mix(vec3(.4,.266,.118)+.15*wall,vec3(.412,.398,.276),sky)+.114*foil+.37*sun;
+    exposure=.15+.33*wall+.28*palm;
+    glint=.49*sun;
+  }
+  // Hammered cells break up a rectangular reflection. It is much
+  // broader on the antique foil than on the nearly black glazed panes.
+  vec2 dimple=vec2(fold+.65*peen,peen-.53*fold)+vec2(tooth,grain)*.24;
+  vec2 glassRay=e+.041*dimple;
+  float skylight=light((glassRay+vec2(.210,.032))*vec2(9.,9.));
+  float textureLight=light((e+.089*dimple+vec2(.145,.041))*vec2(8.,8.));
+  float fiber=cloud(vec2(uv.x*182.,uv.y*295.)+1.48*dimple+skin);
+  float pits=smoothstep(.008,.74,peen+.49*fold+.4*fiber+.20*tooth);
+  float sparkle=(.092+.87*pits)*textureLight*(outdoor?.57:1.);
+  float pattern=cloud(uv*7.3)+.5*cloud(uv*17.);
+  float shade=sat(.28+.86*pattern+.37*skin);
+  hammered+=vec3(.89,.88,.81)*sparkle*(.16+.83*shade)+.047*pattern;
+  hammered+=.032*skin+.04*fiber+.18*(pits-.23)*sat(cold+.7*bank);
+  enamel+=vec3(.121,.154,.197)*skylight+.116*sparkle*shade+.15*(pits-.23)*(panel+.67*cold+.39*bank);
+  if(!outdoor){
+    metal+=vec3(.186,.164,.131)*skylight;
+    enamel+=vec3(.087,.086,.085)*studio;
+  }
+  float scratch=.007*grain+.009*skin+.009*fleck;
+  enamel+=scratch+(.028+.095*silver+.065*cold)*fleck;
+  hammered+=scratch+.036*fleck+.068*silver;
+  vec3 dark=mix(enamel,vec3(.047,.042,.051),.46);
+  vec3 col;
+  if(cologne){
+    float solder=max(0.,o.a-o.r-o.g-o.b);
+    vec3 pane=teamOnly?hammered:enamel;
+    vec3 crest=teamOnly?enamel*vec3(.85,.94,1.03)+vec3(.034,.045,.084)
+                       :enamel+vec3(.014,.012,.009)+.017*fold;
+    vec3 seam=mix(metal*.91,vec3(.995,.872,.591),teamOnly?.12:.024);
+    vec3 base=(p.r+p.g)*pane+p.b*crest+hollow(p.rgb)*metal;
+    col=base*(1.-o.a)+solder*seam+o.r*enamel+o.g*ink+o.b*(teamOnly?metal:band);
+  }else if(extraInks){
+    vec3 low=mix(mix(dark,metal,p.r),mix(ink,metal*1.09,p.r),p.g);
+    vec3 high=mix(mix(enamel*1.19,hammered*vec3(1.,.77,.64),p.r),
+                  mix(hammered,metal*1.19,p.r),p.g);
+    col=mix(low,high,p.b);
+  }else{
+    // The angular operations and swan die use one plate. Give their
+    // recessed relief a warmer return and keep the dark printed counterforms.
+    vec3 body=mix(enamel,hammered,.56);
+    col=p.r*metal+p.g*ink+p.b*body+hollow(p.rgb)*dark;
+  }
+  // On the positive side a very thin, nearly white line picks up a strip
+  // light. The opposite bevel is warm and the foot sits in contact shadow.
+  vec2 grad=g+.20*lip;
+  float slope=length(grad);
+  float side=dot(grad,key)/max(.001,slope);
+  float rim=sat(1.67*slope);
+  float edge=pow(max(0.,side),7.)+.57*pow(max(0.,-side),12.);
+  float facing=dot(g,key);
+  float hot=.128+.547*sat(exposure+.22)+.28*glint;
+  if(cologne)hot*=.75+.64*o.a+.41*p.b;
+  float glimmer=rim*(.112+.94*edge)*hot*(.94+.16*grain);
+  // The inner gold bevel is polished more finely than the flat filigree.
+  if(cologne){
+    float inner=sat((.373-length(q))*28.);
+    float hair=light(vec2((abs(side)-.86)*4.,0.));
+    glimmer+=inner*rim*hair*(.057+.33*sat(exposure+.25*left))*(1.-o.g);
+    col+=.055*o.g*max(.0,side)*rim;
+  }
+  float occlusion=.91*cavity;
+  if(cologne){
+    float trench=sat((dot(neighbors(uv,.0072),vec4(.25))-h)*2.4);
+    occlusion+=.29*trench;
+  }
+  col-=min(.65,occlusion)*col;
+  col+=vec3(1.,.903,.664)*(.13*dot(lip,key)+.096*facing+.19*crown);
+  col+=mix(vec3(1.,.858,.566),vec3(1.,.99,.94),sat(1.45*glimmer))*glimmer;
+  col+=vec3(1.,.945,.805)*(.24*pin+.043*silver+.018*bank)*(outdoor?0.:1.);
+  // A narrow neutral highlight travels along the polished inner lip.
+  float innerGleam=rim*pow(abs(dot(grad,normalize(key.yx*vec2(1.,-1.))))/max(.001,slope),12.);
+  col+=vec3(1.,.974,.875)*innerGleam*(.056+.36*sat(studio+.71*left+rail+bank));
+  col+=.011*grain;
+  gl_FragColor=vec4(clamp(col,0.,1.)*p.a,p.a);
+}`;
+
+function gpu(canvas,src,overlay){
+  const gl=canvas.getContext('webgl',{alpha:true,antialias:false,preserveDrawingBuffer:true,premultipliedAlpha:true});
+  if(!gl)return;
+  // Compile each finish family on first use and share it across all dies.
+  const programs=new Map();
+  function setup(source){
+    const program=gl.createProgram();
+    function compile(type,code){
+      const shader=gl.createShader(type);
+      gl.shaderSource(shader,code);gl.compileShader(shader);
+      if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(shader));
+      gl.attachShader(program,shader);gl.deleteShader(shader);
+    }
+    compile(gl.VERTEX_SHADER,vertex);compile(gl.FRAGMENT_SHADER,source);
+    gl.bindAttribLocation(program,0,'pt');
+    gl.linkProgram(program);
+    if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+    const loc={program};
+    for(const k of ['style','tilt','pitch','red','overprint','deep','jade','mint','faze','teamOnly','cologne','outdoor','extraInks'])
+      loc[k]=gl.getUniformLocation(program,k);
+    programs.set(source,loc);
+    return loc;
+  }
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1, 3,-1, -1,3]),gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+  const T=gl.TEXTURE_2D,textures=[];
+  function upload(unit,canvas){
+    gl.activeTexture(gl.TEXTURE0+unit);
+    if(!textures[unit]){
+      textures[unit]=gl.createTexture();
+      gl.bindTexture(T,textures[unit]);
+      gl.texParameteri(T,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+      gl.texParameteri(T,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+      gl.texParameteri(T,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+      gl.texParameteri(T,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+    }
+    // Antialiased overprint channels represent coverage, including on
+    // transparent pixels. The main plate carries a separate die-cut alpha.
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,unit===1);
+    gl.texImage2D(T,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,canvas);
+  }
+  let u,plateArt,teamOnly;
+  return {
+    lost:()=>gl.isContextLost(),
+    update(art,id){
+      plateArt=art;teamOnly=art.cologne&&art.teamFor(id).teamOnly;
+      const source=art.fragment || (art.cologne?window.cologneFragment:fragment);
+      u=programs.get(source)||setup(source);
+      gl.useProgram(u.program);
+      gl.viewport(0,0,canvas.width,canvas.height);
+      upload(0,src);
+      if(art.cologne){
+        upload(1,overlay);
+        gl.uniform1i(u.overprint,1);
+        gl.uniform1f(u.pitch,Math.max(.0014,.86/canvas.width));
+        const club=art.teamFor(id);
+        gl.uniform1i(u.faze,club.faze?1:0);
+        gl.uniform1i(u.teamOnly,club.teamOnly?1:0);
+        club.tints.forEach((v,i)=>gl.uniform3fv([u.deep,u.jade,u.mint][i],v));
+      }else{
+        gl.uniform1f(u.pitch,1.45/1000);
+        gl.uniform1i(u.red,art.red?1:0);
+      }
+    },
+    draw(t,x,y,outdoor){
+      const program=t===3?(programs.get(goldFragment)||setup(goldFragment)):u;
+      gl.useProgram(program.program);
+      if(t===3){
+        gl.uniform1i(program.overprint,plateArt.cologne?1:0);
+        gl.uniform1i(program.cologne,plateArt.cologne?1:0);
+        gl.uniform1i(program.teamOnly,teamOnly?1:0);
+        gl.uniform1i(program.extraInks,plateArt.extraInks?1:0);
+        gl.uniform1i(program.outdoor,outdoor?1:0);
+        gl.uniform1f(program.pitch,Math.max(.00112,.84/canvas.width));
+      }else gl.uniform1i(program.style,t);
+      gl.uniform2f(program.tilt,Math.sin(y*.0174533),Math.sin(x*.0174533));
+      gl.drawArrays(gl.TRIANGLES,0,3);
+    }
+  };
+}
+// Gold on the single-plate dies (operations and campus). Cache the die
+// and its normal map. Only the small lighting table changes as it turns.
+function goldCanvas(ctx,src,extraInks){
+  const w=src.width,n=w*w;
+  const p=src.getContext('2d').getImageData(0,0,w,w).data;
+  const frame=ctx.createImageData(w,w),pixels=frame.data;
+  const h=new Uint8Array(n),normal=new Uint8Array(n),tex=new Int8Array(n);
+  const stride=Math.max(1,Math.round(.0012*w)),shading=new Int16Array(256);
+  const table=new Float32Array(128*128*24),clamp=x=>Math.max(0,Math.min(1,x));
+  for(let k=0,i=0;k<n;k++,i+=4){
+    if(!p[i+3]||(extraInks&&p[i+3]===1))continue;
+    const r=p[i]/255,g=p[i+1]/255,b=p[i+2]/255;
+    const z=extraInks ? .10+.49*r+.92*g+.13*b-.65*g*Math.max(r,b):.13+.50*r+.94*g+.16*b;
+    h[k]=Math.min(255,z*p[i+3]*.88);
+    pixels[i+3]=p[i+3];
+    const seed=Math.imul(k^(k>>>10),0x61c88647)>>>0;
+    const cell=Math.floor(((k%w)*.91+.31*(k/w))*140/w)+(Math.floor(k*140/n)*149);
+    tex[k]=((seed>>>28)-7)*.38+((Math.imul(cell^(cell>>>4),0x2ab1766d)>>>28)-7)*(.75*b+.24);
+  }
+  const axis=(k,d)=>Math.round(7*clamp(.5+((h[k+d]||0)-(h[k-d]||0))/460)*2);
+  for(let k=0;k<n;k++)if(h[k])normal[k]=axis(k,stride)+16*axis(k,w*stride);
+  return (rx,ry,outdoor)=>{
+    const vx=Math.sin(ry*Math.PI/180),vy=-Math.sin(rx*Math.PI/180);
+    const theta=Math.atan2(.86-.84*vy,.78-.97*vx),lx=Math.cos(theta),ly=Math.sin(theta);
+    for(let k=0;k<256;k++){
+      const x=(k&15)-7,y=(k>>4)-7,d=Math.hypot(x,y);
+      const side=(x*lx+y*ly)/(d||1);
+      shading[k]=clamp(d*.27)*(17*side+96*Math.max(0,side)**6+52*Math.max(0,-side)**10-9);
+    }
+    const mix=(k,a,b,t)=>{for(let j=0;j<3;j++){
+      const s=(2-j)*8,v=a>>s&255;table[k+j]=v+((b>>s&255)-v)*clamp(t);
+    }};
+    for(let i=0;i<16384;i++){
+      const x=vx+((i&127)/127-.5)*.31,y=vy+((i>>7)/127-.5)*.295,k=i*24;
+      const sun=Math.exp(-13*(x+.255)**2-12*(y-.131)**2);
+      const sky=outdoor?clamp((y-.13)*5):Math.exp(-25*(x+.36)**2-30*(y+.014)**2)+Math.exp(-26*x*x-53*(y-.48)**2);
+      const lamp=Math.exp(-27*(x+.21)**2-35*(y+.21)**2);
+      const f=outdoor ? .38-.25*y+.1*sun:.19+.70*sun+.35*lamp+.15*y-.1*x+.48*Math.exp(-16*(x-.54)**2-26*(y+.25)**2);
+      const bright=outdoor ? .38-.20*y:.18+.68*sun+.65*lamp+.14*f;
+      mix(k, outdoor?0x35261d:0x0f0e12,0x414d64,sky*.66+f*.17);
+      mix(k+3,0x432e14,0xffda84,f);
+      mix(k+6,0x89732f,0xfff294,bright);
+      mix(k+9,0x6b4722,0xffe697,f+.14);
+      mix(k+12,extraInks?0x15141a:0x392619,extraInks?0x657391:0xa47d49,extraInks?sky*.68+f*.29:f);
+      mix(k+15,0x452309,0xbc6632,f);
+      mix(k+18,0x452d13,0xe1aa53,f);
+      mix(k+21,0x806036,0xffef9b,f);
+    }
+    for(let y=0,k=0,i=0;y<w;y++)for(let x=0;x<w;x++,k++,i+=4){
+      if(!pixels[i+3])continue;
+      const pos=24*((y*128/w|0)*128+(x*128/w|0));
+      const r=p[i]/255,g=p[i+1]/255,b=p[i+2]/255;
+      const light=shading[normal[k]]+tex[k];
+      for(let c=0;c<3;c++){
+        const a=pos+c;
+        const lo=(1-r)*table[a]+r*table[a+3];
+        const color=extraInks?(1-b)*((1-g)*lo+g*((1-r)*table[a+6]+r*table[a+9]))
+          +b*((1-g)*((1-r)*table[a+12]+r*table[a+15])+g*((1-r)*table[a+18]+r*table[a+21]))
+          :lo+g*(table[a+6]-table[a])+b*(table[a+12]-table[a]);
+        pixels[i+c]=color+light*(1-c*.09);
+      }
+    }
+    ctx.putImageData(frame,0,0);
+  };
+}
+
+// Canvas fallback for devices where GPU acceleration is disabled.
+function cpu(canvas,src,overlay){
+  const ctx=canvas.getContext('2d');
+  let masks=[];
+  function layer(){
+    const c=document.createElement('canvas');
+    c.width=c.height=src.width;
+    return c.getContext('2d');
+  }
+  let work,flakes,isRed,drawCustom,palettes,drawGold,plateArt;
+  return {
+    update(art,id){
+      drawGold=null;plateArt=art;
+      isRed=art.red;
+      palettes=art.palettes;
+      if(art.fallback||art.cologne){
+        masks=[];work=flakes=null;
+        drawCustom=art.fallback?art.fallback(ctx,src):window.cologneFallback(ctx,src,overlay,art.teamFor(id));
+        return;
+      }
+      drawCustom=null;
+      const data=src.getContext('2d').getImageData(0,0,src.width,src.width);
+      masks=[0,1,2,-1].map(k=>{
+        const g=layer(),v=data.data,d=g.createImageData(src.width,src.width);
+        for(let i=0;i<v.length;i+=4)d.data[i+3]=k<0?v[i+3]:v[i+k]*v[i+3]/255;
+        g.putImageData(d,0,0);
+        return g.canvas;
+      });
+      work=layer();
+      flakes=layer();flakes.fillStyle='#fff';
+      let seed=331;
+      const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296);
+      for(let i=0;i<18600;i++){
+        const a=rand()**3,z=(.65+2.7*a)*src.width/1000;
+        flakes.globalAlpha=a*.72;
+        flakes.fillRect(rand()*src.width,rand()*src.height,z,z);
+      }
+    },
+    draw(t,x,y,outdoor){
+      if(t===3&&!plateArt.cologne){
+        drawGold??=goldCanvas(ctx,src,plateArt.extraInks);
+        return drawGold(x,y,outdoor);
+      }
+      if(drawCustom)return drawCustom(t,x,y,outdoor);
+      const w=canvas.width;
+      ctx.clearRect(0,0,w,w);
+      const shift=Math.sin((x+y)*.024)*.35;
+      const gradient=colors=>{
+        const g=ctx.createLinearGradient(w*shift,0,w*(.83+shift),w*.63);
+        colors.forEach((v,i)=>g.addColorStop(i/(colors.length-1),v));
+        return g;
+      };
+      const metal=[['#1653f5','#5579ff'],['#728cff','#f1ffff','#5270fa','#caffff'],['#ff5273','#ffc760','#4dffd9','#40aaff','#bd82ff','#fc58ab']][t];
+      const colors=[metal,t===2?['#fedaff','#84ffda','#b0e2ff']:['white','white'],t===0?['#ffee19','#ffcb00']:t===1?['#4670ff','#a2eeff']:['#12141d','#526070','#1a1a24'],['#080b18','#101523']];
+      if(isRed){
+        colors[0]=[['#ff1509','#e71423'],['#b31535','#fc7a59','#db1523','#ffd5b7'],['#446bff','#f15dfa','#ff2949','#ffb544','#eeff5a','#34fff0']][t];
+        colors[1]=t===2?['#93ffee','#fff9bf','#ffbcfc']:['#fff','#fff'];
+        colors[2]=t===0?['#ffe4d3','#f6f5f1']:t===1?['#ed1754','#ffceb0']:['#20111b','#824238','#32172d'];
+        colors[3]=['#13090b','#251018'];
+      }
+      // An edition may replace the four gradient ramps (foil, pen, enamel, base).
+      const ramps=palettes?.[t] || colors;
+      for(const k of [3,2,0,1]){
+        work.globalCompositeOperation='copy';work.drawImage(masks[k],0,0);
+        work.globalCompositeOperation='source-in';work.fillStyle=gradient(ramps[k]);work.fillRect(0,0,w,w);
+        ctx.drawImage(work.canvas,0,0);
+      }
+      ctx.globalCompositeOperation='source-atop';
+      if(t===1)ctx.drawImage(flakes.canvas,0,0);
+      ctx.fillStyle=gradient(['#ffffff00','#ffffff00',t?'#ffffff4f':'#ffffff0a','#ffffff00','#ffffff00','#ffffff00']);
+      ctx.fillRect(0,0,w,w);ctx.globalCompositeOperation='source-over';
+    }
+  };
+}
+window.StickerRenderer=class {
+  constructor(canvas){
+    this.canvas=canvas;
+    this.source=document.createElement('canvas');
+    this.overlay=document.createElement('canvas');
+    this.engine=gpu(canvas,this.source,this.overlay)||cpu(canvas,this.source,this.overlay);
+    this.id=-1;
+    canvas.addEventListener('webglcontextlost',e=>e.preventDefault());
+    canvas.addEventListener('webglcontextrestored',()=>{
+      this.engine=gpu(canvas,this.source,this.overlay);this.engine.update(this.art||window.StickerArt,Math.max(0,this.id));
+      if(this.latest)this.engine.draw(...this.latest);
+    });
+  }
+  render(size,id,tier,x=0,y=0,scale=1,art=window.StickerArt,outdoor=false){
+    if(this.id!==id || this.canvas.width!==size || this.art!==art || this.scale!==scale){
+      if(this.canvas.width!==size)this.canvas.width=this.canvas.height=size;
+      if(this.source.width!==size)this.source.width=this.source.height=size;
+      if(art.cologne && this.overlay.width!==size)this.overlay.width=this.overlay.height=size;
+      art.plate(this.source,id,scale,this.overlay);
+      this.engine.update(art,id);
+      this.id=id;
+      this.scale=scale;
+      this.art=art;
+    }
+    this.latest=[tier,x,y,outdoor];this.engine.draw(...this.latest);
+    return this.canvas;
+  }
+};
+})();
+</script>
+<script>
+// Classic ZIP, stored entries. The PNGs already contain compressed data.
+(() => {
+  const encoder = new TextEncoder();
+  const table = Uint32Array.from({length: 256}, (_, n) => {
+    for (let i = 0; i < 8; i++) n = (n >>> 1) ^ ((n & 1) ? 0xedb88320 : 0);
+    return n;
+  });
+
+  window.StickerZip = class StickerZip {
+    constructor() {
+      this.files = [];
+      this.directory = [];
+      this.offset = 0;
+      this.directorySize = 0;
+    }
+
+    async add(filename, blob) {
+      const name = encoder.encode(filename);
+      const bytes = new Uint8Array(await blob.arrayBuffer());
+      const next = this.offset + 30 + name.length + bytes.length;
+      const dirSize = this.directorySize + 46 + name.length;
+      if (name.length > 65535 || this.directory.length >= 65534 ||
+          next + dirSize + 22 >= 0xffffffff) throw new RangeError('超出 ZIP 格式限制');
+
+      let crc = 0xffffffff;
+      for (const byte of bytes) crc = (crc >>> 8) ^ table[(crc ^ byte) & 255];
+
+      const now = new Date();
+      const local = new DataView(new ArrayBuffer(30 + name.length));
+      local.setUint32(0, 0x04034b50, true);
+      local.setUint16(4, 20, true);
+      local.setUint16(6, 0x0800, true); // UTF-8 names
+      local.setUint16(10, now.getHours() << 11 | now.getMinutes() << 5 | now.getSeconds() >> 1, true);
+      local.setUint16(12, (now.getFullYear() - 1980) << 9 | (now.getMonth() + 1) << 5 | now.getDate(), true);
+      local.setUint32(14, ~crc, true);
+      local.setUint32(18, bytes.length, true);
+      local.setUint32(22, bytes.length, true);
+      local.setUint16(26, name.length, true);
+      new Uint8Array(local.buffer).set(name, 30);
+
+      const central = new DataView(new ArrayBuffer(46 + name.length));
+      central.setUint32(0, 0x02014b50, true);
+      central.setUint16(4, 20, true);
+      new Uint8Array(central.buffer).set(new Uint8Array(local.buffer, 4, 26), 6);
+      central.setUint32(42, this.offset, true);
+      new Uint8Array(central.buffer).set(name, 46);
+
+      this.files.push(local, blob);
+      this.directory.push(central);
+      this.offset = next;
+      this.directorySize = dirSize;
+    }
+
+    finish() {
+      const end = new DataView(new ArrayBuffer(22));
+      end.setUint32(0, 0x06054b50, true);
+      end.setUint16(8, this.directory.length, true);
+      end.setUint16(10, this.directory.length, true);
+      end.setUint32(12, this.directorySize, true);
+      end.setUint32(16, this.offset, true);
+      return new Blob([...this.files, ...this.directory, end], {type: 'application/zip'});
+    }
+  };
+})();
+</script>
+<script>
+(() => {
+'use strict';
+const $=id=>document.getElementById(id), pad=i=>String(i).padStart(2,'0');
+const personal=document.documentElement.hasAttribute('data-personal');
+const anthology=document.documentElement.hasAttribute('data-collection');
+const series=Array.from(document.querySelectorAll('[data-set]'),b=>b.dataset.set);
+const teamPrint=$('teamPrint'),signedPrint=$('signedPrint');
+let lastSigned=0;
+const storageKey='autograph-collection.names.v1';
+const validName=s=>typeof s==='string'&&s.length<=20&&!!s.trim()&&!/[<>:"/\\|?*\x00-\x1f]/.test(s)&&!/[. ]$/.test(s);
+if(anthology){
+  let names;
+  try{names=JSON.parse(localStorage.getItem(storageKey))}catch{}
+  ROSTER.forEach(o=>{
+    o.original=o.name;
+    if(validName(names?.[o.original]))o.name=names[o.original];
+  });
+}
+const tiers=[
+  {name:'普通',en:'PAPER',color:'#647dfd'},
+  {name:'闪亮',en:'GLITTER',color:'#a075ff'},
+  {name:'全息',en:'HOLO',color:'#ed5cda'},
+  {name:'金色',en:'GOLD',color:'#f8c75e'}
+];
+const main=new StickerRenderer($('sticker'));
+const sheet=new StickerRenderer(document.createElement('canvas'));
+const painter=new StickerRenderer(document.createElement('canvas'));
+const model=document.querySelector('.model'), stage=$('stage'), platform=$('platform');
+const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+let id=1,tier=2,rx=0,ry=0,azimuth=0,spin=false,flat=false,drag=null,frame=null,spinTime=0,offset=[0,0];
+let edition,tiles,autographs=[],signatureScale=1;
+const visible=[];
+
+// Signed proof for each operator in the strip and the searchable gallery.
+function signature(i){
+  const a=INK[i], c=document.createElement('canvas');
+  c.width=426;c.height=168;
+  const g=c.getContext('2d'),u=Math.min(397/a.w,146/a.h);
+  g.setTransform(u,0,0,u,personal?22:213-a.w*u/2,84-a.h*u/2);
+  g.lineWidth=1.85/u;g.lineJoin='round';g.strokeStyle=g.fillStyle='#fff';
+  g.fill(StickerArt.shapes[i],a.rule||'evenodd');g.stroke(StickerArt.shapes[i]);
+  return c;
+}
+const tick='<span class="tag"><svg><use href="#check"/></svg></span>';
+function createTile(o,i){
+  const b=document.createElement('button');b.className='tile';b.title=o.name+' / '+o.en;
+  b.innerHTML='<span></span>'+tick;
+  b.firstChild.textContent=o.name;
+  b.prepend(signature(i));
+  b.onclick=()=>choose(i);
+  $('strip').append(b);
+  const other=b.cloneNode(true);
+  other.querySelector('canvas').getContext('2d').drawImage(b.querySelector('canvas'),0,0);
+  other.onclick=()=>{$('library').close();choose(i)};
+  $('gallery').append(other);
+  return [b,other];
+}
+const tabs=tiers.map((t,i)=>{
+  const b=document.createElement('button');b.className='swatch';
+  b.style.setProperty('--tier',t.color);
+  b.innerHTML='<canvas width="224" height="224"></canvas><span>'+t.name+'</span>'+tick;
+  b.title=(i+1)+' · '+t.en;b.onclick=()=>finish(i);$('swatches').append(b);
+  return b;
+});
+function setupAutographs(){
+  const holder=$('english');
+  autographs=[];
+  if(ROSTER.length<2)return;
+  const group=document.createElement('div');
+  group.className='autographs';
+  group.setAttribute('role','group');
+  group.setAttribute('aria-label','签名字形');
+  autographs=ROSTER.map((o,i)=>{
+    const b=document.createElement('button');
+    b.dataset.autograph=i;b.textContent=o.style;b.title=o.name;
+    b.onclick=()=>choose(i);
+    return b;
+  });
+  group.append(...autographs);
+  holder.replaceChildren(group);
+}
+function selectedName(){
+  if(anthology)return edition.name+' · '+ROSTER[id].name;
+  if(!personal)return ROSTER[id].name;
+  return autographs.length?edition.name+' · '+ROSTER[id].name:edition.name;
+}
+function choose(i,first=false){
+  id=(i+ROSTER.length)%ROSTER.length;
+  const info=ROSTER[id];
+  if(personal){
+    $('operator').setAttribute('aria-label',info.name);
+    $('operator').replaceChildren(signature(id));
+  }else $('operator').textContent=info.name;
+  if(autographs.length)autographs.forEach((b,j)=>b.setAttribute('aria-pressed',j===id));
+  else if(!anthology) $('english').textContent=info.en;
+  if(edition.art.cologne){
+    const club=edition.art.teamFor(id);
+    document.querySelector('.collection').innerHTML='<i></i>'+club.zh+'<span>/</span>'+club.name.toUpperCase();
+    document.documentElement.style.setProperty('--accent',club.accent);
+    crest.clearRect(-210,-40,420,440);crest.fillStyle=club.accent;crest.fill(club.emblem);
+    if(teamPrint){
+      const team=!!club.teamOnly;
+      if(!team)lastSigned=id;
+      document.documentElement.toggleAttribute('data-team-only',team);
+      teamPrint.setAttribute('aria-pressed',team);
+      signedPrint.setAttribute('aria-pressed',!team);
+    }
+  }
+  $('serial').innerHTML='<b>'+pad(id+1)+'</b> / '+ROSTER.length;
+  tiles.forEach((pair,j)=>pair.forEach(b=>b.setAttribute('aria-pressed',j===id)));
+  if(!first)reveal();
+  thumbnails();
+  finish(tier);
+}
+function thumbnails(){
+  tabs.forEach((b,i)=>{
+    const c=b.querySelector('canvas'),g=c.getContext('2d');
+    g.clearRect(0,0,c.width,c.height);
+    g.drawImage(sheet.render(384,id,i,0,0,signatureScale,edition.art,outdoor),0,0,c.width,c.height);
+  });
+}
+function reveal(){
+  if(personal)return;
+  const strip=$('strip'), button=tiles[id][0];
+  const pos=button.getBoundingClientRect().left-strip.getBoundingClientRect().left;
+  if(strip.clientWidth && (pos<0||pos+button.offsetWidth>strip.clientWidth)){
+    strip.scrollBy({left:pos+button.offsetWidth/2-strip.clientWidth/2,behavior:'smooth'});
+  }
+}
+function finish(i){
+  tier=i;
+  $('goldLight').hidden=tier!==3;
+  $('finishTitle').textContent=tiers[tier].en;
+  $('finishTitle').style.color=tiers[tier].color;
+  tabs.forEach((b,j)=>b.setAttribute('aria-pressed',j===tier));
+  $('focusTitle').textContent=selectedName()+'　/　'+tiers[tier].name;
+  $('sticker').setAttribute('aria-label',ROSTER[id].name+' · '+tiers[tier].name+'印花');
+  request();
+}
+function request(){if(frame===null)frame=requestAnimationFrame(render)}
+function lighting(){
+  return [rx+14*Math.sin(azimuth*.019),ry+azimuth*.68];
+}
+let outdoor=false;
+function setEnvironment(day){
+  outdoor=day;
+  $('studioGold').setAttribute('aria-pressed',!day);
+  $('dayGold').setAttribute('aria-pressed',day);
+  thumbnails();request();
+}
+$('studioGold').onclick=()=>setEnvironment(false);
+$('dayGold').onclick=()=>setEnvironment(true);
+function render(time){
+  frame=null;
+  if(spin){
+    const s=(time-spinTime)/1000;
+    const blend=Math.min(1,s*2.2);
+    rx=offset[0]*(1-blend)+16*Math.sin(s*1.31)*blend;
+    ry=offset[1]*(1-blend)+28*Math.sin(s*.89)*blend;
+    request();
+  }
+  const res=clamp(Math.ceil(model.offsetWidth*(devicePixelRatio+0.7)/128)*128,768,2048);
+  main.render(res,id,tier,...lighting(),signatureScale,edition.art,outdoor);
+  model.style.transform='rotateX('+rx+'deg) rotateY('+ry+'deg)';
+}
+new ResizeObserver(request).observe(platform);
+function setSpin(on){
+  spin=on;
+  $('auto').setAttribute('aria-checked',spin);
+  spinTime=performance.now();offset=[rx,ry];request();
+}
+function light(n){
+  azimuth=n;
+  $('angle').value=n;
+  $('angle').style.setProperty('--value',((n+90)/1.8)+'%');
+  $('degrees').textContent=n+'°';request();
+}
+function sizeInk(percent){
+  signatureScale=percent/100;
+  $('signatureSize').value=percent;
+  $('sizeValue').textContent=percent+'%';
+  $('signatureSize').style.setProperty('--value',((percent-75)/.4)+'%');
+  request();
+}
+function reset(all=false){
+  drag=null;setSpin(false);rx=ry=0;
+  if(all){light(0);sizeInk(100);setEnvironment(false)}request();
+}
+function mode(planar){
+  flat=planar;stage.classList.toggle('planar',flat);
+  $('three').setAttribute('aria-pressed',!flat);
+  $('two').setAttribute('aria-pressed',flat);
+  $('auto').disabled=flat;
+  document.querySelector('.footnote use').setAttribute('href',flat?'#sun':'#mouse');
+  $('hint').innerHTML=flat?'正面预览<span class="sep"></span>可调节光照方向':'拖动旋转<span class="sep"></span>双击复位';
+  if(flat)reset();
+}
+$('angle').oninput=e=>light(Number(e.target.value));
+$('signatureSize').oninput=e=>sizeInk(Number(e.target.value));
+$('signatureSize').onchange=thumbnails;
+$('auto').onclick=()=>setSpin(!spin);
+$('resetView').onclick=()=>reset(true);
+$('three').onclick=()=>mode(false);$('two').onclick=()=>mode(true);
+$('focusView').onclick=()=>{
+  const on=document.body.classList.toggle('focus');
+  const btn=$('focusView');btn.setAttribute('aria-pressed',on);
+  btn.setAttribute('aria-label',btn.title=on?'退出放大':'放大检视');
+  btn.querySelector('use').setAttribute('href',on?'#shrink':'#fullscreen');
+  if(!on)reveal();
+  request();
+};
+platform.onpointerdown=e=>{
+  if(flat||!e.isPrimary||e.button!==0)return;
+  setSpin(false);
+  drag={x:e.clientX,y:e.clientY,rx,ry,id:e.pointerId};
+  platform.setPointerCapture(e.pointerId);
+};
+platform.onpointermove=e=>{
+  if(flat||!drag||drag.id!==e.pointerId)return;
+  const factor=136/Math.max(235,model.offsetWidth);
+  ry=clamp(drag.ry+(e.clientX-drag.x)*factor,-63,63);
+  rx=clamp(drag.rx-(e.clientY-drag.y)*factor,-58,58);
+  request();
+};
+platform.onlostpointercapture=()=>drag=null;
+platform.ondblclick=()=>reset();
+platform.onkeydown=e=>{
+  if(e.key==='Enter')reset();
+  if(flat||!e.key.startsWith('Arrow'))return;
+  e.preventDefault();e.stopPropagation();setSpin(false);
+  rx=clamp(rx+(e.key==='ArrowUp'?5:e.key==='ArrowDown'?-5:0),-58,58);
+  ry=clamp(ry+(e.key==='ArrowRight'?5:e.key==='ArrowLeft'?-5:0),-63,63);
+  request();
+};
+function step(delta){
+  if(!personal)return choose(id+delta);
+  const total=series.length*tiers.length;
+  const current=series.indexOf(document.documentElement.dataset.edition)*tiers.length+tier;
+  const next=(current+delta+total)%total;
+  changeEdition(series[Math.floor(next/tiers.length)]);
+  finish(next%tiers.length);
+}
+$('prev').onclick=$('focusPrev').onclick=()=>step(-1);
+$('next').onclick=$('focusNext').onclick=()=>step(1);
+$('strip').addEventListener('wheel',e=>{
+  if(Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;
+  if(e.ctrlKey||innerWidth<=850)return;
+  e.preventDefault();$('strip').scrollLeft+=e.deltaY;
+},{passive:false});
+document.addEventListener('keydown',e=>{
+  if(document.querySelector('dialog[open]') || e.target.tagName==='INPUT' || e.altKey || e.ctrlKey || e.metaKey)return;
+  if(e.key==='Escape'&&document.body.classList.contains('focus'))$('focusView').click();
+  if(e.key==='ArrowLeft')step(-1);
+  if(e.key==='ArrowRight')step(1);
+  if(/^[1-4]$/.test(e.key))finish(+e.key-1);
+});
+for(const dlg of document.querySelectorAll('dialog')){
+  dlg.querySelector('.dismiss').onclick=()=>dlg.close();
+  dlg.addEventListener('click',e=>{
+    if(e.target!==dlg)return;
+    const b=dlg.getBoundingClientRect();
+    if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dlg.close();
+  });
+}
+function search(){
+  const key=$('search').value.toLowerCase().replace(/\s+/g,'');
+  visible.length=0;
+  ROSTER.forEach((o,j)=>{
+    const ok=(o.name+o.en+pad(j+1)+(j===0?'Me.':'')).toLowerCase().replace(/\s+/g,'').includes(key);
+    tiles[j][1].hidden=!ok;
+    if(ok)visible.push(j);
+  });
+  document.querySelector('.count').textContent=visible.length+' / '+ROSTER.length;
+  $('empty').hidden=!!visible.length;
+}
+$('search').oninput=search;
+$('search').onkeydown=e=>{
+  if(!e.isComposing&&e.key==='Enter'&&visible.length){
+    e.preventDefault();
+    tiles[visible[0]][1].click();
+  }
+};
+$('catalogue').onclick=()=>{
+  $('search').value='';search();$('library').showModal();$('search').focus();
+  tiles[id][1].scrollIntoView({block:'nearest'});
+};
+
+let snapshot,job=0,notice;
+function message(text){
+  clearTimeout(notice);
+  $('status').textContent=text;$('status').hidden=false;
+  notice=setTimeout(()=>$('status').hidden=true,3000);
+}
+$('export').onclick=()=>{
+  snapshot={id,tier,light:lighting(),signatureScale,outdoor};
+  $('choices').hidden=false;$('working').hidden=true;
+  $('exportName').textContent=selectedName()+' · '+tiers[tier].name;
+  const proof=$('proof');proof.width=proof.height=300;
+  proof.getContext('2d').drawImage(sheet.render(384,id,tier,...snapshot.light,signatureScale,edition.art,outdoor),0,0,300,300);
+  $('out').showModal();
+};
+$('out').onclose=()=>job++;
+function download(b,name){
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+}
+const blob=c=>new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(Error('PNG encoding failed')),'image/png'));
+async function save(kind){
+  const run=++job,s=snapshot,N=+$('size').value;
+  const list=kind==='set'?ROSTER.flatMap((_,i)=>tiers.map((_,j)=>[i,j])):
+    kind==='both'?series.flatMap(key=>tiers.map((_,j)=>[s.id,j,EDITIONS[key]])):
+    kind==='all'?ROSTER.map((_,i)=>[i,s.tier]):kind==='four'?tiers.map((_,j)=>[s.id,j]):[[s.id,s.tier]];
+  const zip=kind==='one'?null:new StickerZip();
+  const progress=$('working').querySelector('progress');
+  progress.max=list.length;progress.value=0;
+  $('working').hidden=false;$('choices').hidden=true;
+  $('size').disabled=true;
+  try{
+    let b,file;
+    for(const [i,j,collection=edition] of list){
+      if(run!==job)return;
+      $('working').querySelector('p').textContent='正在生成 '+(progress.value+1)+' / '+list.length+'　关闭窗口可取消';
+      const png=painter.render(N,i,j,...s.light,s.signatureScale,collection.art,s.outdoor);
+      if(painter.engine.lost?.())throw Error('Renderer unavailable');
+      b=await blob(png);
+      if(painter.engine.lost?.())throw Error('Renderer unavailable');
+      const number=personal?(collection.art.red?'01':'02'):pad(i+1);
+      const club=collection.art.cologne&&collection.art.teamFor(i);
+      const label=club?'科隆2026-'+(club.shortName||club.name.replace(/^Team /,'')):collection.name;
+      const subject=club?.teamOnly?'战队':number+'-'+collection.roster[i].name;
+      file=label+'-'+subject+'-'+tiers[j].name+'.png';
+      if(zip)await zip.add(file,b);
+      progress.value++;
+    }
+    if(run!==job||!$('out').open)return;
+    const prefix=kind==='both'?(anthology?'个人签名三系列':'危机合约'):edition.name;
+    const what=kind==='all'?tiers[s.tier].name:kind==='set'?'全部四档':ROSTER[s.id].name;
+    if(zip)download(zip.finish(),prefix+'-'+what+'-'+N+'.zip');
+    else download(b,file);
+    $('out').close();message('已生成 '+list.length+' 张透明 PNG');
+  } catch(err){
+    console.error(err);$('out').close();message('导出失败，请尝试较小的尺寸');
+  }finally{$('size').disabled=false}
+}
+document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>save(b.dataset.kind));
+
+// Compare an operator across the two editions without changing the light or view.
+const crest=$('crest').getContext('2d');
+function changeEdition(key){
+  if(edition===EDITIONS[key])return;
+  const previous=edition?.roster[id].name;
+  edition=EDITIONS[key];
+  const red=key==='re-ignition',cologne=key==='cologne';
+  document.documentElement.style.removeProperty('--accent');
+  document.documentElement.dataset.edition=key;
+  if(!teamPrint)document.title=edition.name+' · '+(anthology?'个人签名印花':'危机合约'+document.querySelector('.brand span').textContent);
+  tiers[1].en=cologne?'FOIL':'GLITTER';
+  tabs[1].title='2 · '+tiers[1].en;
+  Object.assign(window,{INK:edition.ink,ROSTER:edition.roster,StickerArt:edition.art});
+  document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===key));
+  document.querySelector('.counter').textContent=ROSTER.length;
+  if(personal)document.querySelector('[data-kind="both"] small').textContent=series.length*tiers.length+' 张 · ZIP';
+  else document.querySelector('[data-kind="all"] small').textContent=ROSTER.length+' 张 · ZIP';
+  document.querySelector('.collection').innerHTML='<i></i>'+edition.name+'<span>/</span>'+edition.operation.toUpperCase();
+  $('operation').textContent=cologne?edition.operation:'Contingency Contract: '+edition.operation+' Experimental Operation';
+  document.querySelector('.collection').title=edition.slogan;
+  $('sticker').title=edition.slogan;
+  crest.resetTransform();
+  crest.clearRect(0,0,148,138);
+  crest.setTransform(.35,0,0,.35,74,red?14:3);
+  crest.fillStyle=red?'#ff5d4e':'#f8ee23';crest.fill(StickerArt.emblem);
+  let lines='';
+  for(let j=0;j<33;j++){
+    const k=j*10;
+    lines+=red?'<path d="M0 '+(383+k)+'l305 305h132l100 100 M1000 '+(410-k)+'L580 '+(-10-k)+'"/>':
+      '<path d="M-70 '+(730-k)+' Q60 '+(698-k)+' 130 '+(720-k*.76)+' T380 '+(810-k*.35)+' L500 820 M'+(655+k*.46)+' -50 C'+(700+k*.6)+' 135 '+(890+k*.9)+' 75 1040 '+(366-k)+'"/>';
+  }
+  if(cologne){
+    lines='';
+    for(const [x,y] of [[-12,686],[1020,40]]){
+      lines+='<g transform="translate('+x+' '+y+')">';
+      for(const radius of [78,114,184,188,265,273,279,337,348,355])lines+='<circle r="'+radius+'"/>';
+      for(let j=0;j<12;j++)lines+='<path transform="rotate('+(j*30)+')" d="M0 0L-62 -253 Q-49 -314 0 -349 Q49 -314 62 -253 Z M0 -78 L-39 -256 Q-12 -311 0 -316 Q12 -311 39 -256Z M0 -181V-269"/>';
+      lines+='</g>';
+    }
+  }
+  document.querySelector('.isobars').innerHTML=lines;
+  $('strip').replaceChildren();$('gallery').replaceChildren();
+  if(personal){
+    tiles=[];
+    setupAutographs();
+    choose(Math.max(0,ROSTER.findIndex(o=>o.name===previous)),true);
+    return;
+  }
+  tiles=ROSTER.map(createTile);
+  if(teamPrint){
+    const team=ROSTER.findIndex((_,i)=>edition.art.teamFor(i).teamOnly);
+    teamPrint.onclick=()=>choose(team);
+    signedPrint.onclick=()=>choose(lastSigned);
+    choose(team,true);reveal();
+    return;
+  }
+  const same=anthology?(previous===undefined?0:id):ROSTER.findIndex(o=>o.name===previous);
+  choose(same<0?ROSTER.findIndex(o=>o.name===edition.first):same,true);
+  const target=tiles[id][0];
+  $('strip').scrollLeft=target.offsetLeft-$('strip').offsetLeft-($('strip').clientWidth-target.offsetWidth)/2;
+  if(previous&&same<0)message(previous+' 未在本期海报中，已切换至'+edition.first);
+}
+if(anthology){
+  const rename=$('rename'),field=$('nickname');
+  $('editName').onclick=()=>{
+    field.value=ROSTER[id].name;field.setCustomValidity('');
+    rename.showModal();field.select();
+  };
+  $('restoreName').onclick=()=>{field.value=ROSTER[id].original;field.setCustomValidity('');field.focus()};
+  field.oninput=()=>field.setCustomValidity('');
+  $('editForm').onsubmit=e=>{
+    e.preventDefault();
+    const value=field.value.trim();
+    if(!validName(value)){
+      field.setCustomValidity('请输入可用作文件名的名称，末尾请勿加句点。');field.reportValidity();return;
+    }
+    ROSTER[id].name=value;
+    try{localStorage.setItem(storageKey,JSON.stringify(Object.fromEntries(ROSTER.map(o=>[o.original,o.name]))))}
+    catch{message('当前浏览器仅在本次打开时保留名称')}
+    for(const b of tiles[id]){
+      b.title=value+' / '+ROSTER[id].en;
+      b.querySelector('span').textContent=value;
+    }
+    rename.close();choose(id);
+  };
+}
+for(const button of document.querySelectorAll('[data-set]'))button.onclick=()=>changeEdition(button.dataset.set);
+sizeInk(100);
+changeEdition(document.documentElement.dataset.edition);
+})();
+</script>
+</body>
+</html>

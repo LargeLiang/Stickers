@@ -1,0 +1,95 @@
+{
+  "checked": "2026-12-28T17:54:48Z",
+  "releaseId": "release-001",
+  "batches": {
+    "legacy-check": {
+      "packages": 8,
+      "entries": 320,
+      "unaltered": 240,
+      "gold": 76,
+      "prints": 76,
+      "previews": 9,
+      "viewers": 6
+    },
+    "gold-check": {
+      "packages": 16,
+      "entries": 415,
+      "unaltered": 234,
+      "gold": 41,
+      "prints": 41,
+      "previews": 50,
+      "viewers": 2
+    },
+    "campus-check": {
+      "packages": 5,
+      "entries": 52,
+      "unaltered": 6,
+      "gold": 11,
+      "prints": 38,
+      "previews": 8,
+      "viewers": 4
+    }
+  },
+  "shared": [
+    {
+      "path": "personal/signature-original/prints/gold/indigo-signature-original-gold.png",
+      "equal": true
+    },
+    {
+      "path": "personal/signature-a/prints/gold/indigo-signature-a-gold.png",
+      "equal": true
+    },
+    {
+      "path": "personal/signature-a/prints/gold/re-ignition-signature-a-gold.png",
+      "equal": true
+    },
+    {
+      "path": "personal/l4rge/prints/gold/indigo-l4rge-gold.png",
+      "equal": false
+    }
+  ],
+  "sameRenderDifferentIds": [
+    {
+      "tier": "paper",
+      "originalDistinct": true,
+      "newPixelsSame": true
+    },
+    {
+      "tier": "glitter",
+      "originalDistinct": true,
+      "newPixelsSame": true
+    },
+    {
+      "tier": "holo",
+      "originalDistinct": true,
+      "newPixelsSame": true
+    },
+    {
+      "tier": "gold",
+      "originalDistinct": true,
+      "newPixelsSame": true
+    }
+  ],
+  "resolution": {
+    "rule": "owner-first",
+    "site": "personal/l4rge/prints/gold/indigo-l4rge-gold.png",
+    "checked": "2026-12-28T17:56:20Z",
+    "sameOwnerBytes": [
+      "linked-prints",
+      "multi-series",
+      "personal-indigo",
+      "gold-collection"
+    ]
+  },
+  "candidateTest": {
+    "assets": 604,
+    "units": 17,
+    "entries": 802,
+    "duplicates": 7,
+    "missingReferences": 0,
+    "conflicts": 0,
+    "issues": [],
+    "checked": "2026-12-28T17:55:28Z",
+    "changed": 259
+  }
+}

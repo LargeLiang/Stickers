@@ -1,0 +1,40 @@
+// Source rectangles in the 3840 × 2160 poster. Keep indices stable across poster revisions.
+window.ROSTER = [
+  { x: 1246, y: 1048, w: 125, h: 121, name: '管理员', en: 'Endministrator', row: 1 },
+  { x: 1456, y: 1081, w: 164, h: 68, name: '陈千语', en: 'Chen Qianyu', row: 1 },
+  { x: 1719, y: 1064, w: 149, h: 81, name: '佩丽卡', en: 'Perlica', row: 1 },
+  { x: 1081, y: 1169, w: 154, h: 102, name: '伊冯', en: 'Yvonne', row: 2 },
+  { x: 1566, y: 1169, w: 171, h: 58, name: '骏卫', en: 'Pogranichnik', row: 2 },
+  { x: 2245, y: 1490, w: 153, h: 77, name: '余烬', en: 'Ember', row: 5 },
+  { x: 1977, y: 1072, w: 128, h: 74, name: '黎风', en: 'Lifeng', row: 1 },
+  { x: 1310, y: 1159, w: 177, h: 77, name: '别礼', en: 'Last Rite', row: 2 },
+  { x: 2203, y: 1075, w: 162, h: 110, name: '弧光', en: 'Arclight', row: 1 },
+  { x: 962, y: 1284, w: 161, h: 73, name: '艾尔黛拉', en: 'Ardelia', row: 3 },
+
+  { x: 1973, y: 1249, w: 130, h: 102, name: '汤汤', en: 'Tangtang', row: 3 },
+  { x: 1491, y: 1502, w: 84, h: 72, name: '诀', en: 'Arcane', row: 5 },
+  { x: 1706, y: 1514, w: 224, h: 62, name: '提弗洛斯', en: 'Typhoeus', row: 5 },
+  { x: 1862, y: 1404, w: 103, h: 61, name: '祀', en: 'Si', row: 4 },
+  { x: 2680, y: 1244, w: 161, h: 99, name: '噗切娜', en: 'Purrchena', row: 3 },
+  { x: 2037, y: 1502, w: 106, h: 76, name: '明河', en: 'Argent Flow', row: 5 },
+  { x: 1319, y: 1390, w: 174, h: 68, name: '赛希', en: 'Xaihi', row: 4 },
+
+  { x: 1083, y: 1403, w: 160, h: 57, name: '洛茜', en: 'Rossi', row: 4 },
+  { x: 2438, y: 1071, w: 165, h: 88, name: '阿列什', en: 'Alesh', row: 1 },
+  { x: 2193, y: 1263, w: 157, h: 73, name: '卡缪', en: 'Camille', row: 3 },
+  { x: 2446, y: 1237, w: 169, h: 120, name: '庄方宜', en: 'Zhuang Fangyi', row: 3 },
+  { x: 1454, y: 1253, w: 117, h: 119, name: '弭弗', en: 'Mi Fu', row: 3 },
+  { x: 2578, y: 1157, w: 162, h: 89, name: '狼卫', en: 'Wulfgard', row: 2 },
+  { x: 2475, y: 1483, w: 120, h: 107, name: '梨诺', en: 'Liino', row: 5 },
+
+  { x: 2057, y: 1149, w: 229, h: 91, name: '莱万汀', en: 'Laevatain', row: 2 },
+  { x: 2352, y: 1160, w: 143, h: 71, name: '昼雪', en: 'Snowshine', row: 2 },
+  { x: 2578, y: 1387, w: 181, h: 76, name: '大潘', en: 'Da Pan', row: 4 },
+  { x: 1229, y: 1479, w: 183, h: 150, name: '艾维文娜', en: 'Avywenna', row: 5 },
+  { x: 1565, y: 1393, w: 178, h: 113, name: '萤石', en: 'Fluorite', row: 4 },
+  { x: 2079, y: 1388, w: 190, h: 68, name: '秋栗', en: 'Akekuri', row: 4 },
+  { x: 1815, y: 1163, w: 165, h: 70, name: '卡契尔', en: 'Catcher', row: 2 },
+  { x: 2344, y: 1381, w: 158, h: 79, name: '埃特拉', en: 'Estella', row: 4 },
+  { x: 1203, y: 1267, w: 130, h: 123, name: '安塔尔', en: 'Antal', row: 3 },
+  { x: 1676, y: 1271, w: 179, h: 80, name: '洁尔佩塔', en: 'Gilberta', row: 3 }
+];

@@ -1,0 +1,49 @@
+[data-edition=cologne]{--accent:#51f1b3}
+[data-edition=cologne] #stage:not(.planar){background:radial-gradient(ellipse at 50% 44%,#345751 0,#1c3535 40%,#142223 65%,#101719)}
+[data-edition=cologne] .isobars{stroke:#82eec3;opacity:.15;stroke-width:1.1}
+[data-edition=cologne] aside{background:linear-gradient(125deg,#1c2223,#13181b 80%)}
+[data-edition=cologne] .primary:hover{background:#9bffdc}
+[data-edition=cologne] :is(.tile,.swatch)[aria-pressed=true]{background:linear-gradient(145deg,#143e33,#1d2c2a)}
+#strip .tile{flex:1 0 114px;max-width:240px}
+#strip{justify-content:safe center}
+.tile>span:not(.tag){max-width:90%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+#operator{overflow-wrap:anywhere;line-height:1.15;max-width:100%;font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;letter-spacing:.01em}
+.byline{gap:10px}
+#editName{color:#afb8be;display:flex;font:12px "Microsoft YaHei UI",sans-serif;align-items:center;gap:4px;padding:4px 1px}
+#editName svg{width:15px;height:15px}
+#editName:hover,#restoreName:hover{color:var(--accent)}
+#rename{width:380px}
+#nickname{box-sizing:border-box;width:100%;padding:11px 13px;color:white;border:1px solid var(--line);background:#111317;border-radius:2px}
+#rename p{font-size:13px;color:#bdc4cb;line-height:1.65;margin-top:13px}
+#editForm div{display:flex;justify-content:space-between;font-size:14px;margin-top:20px}
+#editForm .primary{padding:11px 27px;font-weight:600}
+#exportName{overflow-wrap:anywhere}
+#editions{gap:clamp(10px,2vw,28px)}
+@media(max-width:1050px){.brand i,.brand span{display:none}#editions{gap:10px}}
+@media(max-width:850px){
+  #strip .tile{flex:1 0 99px}
+  #operator{max-width:49vw}
+  #editions b,.brand b{display:none}
+  #editions{left:66px;transform:none;gap:14px}
+  #editName{font-size:11px}
+  #operation{margin-top:0}
+  .collection{justify-self:end;letter-spacing:.025em}
+  .collection i{display:none}
+}
+@media(max-width:510px){
+  #catalogue{font-size:0;gap:0}
+  #catalogue svg{width:19px;height:19px}
+  .actions{gap:16px}
+  #editions{gap:8px;left:58px}
+  #swatches{gap:7px}
+  #choices button{font-size:13px;padding:12px 9px}
+}
+@media(max-width:375px){
+  #editions{left:44px;gap:2px}
+  #editions button{padding:0 5px}
+  #export{padding-inline:8px}
+  .actions{gap:10px}
+  .collection{gap:4px}
+  #choices button{gap:3px;font-size:12px}
+  #out .exportIntro{gap:8px;padding:5px 7px}
+}

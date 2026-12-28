@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN" data-edition="re-ignition" data-project="operators">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>重燃测试作战 · 危机合约干员签名印花</title>
+  <link rel="stylesheet" href="src/viewer/style.css">
+  <link rel="stylesheet" href="src/viewer/layout.css">
+  <link rel="stylesheet" href="src/viewer/presets.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5 M3 15v5h18v-5"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7z M3 7l9 5 9-5 M12 12v10"/></symbol>
+  <symbol id="flat" viewBox="0 0 24 24"><path d="M4 4h16v16H4z M4 4l16 16"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M4 4v6h6 M4 10a8.5 8.5 0 1 1 .6 6"/></symbol>
+  <symbol id="fullscreen" viewBox="0 0 24 24"><path d="M4 10V4h6 M14 4h6v6 M20 14v6h-6 M10 20H4v-6"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M10 4v6H4 M14 4v6h6 M14 20v-6h6 M10 20v-6H4"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14 M19 5 5 19"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v4 M12 19v4 M1 12h4 M19 12h4 M4 4l3 3 M17 17l3 3 M4 20l3-3 M17 7l3-3"/></symbol>
+  <symbol id="spin" viewBox="0 0 24 24"><path d="M12 17C6 17 2 15 2 12s4-5 10-5 10 2 10 5q0 3-5 4 M9 14l3 3-3 3 M12 3v9"/></symbol>
+  <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11" stroke-width="3"/></symbol>
+  <symbol id="move" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M8 6l4-4 4 4M8 18l4 4 4-4M6 8l-4 4 4 4M18 8l4 4-4 4"/></symbol>
+</svg>
+<header>
+  <div class="brand"><canvas id="crest" width="148" height="138"></canvas><b>危机合约<small>CONTINGENCY CONTRACT</small></b><i></i><span>干员签名印花</span></div>
+  <nav id="editions" aria-label="切换作战系列">
+    <button data-set="re-ignition" title="重燃测试作战"><b>01</b>重燃</button>
+    <button data-set="indigo" title="浸蓝测试作战"><b>02</b>浸蓝</button>
+  </nav>
+  <div class="actions">
+    <button id="catalogue"><svg><use href="#grid"/></svg>干员图鉴<span class="counter"></span></button>
+    <button class="primary" id="export"><svg><use href="#save"/></svg>导出<span class="wide">印花</span></button>
+  </div>
+</header>
+<main>
+  <section id="stage" aria-label="印花检视">
+    <svg class="isobars" viewBox="0 0 1000 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <div class="stage-nav">
+      <div class="modes" role="group" aria-label="预览方式">
+        <button id="three" aria-pressed="true"><svg><use href="#cube"/></svg>3D 检视</button>
+        <button id="two" aria-pressed="false"><svg><use href="#flat"/></svg>平面</button>
+      </div>
+      <div class="modes" id="goldLight" role="group" aria-label="金色印花反射环境" hidden>
+        <button id="studioGold" aria-pressed="true" title="仓库灯光与天窗">仓库</button>
+        <button id="dayGold" aria-pressed="false" title="室外日光与天空">室外</button>
+      </div>
+      <div class="tools">
+        <button id="resetView" title="复位角度、光照和签名大小" aria-label="复位角度、光照和签名大小"><svg><use href="#reset"/></svg></button>
+        <button id="focusView" title="放大检视" aria-label="放大检视" aria-pressed="false"><svg><use href="#fullscreen"/></svg></button>
+      </div>
+    </div>
+    <div class="platform" id="platform" tabindex="0" role="group" aria-label="拖动旋转印花，也可以使用方向键调整角度，回车复位">
+      <div class="shadow"></div><div class="model"><canvas id="sticker" width="960" height="960"></canvas></div>
+    </div>
+    <div class="footnote"><svg><use href="#mouse"/></svg><span id="hint">拖动旋转<span class="sep"></span>双击复位</span></div>
+    <div class="focusBar">
+      <button id="focusPrev" aria-label="上一位"><svg><use href="#left"/></svg></button>
+      <span id="focusTitle"></span>
+      <button id="focusNext" aria-label="下一位"><svg><use href="#right"/></svg></button>
+    </div>
+  </section>
+  <aside>
+    <div class="panel">
+      <div class="who" aria-live="polite">
+        <div class="collection"></div>
+        <div id="operation"></div>
+        <div class="byline"><h1 id="operator"></h1><div id="serial"></div></div>
+        <div id="english"></div>
+      </div>
+      <div class="finishes">
+        <div class="subhead">印花材质<span id="finishTitle"></span></div>
+        <div id="swatches" role="group" aria-label="印花材质"></div>
+      </div>
+      <div class="layout-panel">
+        <button id="layoutToggle" aria-pressed="false"><svg aria-hidden="true"><use href="#move"/></svg>签名排版<small></small></button>
+        <div id="layoutControls" hidden></div>
+      </div>
+      <div class="lighting">
+        <div class="light">
+          <label class="subhead" for="signatureSize"><svg><use href="#fullscreen"/></svg>签名大小<output id="sizeValue" for="signatureSize">100%</output></label>
+          <input id="signatureSize" type="range" min="75" max="115" step="1" value="100">
+        </div>
+        <div class="light">
+          <label class="subhead" for="angle"><svg><use href="#sun"/></svg>光照方向<output id="degrees" for="angle">0°</output></label>
+          <input id="angle" type="range" min="-90" max="90" step="1" value="0">
+        </div>
+        <div class="subhead" id="autoRow">
+          <svg><use href="#spin"/></svg>自动旋转
+          <button role="switch" aria-label="自动旋转" aria-checked="false" id="auto"><i></i></button>
+        </div>
+      </div>
+    </div>
+  </aside>
+</main>
+<footer aria-label="切换干员">
+  <button id="prev" aria-label="上一位干员"><svg><use href="#left"/></svg></button>
+  <div id="strip"></div>
+  <button id="next" aria-label="下一位干员"><svg><use href="#right"/></svg></button>
+</footer>
+<dialog id="library" aria-labelledby="libTitle">
+  <div class="dlgHead"><h2 id="libTitle">干员图鉴</h2><span class="count"></span><button title="关闭" aria-label="关闭" class="dismiss"><svg><use href="#close"/></svg></button></div>
+  <label class="search"><svg><use href="#find"/></svg><input type="search" id="search" placeholder="搜索干员中文名或英文名" autocomplete="off" aria-label="搜索干员"></label>
+  <div id="gallery"></div>
+  <div id="empty" hidden>未找到匹配的干员</div>
+</dialog>
+<dialog id="out" aria-labelledby="outTitle">
+  <div class="dlgHead"><h2 id="outTitle">导出印花</h2><button title="关闭" aria-label="关闭" class="dismiss"><svg><use href="#close"/></svg></button></div>
+  <div class="exportIntro"><canvas id="proof"></canvas><div><strong id="exportName"></strong><p>正面平面图 · 透明背景 PNG</p></div></div>
+  <label class="resolution">图片尺寸<select id="size"><option value="1024">1024 × 1024</option><option value="2048">2048 × 2048</option><option value="512">512 × 512</option></select></label>
+  <div id="choices">
+    <button class="primary" data-kind="one">保存当前印花 <small>PNG</small><svg><use href="#save"/></svg></button>
+    <button data-kind="four">这位干员的四档印花 <small>4 张 · ZIP</small><svg><use href="#save"/></svg></button>
+    <button data-kind="all">全部干员的当前材质 <small></small><svg><use href="#save"/></svg></button>
+  </div>
+  <div id="working" hidden><progress value="0"></progress><p role="status"></p></div>
+</dialog>
+<div id="status" role="status" hidden></div>
+<script src="src/core/print.js"></script>
+<script src="series/indigo/roster.js"></script>
+<script src="series/indigo/ink.js"></script>
+<script src="series/indigo/art.js"></script>
+<script src="series/re-ignition/roster.js"></script>
+<script src="series/re-ignition/ink.js"></script>
+<script src="series/re-ignition/mark.js"></script>
+<script src="series/re-ignition/art.js"></script>
+<script src="src/core/material.js"></script>
+<script src="src/core/zip.js"></script>
+<script src="src/core/presets.js"></script>
+<script src="src/viewer/layout.js"></script>
+<script src="src/viewer/app.js"></script>
+</body>
+</html>
+

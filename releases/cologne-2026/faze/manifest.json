@@ -1,0 +1,1945 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "cologne-2026-faze",
+  "groupIds": [
+    "faze"
+  ],
+  "nameZh": "FaZe Clan",
+  "aliases": [
+    "Cologne",
+    "战队"
+  ],
+  "assets": [
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-team-holo",
+      "path": "prints/holo/faze-team-holo.png",
+      "nameZh": "科隆2026-FaZe-战队-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "subjectType": "team",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/战队印花/科隆2026-FaZe-战队-全息.png"
+      },
+      "bytes": 5536250,
+      "sha256": "4e39eb1a324e2214ab4313bc2f21810d6347d1934b7143b7ff102e522f58d8ca",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-team-paper",
+      "path": "prints/paper/faze-team-paper.png",
+      "nameZh": "科隆2026-FaZe-战队-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "subjectType": "team",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/战队印花/科隆2026-FaZe-战队-普通.png"
+      },
+      "bytes": 5498311,
+      "sha256": "c02600ad24b040b290493ff475d44b6602d8d83c0c280e8e400cd58f49ef8cda",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-team-gold",
+      "path": "prints/gold/faze-team-gold.png",
+      "nameZh": "科隆2026-FaZe-战队-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "subjectType": "team",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/战队印花/科隆2026-FaZe-战队-金色.png"
+      },
+      "bytes": 6321054,
+      "sha256": "4698977bffa02396b14eacc7fe991834e08d019a65bccb57c2167e136a746d81",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-team-foil",
+      "path": "prints/foil/faze-team-foil.png",
+      "nameZh": "科隆2026-FaZe-战队-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "subjectType": "team",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/战队印花/科隆2026-FaZe-战队-闪亮.png"
+      },
+      "bytes": 5703723,
+      "sha256": "ce440c432c071441dd637352f6ebfe39a5ac37095dc26e7276c099447fc3a719",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-packages-faze-previews",
+      "path": "packages/faze-previews.zip",
+      "nameZh": "科隆2026-FaZe-10人单排.zip",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆2026-FaZe-10人单排.zip",
+        "sha256": "6636e8b4128f7533340e1cbc41c20d6baf076ea5869345fc20c1c423ba30bb6e"
+      },
+      "entries": [
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-l4rge.png",
+          "previous": "01-L4rGE-科隆.png",
+          "bytes": 1205778,
+          "crc32": "2b385744",
+          "sha256": "561abbeb9f2671bcf21fe3b7e086eac6f3edbe88eb36374919a7331dfdef6d59",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-l4rge"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-c.png",
+          "previous": "02-3kcat-科隆.png",
+          "bytes": 1206169,
+          "crc32": "ef6f2b73",
+          "sha256": "73142dfdc54371f33bc227f2a1fac5cb3b4460aa1cddae627333b9ddf8e05ead",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-c"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-d.png",
+          "previous": "03-签名D-科隆.png",
+          "bytes": 1206873,
+          "crc32": "ebc25127",
+          "sha256": "563cdb13e0936a3826cc8c1e4793ca15446f6c6ab501c29e1938688191bd91f0",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-d"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-e.png",
+          "previous": "04-Reverser-科隆.png",
+          "bytes": 1213770,
+          "crc32": "e4b74867",
+          "sha256": "0881f688c9c5fb9cbe023617b842a6a480cad1a968369a62162feee1d4ad7b3a",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-e"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-original.png",
+          "previous": "05-三千猫-科隆.png",
+          "bytes": 1208198,
+          "crc32": "d9b3823f",
+          "sha256": "74916b8eaea35edd3a844bc23a6fb6b9596bdf6901828e602cb2ab2739d4861a",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-original"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-a.png",
+          "previous": "06-签名A-科隆.png",
+          "bytes": 1209785,
+          "crc32": "1b019bd4",
+          "sha256": "dff7b530f53bd503141e4b53fa2a9b46d870bef457b1c1dd6422bc0c14fb93cc",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-a"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-b.png",
+          "previous": "07-签名B-科隆.png",
+          "bytes": 1199435,
+          "crc32": "52ca65ca",
+          "sha256": "ae21b23ce71bce5bf656226cfcfbbdc64a60a72eb71458189cb37bcf4fd0f4c8",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-b"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-f.png",
+          "previous": "08-feng-科隆.png",
+          "bytes": 1215230,
+          "crc32": "58d7b640",
+          "sha256": "1a239f1d315309ff9f5a205654fd6482d116bad9b7de6f6d2130a59726ef7743",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-f"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-g.png",
+          "previous": "09-apostata-科隆.png",
+          "bytes": 1207177,
+          "crc32": "3e5ff4af",
+          "sha256": "dbde3fc80abfaff5e77fcac35b38ebdad472019a83939debb374f9412c6833d1",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-g"
+        },
+        {
+          "path": "cologne-2026/faze/previews/individual/faze-signature-h.png",
+          "previous": "10-签名H-科隆.png",
+          "bytes": 1217661,
+          "crc32": "529da7c3",
+          "sha256": "18642b801931a2a3baef002bebdbc2e935df56f4172cb41b64c1f899f255271c",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-previews-individual-faze-signature-h"
+        }
+      ],
+      "bytes": 12092020,
+      "sha256": "0e89070ee369286068d4277ff83c22d7d8ba94f7e40ea48554b271fc7aec62ca",
+      "role": "package",
+      "expected": 10
+    },
+    {
+      "id": "cologne-2026-faze-packages-faze-signatures",
+      "path": "packages/faze-signatures.zip",
+      "nameZh": "科隆2026-FaZe-40张透明印花.zip",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆2026-FaZe-40张透明印花.zip",
+        "sha256": "51d60996a495811a2d18e819593348575948f3ef32e7e6536b6a79431ef390bb"
+      },
+      "entries": [
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-l4rge-paper.png",
+          "previous": "科隆2026-FaZe-01-L4rGE-普通.png",
+          "bytes": 5533465,
+          "crc32": "02bb8ff7",
+          "sha256": "4498c41e3af1b57d4b25cef933151872bcca963702f7fb35e3eea9b611701e56",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-l4rge-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-l4rge-foil.png",
+          "previous": "科隆2026-FaZe-01-L4rGE-闪亮.png",
+          "bytes": 5918461,
+          "crc32": "3e7ff4b1",
+          "sha256": "d42e0ab605498725932fa55eb54346b146ced22419194a838756fb97eef31352",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-l4rge-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-l4rge-holo.png",
+          "previous": "科隆2026-FaZe-01-L4rGE-全息.png",
+          "bytes": 5563772,
+          "crc32": "c57b8aee",
+          "sha256": "170ff543fb507efbfa1e7abc8ff0617196a005a05fb84557a26ce148ecd01c21",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-l4rge-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-l4rge-gold.png",
+          "previous": "科隆2026-FaZe-01-L4rGE-金色.png",
+          "bytes": 6022671,
+          "crc32": "60f28d44",
+          "sha256": "790aedf2409694fdaec3a00701bdff5687ef03d3fd8fa1203a66ae1c0bdcbe86",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-l4rge-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-c-paper.png",
+          "previous": "科隆2026-FaZe-02-3kcat-普通.png",
+          "bytes": 5503342,
+          "crc32": "ba5f159b",
+          "sha256": "fffcda1a6fc640798f6b219a54257feec88c2371d9e318b53027e1cc907ea215",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-c-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-c-foil.png",
+          "previous": "科隆2026-FaZe-02-3kcat-闪亮.png",
+          "bytes": 5898071,
+          "crc32": "d9a13484",
+          "sha256": "c527e0d1266c767f16731f5b1348b68a102b7f19cce461f3b23d4fd4cca04ce3",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-c-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-c-holo.png",
+          "previous": "科隆2026-FaZe-02-3kcat-全息.png",
+          "bytes": 5535894,
+          "crc32": "2e08b985",
+          "sha256": "2eec7f60aa4eb83314569695afc5eb327d9f3e491bf643ce0a6483f8ccf9ab33",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-c-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-c-gold.png",
+          "previous": "科隆2026-FaZe-02-3kcat-金色.png",
+          "bytes": 6006190,
+          "crc32": "bd23bf74",
+          "sha256": "8fe7362e624a9e0e16951e1c29a59a212ad8808344f00cbeac78bc9853513c06",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-c-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-d-paper.png",
+          "previous": "科隆2026-FaZe-03-签名 D-普通.png",
+          "bytes": 5513020,
+          "crc32": "897c3b85",
+          "sha256": "a6bd5957123ce22cb34b1e6f58089cffb65b084af3423fa631214b4885516d17",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-d-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-d-foil.png",
+          "previous": "科隆2026-FaZe-03-签名 D-闪亮.png",
+          "bytes": 5910948,
+          "crc32": "6180e5a3",
+          "sha256": "19f4ace615bf036a22e97a0a9f27efb66d7ef07a712298602d12ab6064b3a6e7",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-d-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-d-holo.png",
+          "previous": "科隆2026-FaZe-03-签名 D-全息.png",
+          "bytes": 5546812,
+          "crc32": "b3130cc9",
+          "sha256": "6cba5043b8920181813e268e5c519ae4b550d16c009e50ccf5f6a1eed16478cd",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-d-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-d-gold.png",
+          "previous": "科隆2026-FaZe-03-签名 D-金色.png",
+          "bytes": 6073992,
+          "crc32": "c584c9ba",
+          "sha256": "f47c80ec1b5266fee90453f2b35c0f6630216dc34a73c8251a764b3be141cd13",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-d-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-e-paper.png",
+          "previous": "科隆2026-FaZe-04-Reverser-普通.png",
+          "bytes": 5510569,
+          "crc32": "284899d8",
+          "sha256": "ade48755d519212f1dea359d7f7eec4591942f6672c6ed1d6e078e1d08a849dc",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-e-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-e-foil.png",
+          "previous": "科隆2026-FaZe-04-Reverser-闪亮.png",
+          "bytes": 5907441,
+          "crc32": "b0b29ad8",
+          "sha256": "6bba4a49828ff75ad5837a8e27f7d9ff9474b544166a2098a76cf80cec99d0ce",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-e-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-e-holo.png",
+          "previous": "科隆2026-FaZe-04-Reverser-全息.png",
+          "bytes": 5543797,
+          "crc32": "307d1c13",
+          "sha256": "2e8a70823f9c5852d451b46884d630fd8f227a0c32575461f4001470f860a3b1",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-e-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-e-gold.png",
+          "previous": "科隆2026-FaZe-04-Reverser-金色.png",
+          "bytes": 6040815,
+          "crc32": "44ec37a5",
+          "sha256": "2784919ea1bfe541934cd2589c8e7b6990862408e1fdf978bdaefafdf5d7f15a",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-e-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-original-paper.png",
+          "previous": "科隆2026-FaZe-05-三千猫-普通.png",
+          "bytes": 5526577,
+          "crc32": "df15156c",
+          "sha256": "9157ae1a1ffd92e98847f222c4d6629c3b0aebb824be09d2920c43427e6a6c7e",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-original-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-original-foil.png",
+          "previous": "科隆2026-FaZe-05-三千猫-闪亮.png",
+          "bytes": 5911126,
+          "crc32": "fe49a313",
+          "sha256": "29681e204f9b69a114f04083d297b188cad8adc33bdb1b1608041038207dd1f1",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-original-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-original-holo.png",
+          "previous": "科隆2026-FaZe-05-三千猫-全息.png",
+          "bytes": 5556326,
+          "crc32": "ce26d1dc",
+          "sha256": "ddc811f18d73daa3aa9edcfe8901e090bfa1cd3a0fcd788d89493b00d559d5ca",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-original-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-original-gold.png",
+          "previous": "科隆2026-FaZe-05-三千猫-金色.png",
+          "bytes": 6003863,
+          "crc32": "ae597450",
+          "sha256": "53adac4d5f052502caeb14a409f465d0f913b4431f8abffa755b23475cbc24cc",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-original-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-a-paper.png",
+          "previous": "科隆2026-FaZe-06-签名 A-普通.png",
+          "bytes": 5503559,
+          "crc32": "079a2ba0",
+          "sha256": "21d7052864fce51c02784a49208e06aaba382601b5d9f159e900f205fed6ca3e",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-a-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-a-foil.png",
+          "previous": "科隆2026-FaZe-06-签名 A-闪亮.png",
+          "bytes": 5895138,
+          "crc32": "622c3028",
+          "sha256": "953853beed4bc25d87b46f37504bbd0d567451ca0a9c7ba0d76dabb7bde7ab60",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-a-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-a-holo.png",
+          "previous": "科隆2026-FaZe-06-签名 A-全息.png",
+          "bytes": 5536911,
+          "crc32": "0b24073b",
+          "sha256": "351603c95558259f2d8d121efafc1183edf72d57a3eb0aef26ff21d7035c272b",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-a-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-a-gold.png",
+          "previous": "科隆2026-FaZe-06-签名 A-金色.png",
+          "bytes": 6015387,
+          "crc32": "9afd4cb2",
+          "sha256": "e9243aa664d87d8e972f9409324fc58c49c5ae28357d092ca856202ef4503e32",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-a-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-b-paper.png",
+          "previous": "科隆2026-FaZe-07-签名 B-普通.png",
+          "bytes": 5497631,
+          "crc32": "a6df0630",
+          "sha256": "19826351aac91c49b7155c2846e8d6da11e651b8a32545a18721eb62e540e0d5",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-b-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-b-foil.png",
+          "previous": "科隆2026-FaZe-07-签名 B-闪亮.png",
+          "bytes": 5883701,
+          "crc32": "a308e39f",
+          "sha256": "1416e7668d8b671b9b66ec99947dc5ee6a0a04648bca0307330ee7a34dd8c34c",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-b-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-b-holo.png",
+          "previous": "科隆2026-FaZe-07-签名 B-全息.png",
+          "bytes": 5531226,
+          "crc32": "d5d98bc2",
+          "sha256": "0aed938c1ef7c0049328fb5d373949be61c4ce46ced229f73e8bd48c1d4a4e53",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-b-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-b-gold.png",
+          "previous": "科隆2026-FaZe-07-签名 B-金色.png",
+          "bytes": 5968180,
+          "crc32": "1b4fe1e2",
+          "sha256": "bcf6e4c51956869aaf57c5efe81f5f37267c1a853b2377b43232b0860d337bc8",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-b-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-f-paper.png",
+          "previous": "科隆2026-FaZe-08-feng-普通.png",
+          "bytes": 5534414,
+          "crc32": "e3b6a726",
+          "sha256": "8d4592cd6d380415b6704c074324e66ca092e41b2f8e163f3fc61508009e6c70",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-f-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-f-foil.png",
+          "previous": "科隆2026-FaZe-08-feng-闪亮.png",
+          "bytes": 5922689,
+          "crc32": "3d6f1b52",
+          "sha256": "df93f8ae5db8a0fb78da899512da6472a72562434280acfab2f2305918a1706b",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-f-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-f-holo.png",
+          "previous": "科隆2026-FaZe-08-feng-全息.png",
+          "bytes": 5562165,
+          "crc32": "db5bac01",
+          "sha256": "3a62871c9b232ff89212285a1082cca14be6e82d69d86f47e325e69a3917f7aa",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-f-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-f-gold.png",
+          "previous": "科隆2026-FaZe-08-feng-金色.png",
+          "bytes": 6038610,
+          "crc32": "aaa28604",
+          "sha256": "0e5ce0281400508b8a8d1c15a409be5e9c85c58cdf88f616d777eab2ef5d301c",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-f-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-g-paper.png",
+          "previous": "科隆2026-FaZe-09-apostata-普通.png",
+          "bytes": 5522233,
+          "crc32": "9181883b",
+          "sha256": "57d57a679eda322a0ed9b471e60aff6e4b088706e1a09c85a5c81b865f4ca4e7",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-g-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-g-foil.png",
+          "previous": "科隆2026-FaZe-09-apostata-闪亮.png",
+          "bytes": 5907786,
+          "crc32": "43bb3172",
+          "sha256": "f6945b207766cfd3090952644a40ef461c69db521682692ed8531989c57e5787",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-g-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-g-holo.png",
+          "previous": "科隆2026-FaZe-09-apostata-全息.png",
+          "bytes": 5552187,
+          "crc32": "8beb03a8",
+          "sha256": "bdc129a17e57b1fe945a67267ff8162adf002c68da4850dd266dcffccc138de3",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-g-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-g-gold.png",
+          "previous": "科隆2026-FaZe-09-apostata-金色.png",
+          "bytes": 5984649,
+          "crc32": "57d15072",
+          "sha256": "c2d6d926d87a47baae3d8702ec3d9bfad924e68836d4a6de2df20cbf0be231e6",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-g-gold"
+        },
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-signature-h-paper.png",
+          "previous": "科隆2026-FaZe-10-签名 H-普通.png",
+          "bytes": 5537147,
+          "crc32": "04183116",
+          "sha256": "30ffb4745683fdc79c2fc95301f9b643fa084ecd9700ad02a586772c4b4de50d",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-signature-h-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-signature-h-foil.png",
+          "previous": "科隆2026-FaZe-10-签名 H-闪亮.png",
+          "bytes": 5927269,
+          "crc32": "5662d0da",
+          "sha256": "14e4ee9f8b34748e74c8d1df8a6810f2d5f59f9709932933006660fba38430da",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-signature-h-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-signature-h-holo.png",
+          "previous": "科隆2026-FaZe-10-签名 H-全息.png",
+          "bytes": 5569744,
+          "crc32": "9149f822",
+          "sha256": "8d173e87cdbe6c8b9ddb17835026d3774974f616f258fecf4eb2f9b1b88f6a6a",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-signature-h-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-signature-h-gold.png",
+          "previous": "科隆2026-FaZe-10-签名 H-金色.png",
+          "bytes": 6100899,
+          "crc32": "44a5d91d",
+          "sha256": "028b85f18c2f419fc414ecd8471f9e36fa1d902c55b392fc390b182f0a6830b0",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-signature-h-gold"
+        }
+      ],
+      "bytes": 230026187,
+      "sha256": "fcb462dd43fb7c5ce1dfe59f085019e960652a62a8c99c8de754e7742e9dda94",
+      "role": "package",
+      "expected": 40
+    },
+    {
+      "id": "cologne-2026-faze-viewer",
+      "path": "viewer.html",
+      "nameZh": "科隆2026-FaZe-印花检视器.html",
+      "role": "viewer",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆2026-FaZe-印花检视器.html"
+      },
+      "bytes": 945312,
+      "sha256": "276f5433c0e6a74292e7fa73195a6718c9f8e7526d28e22969736aa81eee8ab1"
+    },
+    {
+      "id": "cologne-2026-faze-previews-finishes",
+      "path": "previews/finishes.png",
+      "nameZh": "科隆2026-FaZe-四档对照.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆2026-FaZe-四档对照.png"
+      },
+      "bytes": 10607405,
+      "sha256": "23971e0d7292690570d1c082498a7822f1005683d7b3890bb6b15c8cf085e945",
+      "width": 2160,
+      "height": 4668
+    },
+    {
+      "id": "cologne-2026-faze-previews-angles",
+      "path": "previews/angles.png",
+      "nameZh": "科隆2026-FaZe-多角度检视.png",
+      "role": "preview-angles",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆2026-FaZe-多角度检视.png"
+      },
+      "bytes": 8471907,
+      "sha256": "016e596d9cafb38562902721d16a44fcfd5aaf457db138162a53ad06bd4f1024",
+      "width": 2160,
+      "height": 4170
+    },
+    {
+      "id": "cologne-2026-faze-previews-team-row",
+      "path": "previews/team-row.png",
+      "nameZh": "科隆2026-FaZe-战队单排.png",
+      "role": "preview-row",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆2026-FaZe-战队单排.png"
+      },
+      "bytes": 1224735,
+      "sha256": "7afccfd13a5c103661ec2fc16ccb3af902bf8f94646be8b18d10147b7bbae2d3",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-packages-faze-team",
+      "path": "packages/faze-team.zip",
+      "nameZh": "科隆2026-FaZe-战队四档.zip",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆2026-FaZe-战队四档.zip",
+        "sha256": "b48611ee60986b217a3fdc43e4757239bd0edcda738a905f932a8bf5e4cdb7dd"
+      },
+      "entries": [
+        {
+          "path": "cologne-2026/faze/prints/paper/faze-team-paper.png",
+          "previous": "科隆2026-FaZe-战队-普通.png",
+          "bytes": 5498311,
+          "crc32": "5c05118f",
+          "sha256": "c02600ad24b040b290493ff475d44b6602d8d83c0c280e8e400cd58f49ef8cda",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-paper-faze-team-paper"
+        },
+        {
+          "path": "cologne-2026/faze/prints/foil/faze-team-foil.png",
+          "previous": "科隆2026-FaZe-战队-闪亮.png",
+          "bytes": 5703723,
+          "crc32": "e153a5a2",
+          "sha256": "ce440c432c071441dd637352f6ebfe39a5ac37095dc26e7276c099447fc3a719",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-foil-faze-team-foil"
+        },
+        {
+          "path": "cologne-2026/faze/prints/holo/faze-team-holo.png",
+          "previous": "科隆2026-FaZe-战队-全息.png",
+          "bytes": 5536250,
+          "crc32": "8f450ef9",
+          "sha256": "4e39eb1a324e2214ab4313bc2f21810d6347d1934b7143b7ff102e522f58d8ca",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-holo-faze-team-holo"
+        },
+        {
+          "path": "cologne-2026/faze/prints/gold/faze-team-gold.png",
+          "previous": "科隆2026-FaZe-战队-金色.png",
+          "bytes": 6321054,
+          "crc32": "48768f7e",
+          "sha256": "4698977bffa02396b14eacc7fe991834e08d019a65bccb57c2167e136a746d81",
+          "unitId": "cologne-2026-faze",
+          "assetId": "cologne-2026-faze-prints-gold-faze-team-gold"
+        }
+      ],
+      "bytes": 23060052,
+      "sha256": "b1bc546be3bc6b4ab557a26c03cb57cb46a83c6969693763345d472066b621f7",
+      "role": "package",
+      "expected": 4
+    },
+    {
+      "id": "cologne-2026-faze-previews-team-angles",
+      "path": "previews/team-angles.png",
+      "nameZh": "科隆2026-FaZe-战队多角度检视.png",
+      "role": "preview-angles",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆2026-FaZe-战队多角度检视.png"
+      },
+      "bytes": 8541368,
+      "sha256": "55cf86acb3bfa926b8f2b5ff9c21703d568b12796000bf9cf9331177e04bc74e",
+      "width": 2160,
+      "height": 4170
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-l4rge",
+      "path": "previews/individual/faze-l4rge.png",
+      "nameZh": "01-L4rGE-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/01-L4rGE-科隆.png"
+      },
+      "bytes": 1205778,
+      "sha256": "561abbeb9f2671bcf21fe3b7e086eac6f3edbe88eb36374919a7331dfdef6d59",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-c",
+      "path": "previews/individual/faze-signature-c.png",
+      "nameZh": "02-3kcat-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/02-3kcat-科隆.png"
+      },
+      "bytes": 1206169,
+      "sha256": "73142dfdc54371f33bc227f2a1fac5cb3b4460aa1cddae627333b9ddf8e05ead",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-d",
+      "path": "previews/individual/faze-signature-d.png",
+      "nameZh": "03-签名D-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/03-签名D-科隆.png"
+      },
+      "bytes": 1206873,
+      "sha256": "563cdb13e0936a3826cc8c1e4793ca15446f6c6ab501c29e1938688191bd91f0",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-e",
+      "path": "previews/individual/faze-signature-e.png",
+      "nameZh": "04-Reverser-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/04-Reverser-科隆.png"
+      },
+      "bytes": 1213770,
+      "sha256": "0881f688c9c5fb9cbe023617b842a6a480cad1a968369a62162feee1d4ad7b3a",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-original",
+      "path": "previews/individual/faze-signature-original.png",
+      "nameZh": "05-三千猫-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/05-三千猫-科隆.png"
+      },
+      "bytes": 1208198,
+      "sha256": "74916b8eaea35edd3a844bc23a6fb6b9596bdf6901828e602cb2ab2739d4861a",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-a",
+      "path": "previews/individual/faze-signature-a.png",
+      "nameZh": "06-签名A-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/06-签名A-科隆.png"
+      },
+      "bytes": 1209785,
+      "sha256": "dff7b530f53bd503141e4b53fa2a9b46d870bef457b1c1dd6422bc0c14fb93cc",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-b",
+      "path": "previews/individual/faze-signature-b.png",
+      "nameZh": "07-签名B-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/07-签名B-科隆.png"
+      },
+      "bytes": 1199435,
+      "sha256": "ae21b23ce71bce5bf656226cfcfbbdc64a60a72eb71458189cb37bcf4fd0f4c8",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-f",
+      "path": "previews/individual/faze-signature-f.png",
+      "nameZh": "08-feng-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/08-feng-科隆.png"
+      },
+      "bytes": 1215230,
+      "sha256": "1a239f1d315309ff9f5a205654fd6482d116bad9b7de6f6d2130a59726ef7743",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-g",
+      "path": "previews/individual/faze-signature-g.png",
+      "nameZh": "09-apostata-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/09-apostata-科隆.png"
+      },
+      "bytes": 1207177,
+      "sha256": "dbde3fc80abfaff5e77fcac35b38ebdad472019a83939debb374f9412c6833d1",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-previews-individual-faze-signature-h",
+      "path": "previews/individual/faze-signature-h.png",
+      "nameZh": "10-签名H-科隆.png",
+      "role": "individual",
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/科隆单排/10-签名H-科隆.png"
+      },
+      "bytes": 1217661,
+      "sha256": "18642b801931a2a3baef002bebdbc2e935df56f4172cb41b64c1f899f255271c",
+      "width": 1840,
+      "height": 556
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-l4rge-holo",
+      "path": "prints/holo/faze-l4rge-holo.png",
+      "nameZh": "科隆2026-FaZe-01-L4rGE-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "linked",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-01-L4rGE-全息.png"
+      },
+      "bytes": 5563772,
+      "sha256": "170ff543fb507efbfa1e7abc8ff0617196a005a05fb84557a26ce148ecd01c21",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-l4rge-paper",
+      "path": "prints/paper/faze-l4rge-paper.png",
+      "nameZh": "科隆2026-FaZe-01-L4rGE-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "linked",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-01-L4rGE-普通.png"
+      },
+      "bytes": 5533465,
+      "sha256": "4498c41e3af1b57d4b25cef933151872bcca963702f7fb35e3eea9b611701e56",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-l4rge-gold",
+      "path": "prints/gold/faze-l4rge-gold.png",
+      "nameZh": "科隆2026-FaZe-01-L4rGE-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "linked",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-01-L4rGE-金色.png"
+      },
+      "bytes": 6022671,
+      "sha256": "790aedf2409694fdaec3a00701bdff5687ef03d3fd8fa1203a66ae1c0bdcbe86",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-l4rge-foil",
+      "path": "prints/foil/faze-l4rge-foil.png",
+      "nameZh": "科隆2026-FaZe-01-L4rGE-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "foil",
+      "variant": "linked",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-01-L4rGE-闪亮.png"
+      },
+      "bytes": 5918461,
+      "sha256": "d42e0ab605498725932fa55eb54346b146ced22419194a838756fb97eef31352",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-c-holo",
+      "path": "prints/holo/faze-signature-c-holo.png",
+      "nameZh": "科隆2026-FaZe-02-3kcat-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-02-3kcat-全息.png"
+      },
+      "bytes": 5535894,
+      "sha256": "2eec7f60aa4eb83314569695afc5eb327d9f3e491bf643ce0a6483f8ccf9ab33",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-c-paper",
+      "path": "prints/paper/faze-signature-c-paper.png",
+      "nameZh": "科隆2026-FaZe-02-3kcat-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-02-3kcat-普通.png"
+      },
+      "bytes": 5503342,
+      "sha256": "fffcda1a6fc640798f6b219a54257feec88c2371d9e318b53027e1cc907ea215",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-c-gold",
+      "path": "prints/gold/faze-signature-c-gold.png",
+      "nameZh": "科隆2026-FaZe-02-3kcat-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-02-3kcat-金色.png"
+      },
+      "bytes": 6006190,
+      "sha256": "8fe7362e624a9e0e16951e1c29a59a212ad8808344f00cbeac78bc9853513c06",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-c-foil",
+      "path": "prints/foil/faze-signature-c-foil.png",
+      "nameZh": "科隆2026-FaZe-02-3kcat-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-02-3kcat-闪亮.png"
+      },
+      "bytes": 5898071,
+      "sha256": "c527e0d1266c767f16731f5b1348b68a102b7f19cce461f3b23d4fd4cca04ce3",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-d-holo",
+      "path": "prints/holo/faze-signature-d-holo.png",
+      "nameZh": "科隆2026-FaZe-03-签名 D-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-03-签名 D-全息.png"
+      },
+      "bytes": 5546812,
+      "sha256": "6cba5043b8920181813e268e5c519ae4b550d16c009e50ccf5f6a1eed16478cd",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-d-paper",
+      "path": "prints/paper/faze-signature-d-paper.png",
+      "nameZh": "科隆2026-FaZe-03-签名 D-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-03-签名 D-普通.png"
+      },
+      "bytes": 5513020,
+      "sha256": "a6bd5957123ce22cb34b1e6f58089cffb65b084af3423fa631214b4885516d17",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-d-gold",
+      "path": "prints/gold/faze-signature-d-gold.png",
+      "nameZh": "科隆2026-FaZe-03-签名 D-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-03-签名 D-金色.png"
+      },
+      "bytes": 6073992,
+      "sha256": "f47c80ec1b5266fee90453f2b35c0f6630216dc34a73c8251a764b3be141cd13",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-d-foil",
+      "path": "prints/foil/faze-signature-d-foil.png",
+      "nameZh": "科隆2026-FaZe-03-签名 D-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-03-签名 D-闪亮.png"
+      },
+      "bytes": 5910948,
+      "sha256": "19f4ace615bf036a22e97a0a9f27efb66d7ef07a712298602d12ab6064b3a6e7",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-e-holo",
+      "path": "prints/holo/faze-signature-e-holo.png",
+      "nameZh": "科隆2026-FaZe-04-Reverser-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-04-Reverser-全息.png"
+      },
+      "bytes": 5543797,
+      "sha256": "2e8a70823f9c5852d451b46884d630fd8f227a0c32575461f4001470f860a3b1",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-e-paper",
+      "path": "prints/paper/faze-signature-e-paper.png",
+      "nameZh": "科隆2026-FaZe-04-Reverser-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-04-Reverser-普通.png"
+      },
+      "bytes": 5510569,
+      "sha256": "ade48755d519212f1dea359d7f7eec4591942f6672c6ed1d6e078e1d08a849dc",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-e-gold",
+      "path": "prints/gold/faze-signature-e-gold.png",
+      "nameZh": "科隆2026-FaZe-04-Reverser-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-04-Reverser-金色.png"
+      },
+      "bytes": 6040815,
+      "sha256": "2784919ea1bfe541934cd2589c8e7b6990862408e1fdf978bdaefafdf5d7f15a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-e-foil",
+      "path": "prints/foil/faze-signature-e-foil.png",
+      "nameZh": "科隆2026-FaZe-04-Reverser-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-04-Reverser-闪亮.png"
+      },
+      "bytes": 5907441,
+      "sha256": "6bba4a49828ff75ad5837a8e27f7d9ff9474b544166a2098a76cf80cec99d0ce",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-original-holo",
+      "path": "prints/holo/faze-signature-original-holo.png",
+      "nameZh": "科隆2026-FaZe-05-三千猫-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-05-三千猫-全息.png"
+      },
+      "bytes": 5556326,
+      "sha256": "ddc811f18d73daa3aa9edcfe8901e090bfa1cd3a0fcd788d89493b00d559d5ca",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-original-paper",
+      "path": "prints/paper/faze-signature-original-paper.png",
+      "nameZh": "科隆2026-FaZe-05-三千猫-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-05-三千猫-普通.png"
+      },
+      "bytes": 5526577,
+      "sha256": "9157ae1a1ffd92e98847f222c4d6629c3b0aebb824be09d2920c43427e6a6c7e",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-original-gold",
+      "path": "prints/gold/faze-signature-original-gold.png",
+      "nameZh": "科隆2026-FaZe-05-三千猫-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-05-三千猫-金色.png"
+      },
+      "bytes": 6003863,
+      "sha256": "53adac4d5f052502caeb14a409f465d0f913b4431f8abffa755b23475cbc24cc",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-original-foil",
+      "path": "prints/foil/faze-signature-original-foil.png",
+      "nameZh": "科隆2026-FaZe-05-三千猫-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-05-三千猫-闪亮.png"
+      },
+      "bytes": 5911126,
+      "sha256": "29681e204f9b69a114f04083d297b188cad8adc33bdb1b1608041038207dd1f1",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-a-holo",
+      "path": "prints/holo/faze-signature-a-holo.png",
+      "nameZh": "科隆2026-FaZe-06-签名 A-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-06-签名 A-全息.png"
+      },
+      "bytes": 5536911,
+      "sha256": "351603c95558259f2d8d121efafc1183edf72d57a3eb0aef26ff21d7035c272b",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-a-paper",
+      "path": "prints/paper/faze-signature-a-paper.png",
+      "nameZh": "科隆2026-FaZe-06-签名 A-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-06-签名 A-普通.png"
+      },
+      "bytes": 5503559,
+      "sha256": "21d7052864fce51c02784a49208e06aaba382601b5d9f159e900f205fed6ca3e",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-a-gold",
+      "path": "prints/gold/faze-signature-a-gold.png",
+      "nameZh": "科隆2026-FaZe-06-签名 A-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-06-签名 A-金色.png"
+      },
+      "bytes": 6015387,
+      "sha256": "e9243aa664d87d8e972f9409324fc58c49c5ae28357d092ca856202ef4503e32",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-a-foil",
+      "path": "prints/foil/faze-signature-a-foil.png",
+      "nameZh": "科隆2026-FaZe-06-签名 A-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-06-签名 A-闪亮.png"
+      },
+      "bytes": 5895138,
+      "sha256": "953853beed4bc25d87b46f37504bbd0d567451ca0a9c7ba0d76dabb7bde7ab60",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-b-holo",
+      "path": "prints/holo/faze-signature-b-holo.png",
+      "nameZh": "科隆2026-FaZe-07-签名 B-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-07-签名 B-全息.png"
+      },
+      "bytes": 5531226,
+      "sha256": "0aed938c1ef7c0049328fb5d373949be61c4ce46ced229f73e8bd48c1d4a4e53",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-b-paper",
+      "path": "prints/paper/faze-signature-b-paper.png",
+      "nameZh": "科隆2026-FaZe-07-签名 B-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-07-签名 B-普通.png"
+      },
+      "bytes": 5497631,
+      "sha256": "19826351aac91c49b7155c2846e8d6da11e651b8a32545a18721eb62e540e0d5",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-b-gold",
+      "path": "prints/gold/faze-signature-b-gold.png",
+      "nameZh": "科隆2026-FaZe-07-签名 B-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-07-签名 B-金色.png"
+      },
+      "bytes": 5968180,
+      "sha256": "bcf6e4c51956869aaf57c5efe81f5f37267c1a853b2377b43232b0860d337bc8",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-b-foil",
+      "path": "prints/foil/faze-signature-b-foil.png",
+      "nameZh": "科隆2026-FaZe-07-签名 B-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-07-签名 B-闪亮.png"
+      },
+      "bytes": 5883701,
+      "sha256": "1416e7668d8b671b9b66ec99947dc5ee6a0a04648bca0307330ee7a34dd8c34c",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-f-holo",
+      "path": "prints/holo/faze-signature-f-holo.png",
+      "nameZh": "科隆2026-FaZe-08-feng-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-08-feng-全息.png"
+      },
+      "bytes": 5562165,
+      "sha256": "3a62871c9b232ff89212285a1082cca14be6e82d69d86f47e325e69a3917f7aa",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-f-paper",
+      "path": "prints/paper/faze-signature-f-paper.png",
+      "nameZh": "科隆2026-FaZe-08-feng-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-08-feng-普通.png"
+      },
+      "bytes": 5534414,
+      "sha256": "8d4592cd6d380415b6704c074324e66ca092e41b2f8e163f3fc61508009e6c70",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-f-gold",
+      "path": "prints/gold/faze-signature-f-gold.png",
+      "nameZh": "科隆2026-FaZe-08-feng-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-08-feng-金色.png"
+      },
+      "bytes": 6038610,
+      "sha256": "0e5ce0281400508b8a8d1c15a409be5e9c85c58cdf88f616d777eab2ef5d301c",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-f-foil",
+      "path": "prints/foil/faze-signature-f-foil.png",
+      "nameZh": "科隆2026-FaZe-08-feng-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-08-feng-闪亮.png"
+      },
+      "bytes": 5922689,
+      "sha256": "df93f8ae5db8a0fb78da899512da6472a72562434280acfab2f2305918a1706b",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-g-holo",
+      "path": "prints/holo/faze-signature-g-holo.png",
+      "nameZh": "科隆2026-FaZe-09-apostata-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-09-apostata-全息.png"
+      },
+      "bytes": 5552187,
+      "sha256": "bdc129a17e57b1fe945a67267ff8162adf002c68da4850dd266dcffccc138de3",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-g-paper",
+      "path": "prints/paper/faze-signature-g-paper.png",
+      "nameZh": "科隆2026-FaZe-09-apostata-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-09-apostata-普通.png"
+      },
+      "bytes": 5522233,
+      "sha256": "57d57a679eda322a0ed9b471e60aff6e4b088706e1a09c85a5c81b865f4ca4e7",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-g-gold",
+      "path": "prints/gold/faze-signature-g-gold.png",
+      "nameZh": "科隆2026-FaZe-09-apostata-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-09-apostata-金色.png"
+      },
+      "bytes": 5984649,
+      "sha256": "c2d6d926d87a47baae3d8702ec3d9bfad924e68836d4a6de2df20cbf0be231e6",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-g-foil",
+      "path": "prints/foil/faze-signature-g-foil.png",
+      "nameZh": "科隆2026-FaZe-09-apostata-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-09-apostata-闪亮.png"
+      },
+      "bytes": 5907786,
+      "sha256": "f6945b207766cfd3090952644a40ef461c69db521682692ed8531989c57e5787",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-holo-faze-signature-h-holo",
+      "path": "prints/holo/faze-signature-h-holo.png",
+      "nameZh": "科隆2026-FaZe-10-签名 H-全息.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-10-签名 H-全息.png"
+      },
+      "bytes": 5569744,
+      "sha256": "8d173e87cdbe6c8b9ddb17835026d3774974f616f258fecf4eb2f9b1b88f6a6a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-paper-faze-signature-h-paper",
+      "path": "prints/paper/faze-signature-h-paper.png",
+      "nameZh": "科隆2026-FaZe-10-签名 H-普通.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-10-签名 H-普通.png"
+      },
+      "bytes": 5537147,
+      "sha256": "30ffb4745683fdc79c2fc95301f9b643fa084ecd9700ad02a586772c4b4de50d",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-gold-faze-signature-h-gold",
+      "path": "prints/gold/faze-signature-h-gold.png",
+      "nameZh": "科隆2026-FaZe-10-签名 H-金色.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-10-签名 H-金色.png"
+      },
+      "bytes": 6100899,
+      "sha256": "028b85f18c2f419fc414ecd8471f9e36fa1d902c55b392fc390b182f0a6830b0",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-faze-prints-foil-faze-signature-h-foil",
+      "path": "prints/foil/faze-signature-h-foil.png",
+      "nameZh": "科隆2026-FaZe-10-签名 H-闪亮.png",
+      "role": "print",
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "file": "个人签名合集/科隆2026-FaZe/透明印花/科隆2026-FaZe-10-签名 H-闪亮.png"
+      },
+      "bytes": 5927269,
+      "sha256": "14e4ee9f8b34748e74c8d1df8a6810f2d5f59f9709932933006660fba38430da",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "faze-team",
+      "nameZh": "FaZe 纯队徽",
+      "aliases": [
+        "战队"
+      ]
+    },
+    {
+      "id": "l4rge",
+      "nameZh": "L4rGE",
+      "aliases": [
+        "连锋"
+      ]
+    },
+    {
+      "id": "signature-a",
+      "nameZh": "签名 A",
+      "aliases": [
+        "A"
+      ]
+    },
+    {
+      "id": "signature-b",
+      "nameZh": "签名 B",
+      "aliases": [
+        "B",
+        "No1Ta"
+      ]
+    },
+    {
+      "id": "signature-c",
+      "nameZh": "3kcat",
+      "aliases": [
+        "签名 C",
+        "C"
+      ]
+    },
+    {
+      "id": "signature-d",
+      "nameZh": "签名 D",
+      "aliases": [
+        "D"
+      ]
+    },
+    {
+      "id": "signature-e",
+      "nameZh": "Reverser",
+      "aliases": [
+        "签名 E",
+        "E"
+      ]
+    },
+    {
+      "id": "signature-f",
+      "nameZh": "feng",
+      "aliases": [
+        "签名 F",
+        "F"
+      ]
+    },
+    {
+      "id": "signature-g",
+      "nameZh": "apostata",
+      "aliases": [
+        "签名 G",
+        "G"
+      ]
+    },
+    {
+      "id": "signature-h",
+      "nameZh": "签名 H",
+      "aliases": [
+        "H"
+      ]
+    },
+    {
+      "id": "signature-original",
+      "nameZh": "三千猫",
+      "aliases": [
+        "专属签名",
+        "原版"
+      ]
+    }
+  ],
+  "scenes": [
+    "faze"
+  ],
+  "finishes": [
+    "foil",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [
+    "linked"
+  ],
+  "references": [],
+  "display": {
+    "id": "faze",
+    "category": "科隆 2026",
+    "title": "FaZe Clan",
+    "subtitle": "10 人签名 · 1 枚队徽 · 44 张印花",
+    "note": "自制设想款。点击「个人签名」可从纯队徽切到十人签名。战队四档与个人四十张分包保存。",
+    "color": "#ff4865",
+    "proofRef": {
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-previews-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "cologne-2026-faze",
+        "assetId": "cologne-2026-faze-prints-holo-faze-l4rge-holo"
+      }
+    ],
+    "aliases": [
+      "Cologne",
+      "战队"
+    ],
+    "editorId": "faze"
+  },
+  "editorId": "faze",
+  "prints": [
+    {
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-team-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-team-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-team-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "faze-team",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-team-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-l4rge-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-l4rge-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-l4rge-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "l4rge",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-l4rge-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-c-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-c-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-c-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-c",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-c-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-d-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-d-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-d-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-d",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-d-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-e-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-e-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-e-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-e",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-e-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-original-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-original-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-original-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-original",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-original-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-a-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-a-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-a-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-a",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-a-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-b-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-b-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-b-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-b",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-b-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-f-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-f-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-f-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-f",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-f-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-g-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-g-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-g-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-g",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-g-foil"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "finish": "holo",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-holo-faze-signature-h-holo"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "finish": "paper",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-paper-faze-signature-h-paper"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "finish": "gold",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-gold-faze-signature-h-gold"
+    },
+    {
+      "scene": "faze",
+      "subjectId": "signature-h",
+      "finish": "foil",
+      "unitId": "cologne-2026-faze",
+      "assetId": "cologne-2026-faze-prints-foil-faze-signature-h-foil"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Local work areas never belong in a release commit.
+/.agent/
+/.agents/
+/.codex/
+/builds/
+/tmp/
+/archive/
+/成品/
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

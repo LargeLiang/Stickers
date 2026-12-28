@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "campus-jlu-feather",
+  "groupIds": [
+    "jlu"
+  ],
+  "nameZh": "吉林大学 · 清湖飞羽",
+  "aliases": [
+    "JLU",
+    "吉大"
+  ],
+  "assets": [
+    {
+      "id": "campus-jlu-feather-packages-jlu-feather",
+      "path": "packages/jlu-feather.zip",
+      "nameZh": "吉林大学-No1Ta与feng-8张透明印花.zip",
+      "origin": {
+        "file": "吉林大学/吉林大学-No1Ta与feng-8张透明印花.zip",
+        "sha256": "8f1fc0a615a4597fde2e43fcfe028397980c5f12a9d03f50ecce77744c744c1b"
+      },
+      "entries": [
+        {
+          "path": "campus/jlu/feather/prints/paper/jlu-feather-signature-b-paper.png",
+          "previous": "吉林大学-01-No1Ta-普通.png",
+          "bytes": 5422808,
+          "crc32": "d3404bf1",
+          "sha256": "a3a09e894bb65b0ed6d57928fd4e2edca55ba8f79e89ac76f124272096ad31a6",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-paper-jlu-feather-signature-b-paper"
+        },
+        {
+          "path": "campus/jlu/feather/prints/glitter/jlu-feather-signature-b-glitter.png",
+          "previous": "吉林大学-01-No1Ta-闪亮.png",
+          "bytes": 7211502,
+          "crc32": "cf7cf99d",
+          "sha256": "67ee83fca1a51495ea3a005d476872ccb2965c9b1817ea6a36f29d02ed260404",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-glitter-jlu-feather-signature-b-glitter"
+        },
+        {
+          "path": "campus/jlu/feather/prints/holo/jlu-feather-signature-b-holo.png",
+          "previous": "吉林大学-01-No1Ta-全息.png",
+          "bytes": 6374187,
+          "crc32": "114b6ddc",
+          "sha256": "b1c1151cf4abe71367013bf8a29521f2dae0c9c1b86c70c4348766fc38d1eb2e",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-holo-jlu-feather-signature-b-holo"
+        },
+        {
+          "path": "campus/jlu/feather/prints/gold/jlu-feather-signature-b-gold.png",
+          "previous": "吉林大学-01-No1Ta-金色.png",
+          "bytes": 6244994,
+          "crc32": "aa15ed26",
+          "sha256": "d851aaf5c46d16c4a720a5e73ab8fe4ba7bd472bee30cd999678c6f1f36f28cb",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-b-gold"
+        },
+        {
+          "path": "campus/jlu/feather/prints/paper/jlu-feather-signature-f-paper.png",
+          "previous": "吉林大学-02-feng-普通.png",
+          "bytes": 5380790,
+          "crc32": "c9ed8ada",
+          "sha256": "444eb7e97189e32bc097aa6583323263aae97f323953aa4bf1c8e5c1afc9b9aa",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-paper-jlu-feather-signature-f-paper"
+        },
+        {
+          "path": "campus/jlu/feather/prints/glitter/jlu-feather-signature-f-glitter.png",
+          "previous": "吉林大学-02-feng-闪亮.png",
+          "bytes": 7167471,
+          "crc32": "950fce1e",
+          "sha256": "7007f7d22c66e3e9c9d8ccceceb4bbdab637354a4242c7034a4728e561cebb33",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-glitter-jlu-feather-signature-f-glitter"
+        },
+        {
+          "path": "campus/jlu/feather/prints/holo/jlu-feather-signature-f-holo.png",
+          "previous": "吉林大学-02-feng-全息.png",
+          "bytes": 6364271,
+          "crc32": "37a71a6b",
+          "sha256": "815b902cdaaf67d372cb36ff4582b547f606fb278d448ed18bba95d2f8a6158f",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-holo-jlu-feather-signature-f-holo"
+        },
+        {
+          "path": "campus/jlu/feather/prints/gold/jlu-feather-signature-f-gold.png",
+          "previous": "吉林大学-02-feng-金色.png",
+          "bytes": 6275477,
+          "crc32": "726e8b93",
+          "sha256": "de0425c7b37326f492374c6e700116a4a7005c233ff0118ff6440681c1ec1208",
+          "unitId": "campus-jlu-feather",
+          "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-f-gold"
+        }
+      ],
+      "bytes": 50443170,
+      "sha256": "cf24df73b729245c1f8eab531fb8f23df8410d11f53b1df4027ff0374cb79598",
+      "role": "package",
+      "expected": 8
+    },
+    {
+      "id": "campus-jlu-feather-previews-holo",
+      "path": "previews/holo.png",
+      "nameZh": "吉林大学-No1Ta与feng-全息.png",
+      "role": "preview-holo",
+      "origin": {
+        "file": "吉林大学/吉林大学-No1Ta与feng-全息.png"
+      },
+      "bytes": 2763140,
+      "sha256": "443ae45901f13a46182c8c857402a2bc34112ef2284e5513b2c26871d71603a4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "campus-jlu-feather-previews-finishes",
+      "path": "previews/finishes.png",
+      "nameZh": "吉林大学-No1Ta与feng-四档对照.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "吉林大学/吉林大学-No1Ta与feng-四档对照.png"
+      },
+      "bytes": 5597843,
+      "sha256": "c77e9f0e040076a682d5bfbc84c31ad9579b0fa8dcf74c909dc90ef2877489e3",
+      "width": 2440,
+      "height": 1392
+    },
+    {
+      "id": "campus-jlu-feather-viewer",
+      "path": "viewer.html",
+      "nameZh": "吉林大学-清湖飞羽.html",
+      "role": "viewer",
+      "origin": {
+        "file": "吉林大学/吉林大学-清湖飞羽.html"
+      },
+      "bytes": 193210,
+      "sha256": "e79c3c4c6beaffc39ef266f11f1310d783dfeb75529d3cc9f57ecd9d5cc49772"
+    },
+    {
+      "id": "campus-jlu-feather-prints-holo-jlu-feather-signature-b-holo",
+      "path": "prints/holo/jlu-feather-signature-b-holo.png",
+      "nameZh": "吉林大学-01-No1Ta-全息.png",
+      "role": "print",
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "吉林大学/透明印花/吉林大学-01-No1Ta-全息.png"
+      },
+      "bytes": 6374187,
+      "sha256": "b1c1151cf4abe71367013bf8a29521f2dae0c9c1b86c70c4348766fc38d1eb2e",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-feather-prints-paper-jlu-feather-signature-b-paper",
+      "path": "prints/paper/jlu-feather-signature-b-paper.png",
+      "nameZh": "吉林大学-01-No1Ta-普通.png",
+      "role": "print",
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "吉林大学/透明印花/吉林大学-01-No1Ta-普通.png"
+      },
+      "bytes": 5422808,
+      "sha256": "a3a09e894bb65b0ed6d57928fd4e2edca55ba8f79e89ac76f124272096ad31a6",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-feather-prints-gold-jlu-feather-signature-b-gold",
+      "path": "prints/gold/jlu-feather-signature-b-gold.png",
+      "nameZh": "吉林大学-01-No1Ta-金色.png",
+      "role": "print",
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "吉林大学/透明印花/吉林大学-01-No1Ta-金色.png"
+      },
+      "bytes": 6244994,
+      "sha256": "d851aaf5c46d16c4a720a5e73ab8fe4ba7bd472bee30cd999678c6f1f36f28cb",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-feather-prints-glitter-jlu-feather-signature-b-glitter",
+      "path": "prints/glitter/jlu-feather-signature-b-glitter.png",
+      "nameZh": "吉林大学-01-No1Ta-闪亮.png",
+      "role": "print",
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "吉林大学/透明印花/吉林大学-01-No1Ta-闪亮.png"
+      },
+      "bytes": 7211502,
+      "sha256": "67ee83fca1a51495ea3a005d476872ccb2965c9b1817ea6a36f29d02ed260404",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-feather-prints-holo-jlu-feather-signature-f-holo",
+      "path": "prints/holo/jlu-feather-signature-f-holo.png",
+      "nameZh": "吉林大学-02-feng-全息.png",
+      "role": "print",
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "吉林大学/透明印花/吉林大学-02-feng-全息.png"
+      },
+      "bytes": 6364271,
+      "sha256": "815b902cdaaf67d372cb36ff4582b547f606fb278d448ed18bba95d2f8a6158f",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-feather-prints-paper-jlu-feather-signature-f-paper",
+      "path": "prints/paper/jlu-feather-signature-f-paper.png",
+      "nameZh": "吉林大学-02-feng-普通.png",
+      "role": "print",
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "吉林大学/透明印花/吉林大学-02-feng-普通.png"
+      },
+      "bytes": 5380790,
+      "sha256": "444eb7e97189e32bc097aa6583323263aae97f323953aa4bf1c8e5c1afc9b9aa",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-feather-prints-gold-jlu-feather-signature-f-gold",
+      "path": "prints/gold/jlu-feather-signature-f-gold.png",
+      "nameZh": "吉林大学-02-feng-金色.png",
+      "role": "print",
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "吉林大学/透明印花/吉林大学-02-feng-金色.png"
+      },
+      "bytes": 6275477,
+      "sha256": "de0425c7b37326f492374c6e700116a4a7005c233ff0118ff6440681c1ec1208",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-feather-prints-glitter-jlu-feather-signature-f-glitter",
+      "path": "prints/glitter/jlu-feather-signature-f-glitter.png",
+      "nameZh": "吉林大学-02-feng-闪亮.png",
+      "role": "print",
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "吉林大学/透明印花/吉林大学-02-feng-闪亮.png"
+      },
+      "bytes": 7167471,
+      "sha256": "7007f7d22c66e3e9c9d8ccceceb4bbdab637354a4242c7034a4728e561cebb33",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "signature-b",
+      "nameZh": "签名 B",
+      "aliases": [
+        "B",
+        "No1Ta"
+      ]
+    },
+    {
+      "id": "signature-f",
+      "nameZh": "feng",
+      "aliases": [
+        "签名 F",
+        "F"
+      ]
+    }
+  ],
+  "scenes": [
+    "jlu-feather"
+  ],
+  "finishes": [
+    "glitter",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [],
+  "references": [],
+  "display": {
+    "id": "jlu",
+    "category": "校园系列",
+    "title": "吉林大学 · 清湖飞羽",
+    "subtitle": "No1Ta 与 feng · 8 张印花",
+    "note": "以清湖天鹅和校名题字为主图。签名分别取自 B 和 F，两个版本共用羽翼与飘带。",
+    "color": "#42a5ee",
+    "proofRef": {
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-previews-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "campus-jlu-feather",
+        "assetId": "campus-jlu-feather-prints-holo-jlu-feather-signature-b-holo"
+      }
+    ],
+    "aliases": [
+      "JLU",
+      "吉大"
+    ],
+    "editorId": "jlu"
+  },
+  "editorId": "jlu",
+  "prints": [
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "finish": "holo",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-holo-jlu-feather-signature-b-holo"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "finish": "paper",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-paper-jlu-feather-signature-b-paper"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-b-gold"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-b",
+      "finish": "glitter",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-glitter-jlu-feather-signature-b-glitter"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "finish": "holo",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-holo-jlu-feather-signature-f-holo"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "finish": "paper",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-paper-jlu-feather-signature-f-paper"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-gold-jlu-feather-signature-f-gold"
+    },
+    {
+      "scene": "jlu-feather",
+      "subjectId": "signature-f",
+      "finish": "glitter",
+      "unitId": "campus-jlu-feather",
+      "assetId": "campus-jlu-feather-prints-glitter-jlu-feather-signature-f-glitter"
+    }
+  ]
+}

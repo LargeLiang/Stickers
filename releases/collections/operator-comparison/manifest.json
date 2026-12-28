@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "collections-operator-comparison",
+  "groupIds": [
+    "red",
+    "blue"
+  ],
+  "nameZh": "两期干员对照",
+  "aliases": [],
+  "assets": [
+    {
+      "id": "collections-operator-comparison-previews-comparison",
+      "path": "previews/comparison.png",
+      "nameZh": "危机合约-两期签名对照.png",
+      "role": "preview-comparison",
+      "origin": {
+        "file": "危机合约-两期签名对照.png"
+      },
+      "bytes": 2789298,
+      "sha256": "00b5a7703ea2ff85d1c99f74c05635bb87b62a6e9932b772ea0994f7f305796d",
+      "width": 1820,
+      "height": 1000
+    }
+  ],
+  "subjects": [],
+  "scenes": [],
+  "finishes": [],
+  "variants": [],
+  "references": [],
+  "prints": []
+}

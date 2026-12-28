@@ -1,0 +1,32 @@
+{
+  "checked": "2026-12-28T18:03:52Z",
+  "releaseId": "release-001",
+  "verifiedManifest": "56cabca437004053c88d54523789add026bec0f4a31303d5aa58a9cae082fb1b",
+  "version": "1.0.0",
+  "assets": 604,
+  "bytes": 4811197137,
+  "units": 17,
+  "formats": {
+    "PNG": 554,
+    "ZIP": 31,
+    "HTML": 13,
+    "GIF": 1,
+    "SVG": 5
+  },
+  "zipMembers": 802,
+  "mappings": 1041,
+  "media": {
+    "png": 554,
+    "rgbaPrints": 477,
+    "svg": 5,
+    "gif": 1
+  },
+  "sourceRoutes": 32,
+  "documentationLinks": 161,
+  "localPageLinks": 34,
+  "releasePages": 13,
+  "generatedEditors": 10,
+  "legacyCopiesAbsent": true,
+  "catalogSha256": "a69f05d936fba07cd675cbcad13b41141ed7261de913df21d27ff7d978cb77e8",
+  "issues": []
+}

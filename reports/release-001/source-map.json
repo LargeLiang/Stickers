@@ -1,0 +1,194 @@
+[
+  {
+    "previous": "制作手册.md",
+    "path": "docs/production-guide.md",
+    "sourceSha256": "a3361f93683cc7b58967a872823395eb0b56907824e3df4df2fe842b4beac213",
+    "sha256": "fd6cc1ffbe9a22cd19e704725d8c404601ef8328d4d810867603fa50733e46fb"
+  },
+  {
+    "previous": "signatures/A/ink.js",
+    "path": "signatures/a/ink.js",
+    "sourceSha256": "a1b608d76d1d4c01c7934454dd09806550d7ad1b8b6e6c3bb12ba88caf7d84e9",
+    "sha256": "a1b608d76d1d4c01c7934454dd09806550d7ad1b8b6e6c3bb12ba88caf7d84e9"
+  },
+  {
+    "previous": "signatures/A/preset.js",
+    "path": "signatures/a/preset.js",
+    "sourceSha256": "ab2f631456c1bf1dd92a69975c8939e66832a64cac8f3bddf8745579f2286dd1",
+    "sha256": "ab2f631456c1bf1dd92a69975c8939e66832a64cac8f3bddf8745579f2286dd1"
+  },
+  {
+    "previous": "signatures/A1gae/ink.js",
+    "path": "signatures/a1gae/ink.js",
+    "sourceSha256": "bc3651e4685a2f432d1e67ee71525ef9440ea7bf481740010c25dbcb1a5d6781",
+    "sha256": "bc3651e4685a2f432d1e67ee71525ef9440ea7bf481740010c25dbcb1a5d6781"
+  },
+  {
+    "previous": "signatures/A1gae/preset.js",
+    "path": "signatures/a1gae/preset.js",
+    "sourceSha256": "faf082f530b7b3a4f3459bba65cbb30a79dfc5d9d69dcc2d08b481afc1e968c0",
+    "sha256": "faf082f530b7b3a4f3459bba65cbb30a79dfc5d9d69dcc2d08b481afc1e968c0"
+  },
+  {
+    "previous": "signatures/B/ink.js",
+    "path": "signatures/b/ink.js",
+    "sourceSha256": "cf0c17ba7d6390bd666c1d2909376d385df3d99943fc7c48cbeee3ed347e6600",
+    "sha256": "cf0c17ba7d6390bd666c1d2909376d385df3d99943fc7c48cbeee3ed347e6600"
+  },
+  {
+    "previous": "signatures/B/preset.js",
+    "path": "signatures/b/preset.js",
+    "sourceSha256": "aad2dad179bd0132dbee875d85f46e116b22a513cbabecf2dd7f2321c0cd4c94",
+    "sha256": "aad2dad179bd0132dbee875d85f46e116b22a513cbabecf2dd7f2321c0cd4c94"
+  },
+  {
+    "previous": "signatures/C/ink.js",
+    "path": "signatures/c/ink.js",
+    "sourceSha256": "57444d7008e859c6dbb3825880e8806c5d4da4843632e8478b8de4c43d5a80f7",
+    "sha256": "57444d7008e859c6dbb3825880e8806c5d4da4843632e8478b8de4c43d5a80f7"
+  },
+  {
+    "previous": "signatures/C/preset.js",
+    "path": "signatures/c/preset.js",
+    "sourceSha256": "52b36b8dbc7008ea6854c8b81d96070c2a262101a3a7bd766e538e13a6a7507a",
+    "sha256": "52b36b8dbc7008ea6854c8b81d96070c2a262101a3a7bd766e538e13a6a7507a"
+  },
+  {
+    "previous": "signatures/D/ink.js",
+    "path": "signatures/d/ink.js",
+    "sourceSha256": "84c69c7c34b3e15d4d4608f9a4fcdcaa92c9faa250dab1e65766fafa8b428776",
+    "sha256": "84c69c7c34b3e15d4d4608f9a4fcdcaa92c9faa250dab1e65766fafa8b428776"
+  },
+  {
+    "previous": "signatures/D/preset.js",
+    "path": "signatures/d/preset.js",
+    "sourceSha256": "657857d416e173fe001ebb52130740a835f69d61c670f67513b40da5162d72fa",
+    "sha256": "657857d416e173fe001ebb52130740a835f69d61c670f67513b40da5162d72fa"
+  },
+  {
+    "previous": "signatures/E/ink.js",
+    "path": "signatures/e/ink.js",
+    "sourceSha256": "b45d639695f004de75c7abe78f36f30586e62ee62e303eb6535c6ef95ae5b83b",
+    "sha256": "b45d639695f004de75c7abe78f36f30586e62ee62e303eb6535c6ef95ae5b83b"
+  },
+  {
+    "previous": "signatures/E/preset.js",
+    "path": "signatures/e/preset.js",
+    "sourceSha256": "e07637ec629ac0c4c81d0d7116a244404047e20b142d6ed1bf6691e570b77f9d",
+    "sha256": "e07637ec629ac0c4c81d0d7116a244404047e20b142d6ed1bf6691e570b77f9d"
+  },
+  {
+    "previous": "signatures/F/ink.js",
+    "path": "signatures/f/ink.js",
+    "sourceSha256": "c0a8d7158f9787c2f67c4b98ff7290bdfa6cc4114215af31e45837ad49f59c32",
+    "sha256": "c0a8d7158f9787c2f67c4b98ff7290bdfa6cc4114215af31e45837ad49f59c32"
+  },
+  {
+    "previous": "signatures/F/preset.js",
+    "path": "signatures/f/preset.js",
+    "sourceSha256": "d318082884436cee64fc2e0fdefbe276469873edc462309ebcc937ab937e4c0a",
+    "sha256": "d318082884436cee64fc2e0fdefbe276469873edc462309ebcc937ab937e4c0a"
+  },
+  {
+    "previous": "signatures/G/ink.js",
+    "path": "signatures/g/ink.js",
+    "sourceSha256": "1c038d336f3df44df2c8afd8a1c30e5e3089c39261b0f78cd93d442e8bcf6e91",
+    "sha256": "1c038d336f3df44df2c8afd8a1c30e5e3089c39261b0f78cd93d442e8bcf6e91"
+  },
+  {
+    "previous": "signatures/G/preset.js",
+    "path": "signatures/g/preset.js",
+    "sourceSha256": "90669eb793063347de785c90f6215acdf6007d9fdae103529b7a64796aad2807",
+    "sha256": "90669eb793063347de785c90f6215acdf6007d9fdae103529b7a64796aad2807"
+  },
+  {
+    "previous": "signatures/H/ink.js",
+    "path": "signatures/h/ink.js",
+    "sourceSha256": "b4cedbeaff4b5a31773dd570bf1187c8dcce9fd2b12ef914cac5b0cb4a963268",
+    "sha256": "b4cedbeaff4b5a31773dd570bf1187c8dcce9fd2b12ef914cac5b0cb4a963268"
+  },
+  {
+    "previous": "signatures/H/preset.js",
+    "path": "signatures/h/preset.js",
+    "sourceSha256": "e9df88dd66eab24f17950ab7f1abb9e9a88727d2dcf4aeb1f5b81099e1b9473a",
+    "sha256": "e9df88dd66eab24f17950ab7f1abb9e9a88727d2dcf4aeb1f5b81099e1b9473a"
+  },
+  {
+    "previous": "signatures/L4rGE/export.mjs",
+    "path": "signatures/l4rge/export.mjs",
+    "sourceSha256": "caeaaa2e800a6e07aa540136127f0b694c520c6029e63454bb21d172088c5bf7",
+    "sha256": "caeaaa2e800a6e07aa540136127f0b694c520c6029e63454bb21d172088c5bf7"
+  },
+  {
+    "previous": "signatures/L4rGE/ink.js",
+    "path": "signatures/l4rge/ink.js",
+    "sourceSha256": "e6e8e59820871f399cc738c881329b07d33da8f68d35d53fad785fc9e4f37992",
+    "sha256": "e6e8e59820871f399cc738c881329b07d33da8f68d35d53fad785fc9e4f37992"
+  },
+  {
+    "previous": "signatures/L4rGE/pen.js",
+    "path": "signatures/l4rge/pen.js",
+    "sourceSha256": "e639c1bd47f7f511173bb24b9a2f4c46fc7457b59662c6a63856284d1d78bc7a",
+    "sha256": "e639c1bd47f7f511173bb24b9a2f4c46fc7457b59662c6a63856284d1d78bc7a"
+  },
+  {
+    "previous": "signatures/L4rGE/preset.js",
+    "path": "signatures/l4rge/preset.js",
+    "sourceSha256": "a7ab8c8a02cfacf0188d0ccf1224dd3835c7af21a9e9abfe3883838b3ae3424f",
+    "sha256": "a7ab8c8a02cfacf0188d0ccf1224dd3835c7af21a9e9abfe3883838b3ae3424f"
+  },
+  {
+    "previous": "signatures/L4rGE/replay.mjs",
+    "path": "signatures/l4rge/replay.mjs",
+    "sourceSha256": "e26cfc66b2398ccdb3d0dddb9cc0f2aef3276e0582b8560388acda3189b0bf17",
+    "sha256": "e26cfc66b2398ccdb3d0dddb9cc0f2aef3276e0582b8560388acda3189b0bf17"
+  },
+  {
+    "previous": "signatures/L4rGE/手写草案.png",
+    "path": "signatures/l4rge/sketch.png",
+    "sourceSha256": "53a73c758854337ebde6f2af899e10550b6e7cc400a34ab3004482a295fa92f5",
+    "sha256": "53a73c758854337ebde6f2af899e10550b6e7cc400a34ab3004482a295fa92f5"
+  },
+  {
+    "previous": "signatures/L4rGE/设计说明.md",
+    "path": "signatures/l4rge/design-notes.md",
+    "sourceSha256": "eeb19f971494dda6e86acd6e2c3273c08d2e881eeb79b02fb7fb54dbf44421a8",
+    "sha256": "2cf52d3260f8c55e7996122dd531661fa7a15a1235295fc2500681b89ecaa272"
+  },
+  {
+    "previous": "assets/危机合约/危机合约01重燃测试作战01.webp",
+    "path": "assets/posters/re-ignition-landscape.webp",
+    "sourceSha256": "e96a93d9cd8004ef82212c737479e046bf96a78d2e4ede2c16df5ab3c18facec",
+    "sha256": "e96a93d9cd8004ef82212c737479e046bf96a78d2e4ede2c16df5ab3c18facec"
+  },
+  {
+    "previous": "assets/危机合约/危机合约01重燃测试作战02.webp",
+    "path": "assets/posters/re-ignition-portrait.webp",
+    "sourceSha256": "25488c6e8e2c4f3c90144ce3c1ff61e7c892ba65dfa2a5f9f6ae8cc4e94f16ce",
+    "sha256": "25488c6e8e2c4f3c90144ce3c1ff61e7c892ba65dfa2a5f9f6ae8cc4e94f16ce"
+  },
+  {
+    "previous": "assets/危机合约/危机合约02浸蓝测试作战 01.webp",
+    "path": "assets/posters/indigo-landscape.webp",
+    "sourceSha256": "58d19db595565cb1ebff27083796f8705e873b279f65e811f945cf884684ab0b",
+    "sha256": "58d19db595565cb1ebff27083796f8705e873b279f65e811f945cf884684ab0b"
+  },
+  {
+    "previous": "assets/危机合约/危机合约02浸蓝测试作战02.webp",
+    "path": "assets/posters/indigo-portrait.webp",
+    "sourceSha256": "47bcb67c75e593dac958bff4b04edc01be4d3f29aaa209aa99c38a000981b669",
+    "sha256": "47bcb67c75e593dac958bff4b04edc01be4d3f29aaa209aa99c38a000981b669"
+  },
+  {
+    "previous": "personal/L4rGE/export.mjs",
+    "path": "personal/l4rge/export.mjs",
+    "sourceSha256": "b490b89e7de4b0abd4100b8a7b75bd522c2d8bf463a8ef0184a3aacea0b1149f",
+    "sha256": "cdc9bdd1866ff088f7c58c845b82d7e932ca4393e120bd1ad60c6dbcb5f0abe3"
+  },
+  {
+    "previous": "personal/L4rGE/replay.mjs",
+    "path": "personal/l4rge/replay.mjs",
+    "sourceSha256": "e49b2bfee2d5a7be2e4f77f05036d699704867ecb772e315674f84580211e89e",
+    "sha256": "12fe7783e70253b1af7e8379711b3d71596a245d3dd07fcd085b8162c0495c2e"
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "status": "released",
+  "units": [
+    {
+      "id": "contingency-contract-re-ignition",
+      "path": "contingency-contract/re-ignition/manifest.json",
+      "sha256": "24ce4d63734e9fb5a3c4ebec37ec6246f88976aefbed71fb25c1e8d3daf4deea"
+    },
+    {
+      "id": "contingency-contract-indigo",
+      "path": "contingency-contract/indigo/manifest.json",
+      "sha256": "511c5aac4f34a07d87badd36762d9edef60cbcb15e145bd0402d3556256bd06e"
+    },
+    {
+      "id": "cologne-2026-falcons",
+      "path": "cologne-2026/falcons/manifest.json",
+      "sha256": "c42aff4d84237e95e8327d772677e30efe8ee419246e0b0c736ba7c00daa2abc"
+    },
+    {
+      "id": "cologne-2026-faze",
+      "path": "cologne-2026/faze/manifest.json",
+      "sha256": "1e69196891219d014f6bcf617b72e8417603ae72ed992241a027cad0e4051a0e"
+    },
+    {
+      "id": "campus-jlu-feather",
+      "path": "campus/jlu/feather/manifest.json",
+      "sha256": "acaf5168413b54c3f9c5d2fe7d02e08ff4e9dae842ef5ef355e260b9400c7de6"
+    },
+    {
+      "id": "campus-jlu-campus-pair",
+      "path": "campus/jlu/campus-pair/manifest.json",
+      "sha256": "36db9c8fe388bf47b9f6175c0a17b60c8abf5ad8ba19a6f0108f3fae25903321"
+    },
+    {
+      "id": "campus-nju-tower-solo",
+      "path": "campus/nju/tower-solo/manifest.json",
+      "sha256": "f71c17339b3c915f8fd78aae77ac2a46911fde6359136b45d69317092f83b266"
+    },
+    {
+      "id": "campus-nju-campus-pair",
+      "path": "campus/nju/campus-pair/manifest.json",
+      "sha256": "70deabf3f2c1aa8a04d95ce8345126483c41880b231c0002b26a2701dd34a5a7"
+    },
+    {
+      "id": "personal-signature-original",
+      "path": "personal/signature-original/manifest.json",
+      "sha256": "1a1898eecad344f02c5ac8a7e2d6864a94876d8be0f5d7e5aa62cec973fb18a9"
+    },
+    {
+      "id": "personal-signature-a",
+      "path": "personal/signature-a/manifest.json",
+      "sha256": "596b196f609ac86917aee47f0dcd4ea1307509378bfb54e33962bb960839ada5"
+    },
+    {
+      "id": "personal-signature-b",
+      "path": "personal/signature-b/manifest.json",
+      "sha256": "1cc9802aad889113821956d1ca6fccd0c140ad6627822fdc3ed8322163294ae5"
+    },
+    {
+      "id": "personal-l4rge",
+      "path": "personal/l4rge/manifest.json",
+      "sha256": "ded0db4e584f06a9305162a15fce098c7f49199eccdfce06f301c722b0ed0f78"
+    },
+    {
+      "id": "collections-gold",
+      "path": "collections/gold/manifest.json",
+      "sha256": "4ccd304cf77248ce1f33721e63764b2a136a467b834e3690fcdcef52b02c3405"
+    },
+    {
+      "id": "collections-personal-comparison",
+      "path": "collections/personal-comparison/manifest.json",
+      "sha256": "c00a8f0f9b46043b1d9b14b0e2a46e547fe83bc8848676a6fc1d7b8d4d29e89c"
+    },
+    {
+      "id": "collections-multi-series",
+      "path": "collections/multi-series/manifest.json",
+      "sha256": "5486d08f36fcc6f62da8265ed15848787d2913c1b321d3c48682408531a7a7f9"
+    },
+    {
+      "id": "collections-signature-ab",
+      "path": "collections/signature-ab/manifest.json",
+      "sha256": "3fa04adb4b8a0c3a0201a379b101f576c3d97f8483b150636165e80fbe16d2b4"
+    },
+    {
+      "id": "collections-operator-comparison",
+      "path": "collections/operator-comparison/manifest.json",
+      "sha256": "2be3221cf2937c0852341fcb8e8e05b95a3bf1720bcec075d5228d2f724ab897"
+    }
+  ],
+  "groupOrder": [
+    "red",
+    "blue",
+    "faze",
+    "jlu-duo",
+    "falcons",
+    "nju-pair",
+    "gold",
+    "l4rge",
+    "nju",
+    "jlu",
+    "sheets",
+    "solo",
+    "sig-a",
+    "sig-b"
+  ],
+  "version": "1.0.0",
+  "releasedAt": "2026-12-28T17:39:07Z"
+}

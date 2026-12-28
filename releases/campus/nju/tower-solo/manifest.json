@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "campus-nju-tower-solo",
+  "groupIds": [
+    "nju"
+  ],
+  "nameZh": "南京大学 · 紫金星阙",
+  "aliases": [
+    "NJU",
+    "南大"
+  ],
+  "assets": [
+    {
+      "id": "campus-nju-tower-solo-packages-nju-tower-solo",
+      "path": "packages/nju-tower-solo.zip",
+      "nameZh": "南京大学-签名D-4张透明印花.zip",
+      "origin": {
+        "file": "南京大学/南京大学-签名D-4张透明印花.zip",
+        "sha256": "d07f412cdb30044860dc6c10096282db5efe79ec12f5496a7c01d616793aa4fb"
+      },
+      "entries": [
+        {
+          "path": "campus/nju/tower-solo/prints/paper/nju-tower-solo-signature-d-paper.png",
+          "previous": "南京大学-签名D-普通.png",
+          "bytes": 5044849,
+          "crc32": "b41de2b8",
+          "sha256": "79120610cce34c488bb57dc38eec8d0a82ada131255c1769973f492c7905614a",
+          "unitId": "campus-nju-tower-solo",
+          "assetId": "campus-nju-tower-solo-prints-paper-nju-tower-solo-signature-d-paper"
+        },
+        {
+          "path": "campus/nju/tower-solo/prints/glitter/nju-tower-solo-signature-d-glitter.png",
+          "previous": "南京大学-签名D-闪亮.png",
+          "bytes": 6846094,
+          "crc32": "b3cdc7e9",
+          "sha256": "64af5c8823c5f165ec70840c278e7f979befaae39101ace63010494f1543ee6c",
+          "unitId": "campus-nju-tower-solo",
+          "assetId": "campus-nju-tower-solo-prints-glitter-nju-tower-solo-signature-d-glitter"
+        },
+        {
+          "path": "campus/nju/tower-solo/prints/holo/nju-tower-solo-signature-d-holo.png",
+          "previous": "南京大学-签名D-全息.png",
+          "bytes": 6197419,
+          "crc32": "5e062235",
+          "sha256": "b1a0da9083be9341805278ed028fcdf0b48d1f92f1b8ba625e43bd1490ee654f",
+          "unitId": "campus-nju-tower-solo",
+          "assetId": "campus-nju-tower-solo-prints-holo-nju-tower-solo-signature-d-holo"
+        },
+        {
+          "path": "campus/nju/tower-solo/prints/gold/nju-tower-solo-signature-d-gold.png",
+          "previous": "南京大学-签名D-金色.png",
+          "bytes": 6078754,
+          "crc32": "2913c238",
+          "sha256": "a3d4ef1d07bb1a7e8c8f8357e7f19624d7d4aa471f42d28e2d1619b9b2d95520",
+          "unitId": "campus-nju-tower-solo",
+          "assetId": "campus-nju-tower-solo-prints-gold-nju-tower-solo-signature-d-gold"
+        }
+      ],
+      "bytes": 24168010,
+      "sha256": "49ea189617a517a63804353db84aff607142f670b64203530b53f0b028388a13",
+      "role": "package",
+      "expected": 4
+    },
+    {
+      "id": "campus-nju-tower-solo-previews-finishes",
+      "path": "previews/finishes.png",
+      "nameZh": "南京大学-签名D-四档对照.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "南京大学/南京大学-签名D-四档对照.png"
+      },
+      "bytes": 3390027,
+      "sha256": "47556cf0d8063e15d323948a1e392b196f9228e06966b1379131c3c9b0b7fae1",
+      "width": 2400,
+      "height": 820
+    },
+    {
+      "id": "campus-nju-tower-solo-previews-holo",
+      "path": "previews/holo.png",
+      "nameZh": "南京大学-签名D-普通与全息.png",
+      "role": "preview-holo",
+      "origin": {
+        "file": "南京大学/南京大学-签名D-普通与全息.png"
+      },
+      "bytes": 3773621,
+      "sha256": "30c6f7508509ef103e4ce277f67e0f56175b156ad0eb3f0c1b5aa3ac919d10f1",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "campus-nju-tower-solo-viewer",
+      "path": "viewer.html",
+      "nameZh": "南京大学-紫金星阙-签名D.html",
+      "role": "viewer",
+      "origin": {
+        "file": "南京大学/南京大学-紫金星阙-签名D.html"
+      },
+      "bytes": 213368,
+      "sha256": "7508f1b7cdc58895d0fb772d325f2e58fd02ce8076386c97317e2246290abee5"
+    },
+    {
+      "id": "campus-nju-tower-solo-prints-holo-nju-tower-solo-signature-d-holo",
+      "path": "prints/holo/nju-tower-solo-signature-d-holo.png",
+      "nameZh": "南京大学-签名D-全息.png",
+      "role": "print",
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "南京大学/透明印花/南京大学-签名D-全息.png"
+      },
+      "bytes": 6197419,
+      "sha256": "b1a0da9083be9341805278ed028fcdf0b48d1f92f1b8ba625e43bd1490ee654f",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-tower-solo-prints-paper-nju-tower-solo-signature-d-paper",
+      "path": "prints/paper/nju-tower-solo-signature-d-paper.png",
+      "nameZh": "南京大学-签名D-普通.png",
+      "role": "print",
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "南京大学/透明印花/南京大学-签名D-普通.png"
+      },
+      "bytes": 5044849,
+      "sha256": "79120610cce34c488bb57dc38eec8d0a82ada131255c1769973f492c7905614a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-tower-solo-prints-gold-nju-tower-solo-signature-d-gold",
+      "path": "prints/gold/nju-tower-solo-signature-d-gold.png",
+      "nameZh": "南京大学-签名D-金色.png",
+      "role": "print",
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "南京大学/透明印花/南京大学-签名D-金色.png"
+      },
+      "bytes": 6078754,
+      "sha256": "a3d4ef1d07bb1a7e8c8f8357e7f19624d7d4aa471f42d28e2d1619b9b2d95520",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-tower-solo-prints-glitter-nju-tower-solo-signature-d-glitter",
+      "path": "prints/glitter/nju-tower-solo-signature-d-glitter.png",
+      "nameZh": "南京大学-签名D-闪亮.png",
+      "role": "print",
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "南京大学/透明印花/南京大学-签名D-闪亮.png"
+      },
+      "bytes": 6846094,
+      "sha256": "64af5c8823c5f165ec70840c278e7f979befaae39101ace63010494f1543ee6c",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "signature-d",
+      "nameZh": "签名 D",
+      "aliases": [
+        "D"
+      ]
+    }
+  ],
+  "scenes": [
+    "nju-tower-solo"
+  ],
+  "finishes": [
+    "glitter",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [],
+  "references": [],
+  "display": {
+    "id": "nju",
+    "category": "校园系列",
+    "title": "南京大学 · 紫金星阙",
+    "subtitle": "签名 D · 单人版 · 4 张印花",
+    "note": "北大楼、书页和笔迹中的星芒构成单人版。保留原发布页，与双人版中的 D 分开归档。",
+    "color": "#ae70f7",
+    "proofRef": {
+      "unitId": "campus-nju-tower-solo",
+      "assetId": "campus-nju-tower-solo-previews-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "campus-nju-tower-solo",
+        "assetId": "campus-nju-tower-solo-prints-paper-nju-tower-solo-signature-d-paper"
+      }
+    ],
+    "aliases": [
+      "NJU",
+      "南大"
+    ],
+    "editorId": "nju"
+  },
+  "editorId": "nju",
+  "prints": [
+    {
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "finish": "holo",
+      "unitId": "campus-nju-tower-solo",
+      "assetId": "campus-nju-tower-solo-prints-holo-nju-tower-solo-signature-d-holo"
+    },
+    {
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "finish": "paper",
+      "unitId": "campus-nju-tower-solo",
+      "assetId": "campus-nju-tower-solo-prints-paper-nju-tower-solo-signature-d-paper"
+    },
+    {
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "campus-nju-tower-solo",
+      "assetId": "campus-nju-tower-solo-prints-gold-nju-tower-solo-signature-d-gold"
+    },
+    {
+      "scene": "nju-tower-solo",
+      "subjectId": "signature-d",
+      "finish": "glitter",
+      "unitId": "campus-nju-tower-solo",
+      "assetId": "campus-nju-tower-solo-prints-glitter-nju-tower-solo-signature-d-glitter"
+    }
+  ]
+}

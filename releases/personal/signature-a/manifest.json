@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "personal-signature-a",
+  "groupIds": [
+    "sig-a"
+  ],
+  "nameZh": "签名 A",
+  "aliases": [],
+  "assets": [
+    {
+      "id": "personal-signature-a-packages-signature-a-prints",
+      "path": "packages/signature-a-prints.zip",
+      "nameZh": "危机合约-专属签名-A-8张透明印花.zip",
+      "origin": {
+        "file": "专属签名-A/危机合约-专属签名-A-8张透明印花.zip",
+        "sha256": "deba0f3d391c88f1982cd005a1cba74c7d7f243565d1de055cc2a160ccafeb1e"
+      },
+      "entries": [
+        {
+          "path": "personal/signature-a/prints/paper/re-ignition-signature-a-paper.png",
+          "previous": "重燃测试作战-01-专属签名-A-普通.png",
+          "bytes": 4077880,
+          "crc32": "d72590dc",
+          "sha256": "e52aad671830e67074ba0b371d897ba361bf9653a5accb7f790ead4d2a9ca24a",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-paper-re-ignition-signature-a-paper"
+        },
+        {
+          "path": "personal/signature-a/prints/glitter/re-ignition-signature-a-glitter.png",
+          "previous": "重燃测试作战-01-专属签名-A-闪亮.png",
+          "bytes": 5823566,
+          "crc32": "febc4f0a",
+          "sha256": "2d5a884f8e2bfbf240979a0f25ccf0265c1319c12244860546d5cc5c345ebaf9",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-glitter-re-ignition-signature-a-glitter"
+        },
+        {
+          "path": "personal/signature-a/prints/holo/re-ignition-signature-a-holo.png",
+          "previous": "重燃测试作战-01-专属签名-A-全息.png",
+          "bytes": 5210070,
+          "crc32": "11b59340",
+          "sha256": "601ea2417e245f13f31d7c520e7ea587195711d7edcb754472e3b44646042da6",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-holo-re-ignition-signature-a-holo"
+        },
+        {
+          "path": "personal/signature-a/prints/gold/re-ignition-signature-a-gold.png",
+          "previous": "重燃测试作战-01-专属签名-A-金色.png",
+          "bytes": 5939996,
+          "crc32": "ff480af1",
+          "sha256": "3c10b14e4a18fe29c7313b1d484c3ec0c0c3b9c85166cf58f42c074d8e79d562",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-gold-re-ignition-signature-a-gold"
+        },
+        {
+          "path": "personal/signature-a/prints/paper/indigo-signature-a-paper.png",
+          "previous": "浸蓝测试作战-02-专属签名-A-普通.png",
+          "bytes": 3860564,
+          "crc32": "f3335668",
+          "sha256": "41958264933759437c6ac52c54b46cbd93645703a19bc55f2b01fef8f6f75c1d",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-paper-indigo-signature-a-paper"
+        },
+        {
+          "path": "personal/signature-a/prints/glitter/indigo-signature-a-glitter.png",
+          "previous": "浸蓝测试作战-02-专属签名-A-闪亮.png",
+          "bytes": 5253568,
+          "crc32": "e29a84a9",
+          "sha256": "fff86d37aeb38a3703d5c18a8d2ac69c04e867a601d095d314f778c164f2368a",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-glitter-indigo-signature-a-glitter"
+        },
+        {
+          "path": "personal/signature-a/prints/holo/indigo-signature-a-holo.png",
+          "previous": "浸蓝测试作战-02-专属签名-A-全息.png",
+          "bytes": 4850472,
+          "crc32": "61ea644f",
+          "sha256": "1640cde9193ed98e93719ce5d6746eecf2cccac5fa8dee08fa58fd799c797a1b",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-holo-indigo-signature-a-holo"
+        },
+        {
+          "path": "personal/signature-a/prints/gold/indigo-signature-a-gold.png",
+          "previous": "浸蓝测试作战-02-专属签名-A-金色.png",
+          "bytes": 5442531,
+          "crc32": "45e69782",
+          "sha256": "914257eb77e8f838c5fcbaced7d7cd59e29490c2f5635bc28de9020a05a2cfd0",
+          "unitId": "personal-signature-a",
+          "assetId": "personal-signature-a-prints-gold-indigo-signature-a-gold"
+        }
+      ],
+      "bytes": 40460309,
+      "sha256": "cb17f8d2b8fc91f08a5de983308bfde8a9f3ba91709c531d31a20d2644d670b9",
+      "role": "package",
+      "expected": 8
+    },
+    {
+      "id": "personal-signature-a-viewer",
+      "path": "viewer.html",
+      "nameZh": "危机合约-专属签名-A.html",
+      "role": "viewer",
+      "origin": {
+        "file": "专属签名-A/危机合约-专属签名-A.html"
+      },
+      "bytes": 176328,
+      "sha256": "fe4cc726816c4dfab1101485214d38e41cb39dc81ad4661723b782b96396d6af"
+    },
+    {
+      "id": "personal-signature-a-previews-finishes",
+      "path": "previews/finishes.png",
+      "nameZh": "签名-A-重燃与浸蓝-四档对照.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "专属签名-A/签名-A-重燃与浸蓝-四档对照.png"
+      },
+      "bytes": 3438276,
+      "sha256": "190f19c291a3aa5ca718bddd426e51f76c4019eb5666ed4d63d6fafaeb7b9159",
+      "width": 1840,
+      "height": 1040
+    },
+    {
+      "id": "personal-signature-a-prints-holo-indigo-signature-a-holo",
+      "path": "prints/holo/indigo-signature-a-holo.png",
+      "nameZh": "浸蓝测试作战-02-专属签名-A-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "专属签名-A/透明印花/浸蓝测试作战-02-专属签名-A-全息.png"
+      },
+      "bytes": 4850472,
+      "sha256": "1640cde9193ed98e93719ce5d6746eecf2cccac5fa8dee08fa58fd799c797a1b",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-signature-a-prints-paper-indigo-signature-a-paper",
+      "path": "prints/paper/indigo-signature-a-paper.png",
+      "nameZh": "浸蓝测试作战-02-专属签名-A-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "专属签名-A/透明印花/浸蓝测试作战-02-专属签名-A-普通.png"
+      },
+      "bytes": 3860564,
+      "sha256": "41958264933759437c6ac52c54b46cbd93645703a19bc55f2b01fef8f6f75c1d",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-signature-a-prints-gold-indigo-signature-a-gold",
+      "path": "prints/gold/indigo-signature-a-gold.png",
+      "nameZh": "浸蓝测试作战-02-专属签名-A-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "专属签名-A/透明印花/浸蓝测试作战-02-专属签名-A-金色.png"
+      },
+      "bytes": 5442531,
+      "sha256": "914257eb77e8f838c5fcbaced7d7cd59e29490c2f5635bc28de9020a05a2cfd0",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-signature-a-prints-glitter-indigo-signature-a-glitter",
+      "path": "prints/glitter/indigo-signature-a-glitter.png",
+      "nameZh": "浸蓝测试作战-02-专属签名-A-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "专属签名-A/透明印花/浸蓝测试作战-02-专属签名-A-闪亮.png"
+      },
+      "bytes": 5253568,
+      "sha256": "fff86d37aeb38a3703d5c18a8d2ac69c04e867a601d095d314f778c164f2368a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-signature-a-prints-holo-re-ignition-signature-a-holo",
+      "path": "prints/holo/re-ignition-signature-a-holo.png",
+      "nameZh": "重燃测试作战-01-专属签名-A-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "专属签名-A/透明印花/重燃测试作战-01-专属签名-A-全息.png"
+      },
+      "bytes": 5210070,
+      "sha256": "601ea2417e245f13f31d7c520e7ea587195711d7edcb754472e3b44646042da6",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-signature-a-prints-paper-re-ignition-signature-a-paper",
+      "path": "prints/paper/re-ignition-signature-a-paper.png",
+      "nameZh": "重燃测试作战-01-专属签名-A-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "专属签名-A/透明印花/重燃测试作战-01-专属签名-A-普通.png"
+      },
+      "bytes": 4077880,
+      "sha256": "e52aad671830e67074ba0b371d897ba361bf9653a5accb7f790ead4d2a9ca24a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-signature-a-prints-gold-re-ignition-signature-a-gold",
+      "path": "prints/gold/re-ignition-signature-a-gold.png",
+      "nameZh": "重燃测试作战-01-专属签名-A-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "专属签名-A/透明印花/重燃测试作战-01-专属签名-A-金色.png"
+      },
+      "bytes": 5939996,
+      "sha256": "3c10b14e4a18fe29c7313b1d484c3ec0c0c3b9c85166cf58f42c074d8e79d562",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-signature-a-prints-glitter-re-ignition-signature-a-glitter",
+      "path": "prints/glitter/re-ignition-signature-a-glitter.png",
+      "nameZh": "重燃测试作战-01-专属签名-A-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "专属签名-A/透明印花/重燃测试作战-01-专属签名-A-闪亮.png"
+      },
+      "bytes": 5823566,
+      "sha256": "2d5a884f8e2bfbf240979a0f25ccf0265c1319c12244860546d5cc5c345ebaf9",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "signature-a",
+      "nameZh": "签名 A",
+      "aliases": [
+        "A"
+      ]
+    }
+  ],
+  "scenes": [
+    "indigo",
+    "re-ignition"
+  ],
+  "finishes": [
+    "glitter",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [],
+  "references": [],
+  "display": {
+    "id": "sig-a",
+    "category": "专属签名",
+    "title": "签名 A",
+    "subtitle": "重燃与浸蓝 · 8 张印花",
+    "note": "单人两期四档。与 B 的合并包共 16 张，已含本组八张。",
+    "color": "#7883ff",
+    "proofRef": {
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-previews-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "personal-signature-a",
+        "assetId": "personal-signature-a-prints-paper-indigo-signature-a-paper"
+      }
+    ],
+    "aliases": [],
+    "editorId": "sig-a"
+  },
+  "editorId": "sig-a",
+  "prints": [
+    {
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "finish": "holo",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-holo-indigo-signature-a-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "finish": "paper",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-paper-indigo-signature-a-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "finish": "gold",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-gold-indigo-signature-a-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "signature-a",
+      "finish": "glitter",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-glitter-indigo-signature-a-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "finish": "holo",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-holo-re-ignition-signature-a-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "finish": "paper",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-paper-re-ignition-signature-a-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "finish": "gold",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-gold-re-ignition-signature-a-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "signature-a",
+      "finish": "glitter",
+      "unitId": "personal-signature-a",
+      "assetId": "personal-signature-a-prints-glitter-re-ignition-signature-a-glitter"
+    }
+  ]
+}

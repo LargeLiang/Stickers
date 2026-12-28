@@ -1,0 +1,4105 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "contingency-contract-re-ignition",
+  "groupIds": [
+    "red"
+  ],
+  "nameZh": "重燃测试作战",
+  "aliases": [
+    "Re-Ignition"
+  ],
+  "assets": [
+    {
+      "id": "contingency-contract-re-ignition-previews-finishes",
+      "path": "previews/finishes.png",
+      "nameZh": "重燃-余烬-四档预览.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "重燃-余烬-四档预览.png"
+      },
+      "bytes": 1484980,
+      "sha256": "90414b4f3772571adca8eb0cdb4c70c1b70b3479f345490f569c46b7555f8bf5",
+      "width": 1800,
+      "height": 574
+    },
+    {
+      "id": "contingency-contract-re-ignition-packages-re-ignition-prints",
+      "path": "packages/re-ignition-prints.zip",
+      "nameZh": "重燃测试作战-112张透明印花.zip",
+      "origin": {
+        "file": "重燃测试作战-112张透明印花.zip",
+        "sha256": "8b0f73f5ecd83452c60871d848698711e520901bc3e9fbadfd0311eb6e02ce3e"
+      },
+      "entries": [
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-endministrator-paper.png",
+          "previous": "1-普通/01-管理员-普通.png",
+          "bytes": 1478524,
+          "crc32": "0e29d526",
+          "sha256": "a61fc093fb5db2db01b56d61002af1b66c31ea1c1005a592ae33a04050689c0f",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-endministrator-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-endministrator-glitter.png",
+          "previous": "2-闪亮/01-管理员-闪亮.png",
+          "bytes": 1977787,
+          "crc32": "058da586",
+          "sha256": "00e69ad69d31a659c11f6c2709fb64e913fd41aaa91e71ccf814ee5f76194b86",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-endministrator-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-endministrator-holo.png",
+          "previous": "3-全息/01-管理员-全息.png",
+          "bytes": 1725686,
+          "crc32": "79d1beed",
+          "sha256": "5b419606440bd2c5cc5e8e4f39e8332351ac26f56a76e1bbd767a6b481d24e96",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-endministrator-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-endministrator-gold.png",
+          "previous": "4-金色/01-管理员-金色.png",
+          "bytes": 1687313,
+          "crc32": "dfe1e7cb",
+          "sha256": "c5bebb1f89dd7b76854a02cc6a57b00ca9d6a7187a60fe403aea5fbe11a68f5a",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-endministrator-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-chen-qianyu-paper.png",
+          "previous": "1-普通/02-陈千语-普通.png",
+          "bytes": 1477748,
+          "crc32": "fb136991",
+          "sha256": "361ba908599363fd2c690ef73c5ec1d8caec2a967f0876afbac187c7e1c7b318",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-chen-qianyu-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-chen-qianyu-glitter.png",
+          "previous": "2-闪亮/02-陈千语-闪亮.png",
+          "bytes": 1956217,
+          "crc32": "536d9874",
+          "sha256": "16a3b59ef32806570a8ae2e515056a9fc8b105c689a1e59d1260940b7712bee8",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-chen-qianyu-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-chen-qianyu-holo.png",
+          "previous": "3-全息/02-陈千语-全息.png",
+          "bytes": 1721154,
+          "crc32": "cf2a7e62",
+          "sha256": "073fe3a589170bcf38d489d8f54fdee4e7483daacdd4e64f49417f74c411b77c",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-chen-qianyu-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-chen-qianyu-gold.png",
+          "previous": "4-金色/02-陈千语-金色.png",
+          "bytes": 1691953,
+          "crc32": "6b92f274",
+          "sha256": "908272c008f212ed89ea251c3ef8e176c8963cc52a6e07e3e59dc731d889f6be",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-chen-qianyu-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-perlica-paper.png",
+          "previous": "1-普通/03-佩丽卡-普通.png",
+          "bytes": 1482796,
+          "crc32": "1232b5f0",
+          "sha256": "dcd2c6c08b1fc5b7804513e2db6485e2651bdb095fb2832f30d37335aaaece08",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-perlica-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-perlica-glitter.png",
+          "previous": "2-闪亮/03-佩丽卡-闪亮.png",
+          "bytes": 1970541,
+          "crc32": "27939af0",
+          "sha256": "28832deb6a73b02d4ad8b5ff3aef2e237a0f95c5178bd72ee70e32cadcb0be1e",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-perlica-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-perlica-holo.png",
+          "previous": "3-全息/03-佩丽卡-全息.png",
+          "bytes": 1734786,
+          "crc32": "c997c989",
+          "sha256": "5ffd0cf611d11c1dfdea8c81a37283d8ea1ae71873509f9a05138e399219387f",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-perlica-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-perlica-gold.png",
+          "previous": "4-金色/03-佩丽卡-金色.png",
+          "bytes": 1703833,
+          "crc32": "e89a2e49",
+          "sha256": "330aecd2eed54364139b1606ce4637c5d618a19cc13122b8c89425bebd126199",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-perlica-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-lifeng-paper.png",
+          "previous": "1-普通/04-黎风-普通.png",
+          "bytes": 1478845,
+          "crc32": "78b52d78",
+          "sha256": "d4d7c45a7622dbf4a64ac197184ca478659bb5d7c10c24cacd525b26f8163657",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-lifeng-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-lifeng-glitter.png",
+          "previous": "2-闪亮/04-黎风-闪亮.png",
+          "bytes": 1961946,
+          "crc32": "aa4f8ef5",
+          "sha256": "ceb8cdb09b05bca5989fbef4ed8b66f82a5b6f7489b9082f9de0f4bb8ed250e7",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-lifeng-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-lifeng-holo.png",
+          "previous": "3-全息/04-黎风-全息.png",
+          "bytes": 1725359,
+          "crc32": "391f461e",
+          "sha256": "b94df5b55719c6cb0bd474e3557e30306c2d85dc1bec60d50b4e7f9947066362",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-lifeng-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-lifeng-gold.png",
+          "previous": "4-金色/04-黎风-金色.png",
+          "bytes": 1692326,
+          "crc32": "cf2a4aec",
+          "sha256": "66ff1d0bac3dd6ad5256210a02885bc21500baa915250e314df37899250a5e82",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-lifeng-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-arclight-paper.png",
+          "previous": "1-普通/05-弧光-普通.png",
+          "bytes": 1478917,
+          "crc32": "d47d9551",
+          "sha256": "0c8b69205ef0256cb10e36b9d100e7067f46c3765a49fbd28bb64486b45311f5",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-arclight-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-arclight-glitter.png",
+          "previous": "2-闪亮/05-弧光-闪亮.png",
+          "bytes": 1971774,
+          "crc32": "4b701464",
+          "sha256": "d5129323aeb8e4bb368e29c798fea7a06d0fe9e5b97e3a3513f0f9786c8954c6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-arclight-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-arclight-holo.png",
+          "previous": "3-全息/05-弧光-全息.png",
+          "bytes": 1726125,
+          "crc32": "34f1cceb",
+          "sha256": "618cce610162d7ff3ac1e42827da0c2b223add8c6a9b92959e1a778fef351b41",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-arclight-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-arclight-gold.png",
+          "previous": "4-金色/05-弧光-金色.png",
+          "bytes": 1691207,
+          "crc32": "c41d630e",
+          "sha256": "e5cca8423cbcf6175409e9dc7e56edd0da0ef4266667256622bb01ecf6c09473",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-arclight-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-alesh-paper.png",
+          "previous": "1-普通/06-阿列什-普通.png",
+          "bytes": 1480924,
+          "crc32": "e8aae9f6",
+          "sha256": "ddf6d752035cbe32015faffdb17dbee31cf1e21d69c6ca994d7cc7ff3319f145",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-alesh-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-alesh-glitter.png",
+          "previous": "2-闪亮/06-阿列什-闪亮.png",
+          "bytes": 1966355,
+          "crc32": "da0eb301",
+          "sha256": "583a0d34b2658b0b04cbd147860a748f0ca239847ec622a436f6b9e7257c227c",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-alesh-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-alesh-holo.png",
+          "previous": "3-全息/06-阿列什-全息.png",
+          "bytes": 1727417,
+          "crc32": "2783b444",
+          "sha256": "aa712a2f1f29333bd9a8116a1c2d261730f0cfc2e47431c65fc100b335d50d7f",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-alesh-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-alesh-gold.png",
+          "previous": "4-金色/06-阿列什-金色.png",
+          "bytes": 1695546,
+          "crc32": "8ed34ba1",
+          "sha256": "464841e029e3b2b1002a9def24c4f25ab3462e2a7a06b02239a8d42dc706eab0",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-alesh-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-yvonne-paper.png",
+          "previous": "1-普通/07-伊冯-普通.png",
+          "bytes": 1481818,
+          "crc32": "a96b6bda",
+          "sha256": "335834a892244e391796e1824adaa853788074ee721ea147af22db7d7ecc941a",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-yvonne-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-yvonne-glitter.png",
+          "previous": "2-闪亮/07-伊冯-闪亮.png",
+          "bytes": 1972046,
+          "crc32": "57f50319",
+          "sha256": "5005178845965aa5b5cf0c11b2515911be4584679bac34ab569f28310119257a",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-yvonne-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-yvonne-holo.png",
+          "previous": "3-全息/07-伊冯-全息.png",
+          "bytes": 1730101,
+          "crc32": "db3feece",
+          "sha256": "c2ce9562008a6961f6a1a0d8554000e62d96f46a74e910d943dd65384b808718",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-yvonne-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-yvonne-gold.png",
+          "previous": "4-金色/07-伊冯-金色.png",
+          "bytes": 1699293,
+          "crc32": "557bf2da",
+          "sha256": "0efb8a8e6db84b5bd9d700881145e7cbb3e876ed0abfa8fe57a7d8994ae2cbb6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-yvonne-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-last-rite-paper.png",
+          "previous": "1-普通/08-别礼-普通.png",
+          "bytes": 1478142,
+          "crc32": "21d426b8",
+          "sha256": "325448440d1165092d36729e46df72ebd91c4f3412d5adb05287ef33cde37f4b",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-last-rite-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-last-rite-glitter.png",
+          "previous": "2-闪亮/08-别礼-闪亮.png",
+          "bytes": 1963756,
+          "crc32": "23c32cb6",
+          "sha256": "c54e8ade51f4091834fe6efb020b70aaa5595aca29c73d27f44bc23970c78eed",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-last-rite-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-last-rite-holo.png",
+          "previous": "3-全息/08-别礼-全息.png",
+          "bytes": 1727451,
+          "crc32": "203d8865",
+          "sha256": "e92bb8e61435ea71cb9b8583a83add49defd3d0cf0c3d8542b1d9e20431f05ce",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-last-rite-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-last-rite-gold.png",
+          "previous": "4-金色/08-别礼-金色.png",
+          "bytes": 1690174,
+          "crc32": "1c6c722b",
+          "sha256": "30722254b44efd5a156c83d4af6f694417aa1b4e063d43cc1b745f8a9cbd3cb6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-last-rite-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-pogranichnik-paper.png",
+          "previous": "1-普通/09-骏卫-普通.png",
+          "bytes": 1482705,
+          "crc32": "47e507d4",
+          "sha256": "068a3f72439eb7292bf754d9f71f5141d0deff8a698f4b423e4221b4475d5e94",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-pogranichnik-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-pogranichnik-glitter.png",
+          "previous": "2-闪亮/09-骏卫-闪亮.png",
+          "bytes": 1966794,
+          "crc32": "f906f1b5",
+          "sha256": "5842b70d73d1d580e669cc2e357ea443de46365a6cb8b667c9f80bf211bab4b5",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-pogranichnik-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-pogranichnik-holo.png",
+          "previous": "3-全息/09-骏卫-全息.png",
+          "bytes": 1734230,
+          "crc32": "2e31b8dd",
+          "sha256": "88432948cf87c4eac32b04179ef786b0527068f8fd925d8dbdd48f56cf1b908e",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-pogranichnik-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-pogranichnik-gold.png",
+          "previous": "4-金色/09-骏卫-金色.png",
+          "bytes": 1704013,
+          "crc32": "950ef496",
+          "sha256": "d69f5532f370b445841c1364cd4b2d4e78df743257096760c13b4b32423f7b3e",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-pogranichnik-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-ember-paper.png",
+          "previous": "1-普通/10-余烬-普通.png",
+          "bytes": 1479982,
+          "crc32": "2b99dbac",
+          "sha256": "ec7b7d0e5f14ad7cd680c8416ba198d2da04cd772febb6e772955be09969d5f8",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-ember-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-ember-glitter.png",
+          "previous": "2-闪亮/10-余烬-闪亮.png",
+          "bytes": 1964893,
+          "crc32": "2eb7a767",
+          "sha256": "42399e3e32252be5a2be1e6992b2c939afc785622dd9cd067a10614774d32a9a",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-ember-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-ember-holo.png",
+          "previous": "3-全息/10-余烬-全息.png",
+          "bytes": 1726534,
+          "crc32": "bae618a8",
+          "sha256": "dff9768ff518e7910ee95c29bb24b9486fe7602cef54dee69efee7c419b3c6b6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-ember-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-ember-gold.png",
+          "previous": "4-金色/10-余烬-金色.png",
+          "bytes": 1690579,
+          "crc32": "c873cba4",
+          "sha256": "81f0af9e1d5ce13c334a192e7cf5751f2a311c769268d6024c851cbbf3d69124",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ember-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-laevatain-paper.png",
+          "previous": "1-普通/11-莱万汀-普通.png",
+          "bytes": 1481449,
+          "crc32": "b2a1a451",
+          "sha256": "50c8cd86952e763e3c84c517cd72ab2470ef6b2c0dd70a5defc6c6a817b5fe72",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-laevatain-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-laevatain-glitter.png",
+          "previous": "2-闪亮/11-莱万汀-闪亮.png",
+          "bytes": 1972207,
+          "crc32": "1105aaa4",
+          "sha256": "dff2507ac5f2063e6731f3b95d880d237de75bfc15a6399e667c3fc2651282df",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-laevatain-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-laevatain-holo.png",
+          "previous": "3-全息/11-莱万汀-全息.png",
+          "bytes": 1731221,
+          "crc32": "d400855d",
+          "sha256": "c65a46ee20eee0e221240a2ffc771858069cee5bb5c1809c253f5f78796a2baf",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-laevatain-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-laevatain-gold.png",
+          "previous": "4-金色/11-莱万汀-金色.png",
+          "bytes": 1695329,
+          "crc32": "9ba3e2e9",
+          "sha256": "8b839ff2fc1f976668c1cb70394694f62a2a85e56ae40a4007c828906a26a850",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-laevatain-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-snowshine-paper.png",
+          "previous": "1-普通/12-昼雪-普通.png",
+          "bytes": 1483996,
+          "crc32": "e8aba172",
+          "sha256": "2f9d9cf23eda759cdaad3c9afab8bbdeb50bc9aad4fefb97743c3354d0b2724a",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-snowshine-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-snowshine-glitter.png",
+          "previous": "2-闪亮/12-昼雪-闪亮.png",
+          "bytes": 1966609,
+          "crc32": "ef74b27d",
+          "sha256": "7321b4ea01e6fcfbe360d4fb3409d19d1226f9f932ceb44ca3b9659b21d9a7e2",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-snowshine-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-snowshine-holo.png",
+          "previous": "3-全息/12-昼雪-全息.png",
+          "bytes": 1730675,
+          "crc32": "6cb78024",
+          "sha256": "74cc2adb4919bee6a8a5f7889372722fe72534d211d75fed1fb37b0221db86e9",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-snowshine-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-snowshine-gold.png",
+          "previous": "4-金色/12-昼雪-金色.png",
+          "bytes": 1699871,
+          "crc32": "ccfa267b",
+          "sha256": "10a46d507f0ea45d6e3a6d607eddc22b02b57ac18b8c938397830c1d83711ee9",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-snowshine-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-wulfgard-paper.png",
+          "previous": "1-普通/13-狼卫-普通.png",
+          "bytes": 1479255,
+          "crc32": "18602161",
+          "sha256": "ca74626d59e2e026f19f6c42500400a0e6a4272d2319b7e318ada6d319965d4b",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-wulfgard-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-wulfgard-glitter.png",
+          "previous": "2-闪亮/13-狼卫-闪亮.png",
+          "bytes": 1964991,
+          "crc32": "9466cdce",
+          "sha256": "78fee1942e7ffd180325b307eec03eb449f9d48ae3954ca589acbcd605d998ec",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-wulfgard-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-wulfgard-holo.png",
+          "previous": "3-全息/13-狼卫-全息.png",
+          "bytes": 1722360,
+          "crc32": "60ad03d1",
+          "sha256": "517fcf94f3b53b550ae09241c55a59b08db9c1b7a9111c39a8b211dce2c51038",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-wulfgard-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-wulfgard-gold.png",
+          "previous": "4-金色/13-狼卫-金色.png",
+          "bytes": 1692536,
+          "crc32": "dfad1d17",
+          "sha256": "f1b91f1a4e8acd548f0392ac98bd0e6bcf1d11e045c1a127c2d1f16013786afd",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-wulfgard-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-antal-paper.png",
+          "previous": "1-普通/14-安塔尔-普通.png",
+          "bytes": 1477850,
+          "crc32": "e7526351",
+          "sha256": "1f5529675d0e4ca8f1b48c4ce10b26c2db77866cd44977b81791ab99ef5eefbb",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-antal-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-antal-glitter.png",
+          "previous": "2-闪亮/14-安塔尔-闪亮.png",
+          "bytes": 1972505,
+          "crc32": "9e0bcefa",
+          "sha256": "015c4d43629188d5386251656190b3cead2587ef011233e7e113cfd269901f7c",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-antal-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-antal-holo.png",
+          "previous": "3-全息/14-安塔尔-全息.png",
+          "bytes": 1723586,
+          "crc32": "c71c249c",
+          "sha256": "2cc6af13c076c36783d7f790b1a405cb0d3033f966c4565abe1aeb232743f2a7",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-antal-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-antal-gold.png",
+          "previous": "4-金色/14-安塔尔-金色.png",
+          "bytes": 1687144,
+          "crc32": "50267442",
+          "sha256": "74a28a3e15f9f56a6fae80a3c1f970d5f7dcc82e2006246c15b984366bf14a26",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-antal-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-gilberta-paper.png",
+          "previous": "1-普通/15-洁尔佩塔-普通.png",
+          "bytes": 1482387,
+          "crc32": "d83b30f0",
+          "sha256": "b618fdaba435eba2c16e551b9e49379f40dca06e59eebc86ef20573fd9a35123",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-gilberta-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-gilberta-glitter.png",
+          "previous": "2-闪亮/15-洁尔佩塔-闪亮.png",
+          "bytes": 1968866,
+          "crc32": "ed4fbfed",
+          "sha256": "da18210d44a42e98bcbf911c00c0346029bfb906e7c39569a1fa07be775d4fd2",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-gilberta-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-gilberta-holo.png",
+          "previous": "3-全息/15-洁尔佩塔-全息.png",
+          "bytes": 1732779,
+          "crc32": "90e24159",
+          "sha256": "c25e7a9d0082a4e96ad291c2f0e38ad7a984c328e50124bf2346c143a20e003d",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-gilberta-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-gilberta-gold.png",
+          "previous": "4-金色/15-洁尔佩塔-金色.png",
+          "bytes": 1702102,
+          "crc32": "d0572012",
+          "sha256": "2f4d91754589857744c4edbac5f5cd44a5786fc4feb584aef6cbd22f226facb3",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-gilberta-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-ardelia-paper.png",
+          "previous": "1-普通/16-艾尔黛拉-普通.png",
+          "bytes": 1476917,
+          "crc32": "5a6b29ce",
+          "sha256": "187b1fe30e4b993f1884ee0345a1238d992bb4a9e31a606a956d368c6cd6574c",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-ardelia-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-ardelia-glitter.png",
+          "previous": "2-闪亮/16-艾尔黛拉-闪亮.png",
+          "bytes": 1959934,
+          "crc32": "34032581",
+          "sha256": "c3079e552a2fa26bcec92687e2a70e1e2f754f6bf0bdafbafa07ca5931f25ec3",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-ardelia-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-ardelia-holo.png",
+          "previous": "3-全息/16-艾尔黛拉-全息.png",
+          "bytes": 1721026,
+          "crc32": "e3dda28a",
+          "sha256": "0a276cd38673fb61585c6edee4ec1820c48f4910475ea73fc63d75abdaf4ef01",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-ardelia-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-ardelia-gold.png",
+          "previous": "4-金色/16-艾尔黛拉-金色.png",
+          "bytes": 1687589,
+          "crc32": "8d7b35c5",
+          "sha256": "cf36d788809e469051c8f1f6ffcb32bf8cf7baa1252b0505134ad8533ebb7707",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ardelia-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-tangtang-paper.png",
+          "previous": "1-普通/17-汤汤-普通.png",
+          "bytes": 1481486,
+          "crc32": "e2d3828f",
+          "sha256": "5a2dd200f04b4d31c029bcc99393d06f48a9f7b6576c1e7b296b64fd291b24fa",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-tangtang-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-tangtang-glitter.png",
+          "previous": "2-闪亮/17-汤汤-闪亮.png",
+          "bytes": 1969859,
+          "crc32": "53d33262",
+          "sha256": "bb348c83aa916ff465a520c6949dd1e93961e6b059342852e7eca48651c45589",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-tangtang-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-tangtang-holo.png",
+          "previous": "3-全息/17-汤汤-全息.png",
+          "bytes": 1730298,
+          "crc32": "4b107ab7",
+          "sha256": "24ce6b0231ebbff56c97229cc5d88d79c8909a60b852ca565cc6a141aaf4d043",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-tangtang-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-tangtang-gold.png",
+          "previous": "4-金色/17-汤汤-金色.png",
+          "bytes": 1696797,
+          "crc32": "1fb5c093",
+          "sha256": "ebccd01434e968592a88ab4f36d85bbba9945fbeff6c188820520d0e9135c0fa",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-tangtang-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-camille-paper.png",
+          "previous": "1-普通/18-卡缪-普通.png",
+          "bytes": 1482412,
+          "crc32": "f4dc592f",
+          "sha256": "e19973a1411e0293bced50b248349a7fcae99a7964316271e5392b316246a9a2",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-camille-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-camille-glitter.png",
+          "previous": "2-闪亮/18-卡缪-闪亮.png",
+          "bytes": 1964935,
+          "crc32": "d44da6f2",
+          "sha256": "eb2205a698e2be0657c25ae10bdf700eec52f9bf4e158991ad6b1ffc88734a5b",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-camille-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-camille-holo.png",
+          "previous": "3-全息/18-卡缪-全息.png",
+          "bytes": 1729771,
+          "crc32": "0be5e4eb",
+          "sha256": "130dca8f5a303516f7f5b1dd9f44f114abe11d490d6ef02a84eeb96e0304d511",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-camille-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-camille-gold.png",
+          "previous": "4-金色/18-卡缪-金色.png",
+          "bytes": 1702633,
+          "crc32": "6f21ace7",
+          "sha256": "b5933a1d74d734489b3d3feaccd4daff505347357e02c86f6ee4f5c1359a0803",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-camille-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-zhuang-fangyi-paper.png",
+          "previous": "1-普通/19-庄方宜-普通.png",
+          "bytes": 1482395,
+          "crc32": "18e7fae0",
+          "sha256": "9475f5eb453c14c26ed3e9aeb3637fcdca84a0264db74f34b4e0ffabc6581b23",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-zhuang-fangyi-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-zhuang-fangyi-glitter.png",
+          "previous": "2-闪亮/19-庄方宜-闪亮.png",
+          "bytes": 1972951,
+          "crc32": "abf3fb05",
+          "sha256": "d81bf4a2b298b1b25891eaa25f30a8a852e33d7763f2e95fc139612203b7a142",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-zhuang-fangyi-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-zhuang-fangyi-holo.png",
+          "previous": "3-全息/19-庄方宜-全息.png",
+          "bytes": 1732988,
+          "crc32": "c4d1f607",
+          "sha256": "104831853e940508478e4523a44e8028485f5b227eeab6f161c5dcc8da25cdfb",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-zhuang-fangyi-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-zhuang-fangyi-gold.png",
+          "previous": "4-金色/19-庄方宜-金色.png",
+          "bytes": 1699222,
+          "crc32": "ae28feae",
+          "sha256": "a2a67fc1d68f0c59e90a25a84392cbdb6f07f30a63f8148b286ed711e77371a6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-zhuang-fangyi-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-rossi-paper.png",
+          "previous": "1-普通/20-洛茜-普通.png",
+          "bytes": 1481156,
+          "crc32": "0058e9d7",
+          "sha256": "452a2f8dcb20162ebd85478465c3eb9d157ef4a2d294b06e0622b66fe6071311",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-rossi-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-rossi-glitter.png",
+          "previous": "2-闪亮/20-洛茜-闪亮.png",
+          "bytes": 1958461,
+          "crc32": "dc3368eb",
+          "sha256": "f31c90d3943c2a8fa77757f24fbc00e491e1f127b24440da9f33a7c95670212a",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-rossi-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-rossi-holo.png",
+          "previous": "3-全息/20-洛茜-全息.png",
+          "bytes": 1727333,
+          "crc32": "03ff69be",
+          "sha256": "7b8c4b164fcf08eac6f8f3b94a8eef6840e47642c292852c33e87528f5d596d6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-rossi-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-rossi-gold.png",
+          "previous": "4-金色/20-洛茜-金色.png",
+          "bytes": 1701300,
+          "crc32": "b919663e",
+          "sha256": "6df6514c5bb4eebe7d667d6fba73603dab849f3648a9e2178147b7df584b2bb6",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-rossi-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-avywenna-paper.png",
+          "previous": "1-普通/21-艾维文娜-普通.png",
+          "bytes": 1479677,
+          "crc32": "303d7300",
+          "sha256": "0d90982d00a2b26c1e619a3a310c19bb6f9315d92f350926a9c7089accd4dc36",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-avywenna-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-avywenna-glitter.png",
+          "previous": "2-闪亮/21-艾维文娜-闪亮.png",
+          "bytes": 1976473,
+          "crc32": "3cb20edf",
+          "sha256": "44ba1cf5636e044bfc5a7026e9daae6e3688dbc10a273e5b654781df39261613",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-avywenna-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-avywenna-holo.png",
+          "previous": "3-全息/21-艾维文娜-全息.png",
+          "bytes": 1726482,
+          "crc32": "80ca886c",
+          "sha256": "364218dca92d6f8f21cb41ac8ca0f8b615e735ce43a2fabadecd42a80fc80e41",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-avywenna-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-avywenna-gold.png",
+          "previous": "4-金色/21-艾维文娜-金色.png",
+          "bytes": 1690097,
+          "crc32": "689ab0c3",
+          "sha256": "56bb89cfa2fc9ed29ad39502ba7d3a20d91ca419c5cc42640344268309f517b2",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-avywenna-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-fluorite-paper.png",
+          "previous": "1-普通/22-萤石-普通.png",
+          "bytes": 1483764,
+          "crc32": "baddd1dc",
+          "sha256": "02e0151d966c8da554a03d64996caed88558c8455377dc7e8341817c63c49180",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-fluorite-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-fluorite-glitter.png",
+          "previous": "2-闪亮/22-萤石-闪亮.png",
+          "bytes": 1972881,
+          "crc32": "09c9521f",
+          "sha256": "e5132203fdd0c874b5a7ef09878ea399f027142e6ccb17c4ad14b5b04492f26b",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-fluorite-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-fluorite-holo.png",
+          "previous": "3-全息/22-萤石-全息.png",
+          "bytes": 1734269,
+          "crc32": "a7393151",
+          "sha256": "36890aacf3829c3f2b73dd71e33e885b518f76382610eb44a9fb9f588a7d338a",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-fluorite-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-fluorite-gold.png",
+          "previous": "4-金色/22-萤石-金色.png",
+          "bytes": 1702911,
+          "crc32": "0be81e9e",
+          "sha256": "d273f1636a102bf1155f9dfa6ae3b66ca8ac0a4b70afe2f8c47b39ca0694d47f",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-fluorite-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-mi-fu-paper.png",
+          "previous": "1-普通/23-弭弗-普通.png",
+          "bytes": 1478498,
+          "crc32": "4fe9fe6c",
+          "sha256": "36b191c7fa7003e40c49262f1bc8ce7b3a5e67aa640b10bcb83c4d28f08847d2",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-mi-fu-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-mi-fu-glitter.png",
+          "previous": "2-闪亮/23-弭弗-闪亮.png",
+          "bytes": 1965931,
+          "crc32": "a6ec779e",
+          "sha256": "61e3085ee5bce921b1825e3af05ee08901baf7324efb93856221008d965fc53e",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-mi-fu-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-mi-fu-holo.png",
+          "previous": "3-全息/23-弭弗-全息.png",
+          "bytes": 1725302,
+          "crc32": "e77cdb22",
+          "sha256": "d8c305dadb950147f63c0c6738709c427dc33a63199a70f043ab63d4c7fbbdb9",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-mi-fu-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-mi-fu-gold.png",
+          "previous": "4-金色/23-弭弗-金色.png",
+          "bytes": 1690599,
+          "crc32": "86f7435d",
+          "sha256": "e754ef4ac64552ecd6c083aff3d86ad022384f07c099bf8d19faa54eadaddc7f",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-mi-fu-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-akekuri-paper.png",
+          "previous": "1-普通/24-秋栗-普通.png",
+          "bytes": 1480223,
+          "crc32": "16d0e8c0",
+          "sha256": "707767e2977d5a467e963da45e4a958620f35486edfdbcb10cfc26f4a079129d",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-akekuri-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-akekuri-glitter.png",
+          "previous": "2-闪亮/24-秋栗-闪亮.png",
+          "bytes": 1968841,
+          "crc32": "7b2827bc",
+          "sha256": "71f69b3b194312c20f6978f8719bead66d31b5ae2fbec52d467332d5f86715a9",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-akekuri-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-akekuri-holo.png",
+          "previous": "3-全息/24-秋栗-全息.png",
+          "bytes": 1727966,
+          "crc32": "e42e6235",
+          "sha256": "0d04b2330225883bcd58fb9ba8a9e8f3c977d6cf11cbc2799b05ee81e0c6bd96",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-akekuri-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-akekuri-gold.png",
+          "previous": "4-金色/24-秋栗-金色.png",
+          "bytes": 1694082,
+          "crc32": "e25d9f0c",
+          "sha256": "09a4863b27b3ac0a2c129ba0b54fd440e68a30fca4524e2e072b2b5b63923656",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-akekuri-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-xaihi-paper.png",
+          "previous": "1-普通/25-赛希-普通.png",
+          "bytes": 1482427,
+          "crc32": "2c8c1410",
+          "sha256": "6dd8f8a2b474b1701260d6a7c578ddc13d28abee44b73733a576f696b6fdb433",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-xaihi-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-xaihi-glitter.png",
+          "previous": "2-闪亮/25-赛希-闪亮.png",
+          "bytes": 1965014,
+          "crc32": "5703f2d5",
+          "sha256": "5eb5ca671c31b2e73b54f07ad7f7e0d4074ac5194e2936495498e3fe0fca68c9",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-xaihi-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-xaihi-holo.png",
+          "previous": "3-全息/25-赛希-全息.png",
+          "bytes": 1733173,
+          "crc32": "ccad7af1",
+          "sha256": "5d6b54a0147f64b3a1a306a4e7b410b74f9691f3d4fd764119ca2167068b880c",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-xaihi-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-xaihi-gold.png",
+          "previous": "4-金色/25-赛希-金色.png",
+          "bytes": 1703696,
+          "crc32": "2952589b",
+          "sha256": "709ed1090479a04b8ce7f5d7006f2d8b52749df6c6177c26296244ab1ac57d3c",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-xaihi-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-da-pan-paper.png",
+          "previous": "1-普通/26-大潘-普通.png",
+          "bytes": 1481947,
+          "crc32": "1a6bab4d",
+          "sha256": "ebe77299fa6e2220329fdd7099de8b11c6565463a2f1a1b4579ce344912af9f9",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-da-pan-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-da-pan-glitter.png",
+          "previous": "2-闪亮/26-大潘-闪亮.png",
+          "bytes": 1965166,
+          "crc32": "e75a4d6e",
+          "sha256": "ab63cbd918e73d6b53bea9ba7b2a809b08369e45b5de7f82a92b6279340525f0",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-da-pan-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-da-pan-holo.png",
+          "previous": "3-全息/26-大潘-全息.png",
+          "bytes": 1729947,
+          "crc32": "8f621994",
+          "sha256": "413495bcd89d99b649ddf79a1fb8f0e30a21d17da2a93d5956f774c5429a7a76",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-da-pan-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-da-pan-gold.png",
+          "previous": "4-金色/26-大潘-金色.png",
+          "bytes": 1694541,
+          "crc32": "c6c612f7",
+          "sha256": "46aa379ade30af94eab385ac83a614362b7a7ebbb8175f76a44357b6c24a2381",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-da-pan-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-catcher-paper.png",
+          "previous": "1-普通/27-卡契尔-普通.png",
+          "bytes": 1481332,
+          "crc32": "286c8446",
+          "sha256": "58159233aa361466e21f05a85742b8645096ea80452157b61729611dc56045a9",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-catcher-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-catcher-glitter.png",
+          "previous": "2-闪亮/27-卡契尔-闪亮.png",
+          "bytes": 1966934,
+          "crc32": "efa1c0ad",
+          "sha256": "d46fdb5340eafc4367819a92107e7d2b44e6e0b4e36907f54ded3432edd73025",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-catcher-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-catcher-holo.png",
+          "previous": "3-全息/27-卡契尔-全息.png",
+          "bytes": 1730334,
+          "crc32": "54370a33",
+          "sha256": "0fe11bf9b6eca1bd5244f8fdd6010feec1eeedbad1ccb15e4c7c3729a9be8297",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-catcher-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-catcher-gold.png",
+          "previous": "4-金色/27-卡契尔-金色.png",
+          "bytes": 1696646,
+          "crc32": "2f74217e",
+          "sha256": "d830d79d5cc64bebb092ee7d7c91a0716282945d340003428616e0e86126fa13",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-catcher-gold"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/paper/re-ignition-operator-estella-paper.png",
+          "previous": "1-普通/28-埃特拉-普通.png",
+          "bytes": 1479794,
+          "crc32": "0fcdaa9e",
+          "sha256": "a29ccf93f941d562cd7733e8b96382bd7f68dad51ee006cb531a912682bb32c1",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-estella-paper"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/glitter/re-ignition-operator-estella-glitter.png",
+          "previous": "2-闪亮/28-埃特拉-闪亮.png",
+          "bytes": 1957782,
+          "crc32": "83190725",
+          "sha256": "324e6d026333b162406dfb08a514ecb8a628dc41e05bbf9c1e73b5e1743bc582",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-estella-glitter"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/holo/re-ignition-operator-estella-holo.png",
+          "previous": "3-全息/28-埃特拉-全息.png",
+          "bytes": 1723304,
+          "crc32": "4680ae77",
+          "sha256": "67867ddaee1766decf643858e9f6c2f34535ad4c86a5ddfa9c9d08ab611b0178",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-estella-holo"
+        },
+        {
+          "path": "contingency-contract/re-ignition/prints/gold/re-ignition-operator-estella-gold.png",
+          "previous": "4-金色/28-埃特拉-金色.png",
+          "bytes": 1693522,
+          "crc32": "5a05beaf",
+          "sha256": "db38e182924b2cff027a8d524493e66310ce6d7804a5b6cc700aaa1739d83a2e",
+          "unitId": "contingency-contract-re-ignition",
+          "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-estella-gold"
+        }
+      ],
+      "bytes": 192435828,
+      "sha256": "0b2c238e76f6a468bceffbb1d782a9b0d15ad669de556df21598b0569c67557f",
+      "role": "package",
+      "expected": 112
+    },
+    {
+      "id": "contingency-contract-re-ignition-viewer",
+      "path": "viewer.html",
+      "nameZh": "重燃测试作战.html",
+      "role": "viewer",
+      "origin": {
+        "file": "重燃测试作战.html"
+      },
+      "bytes": 897992,
+      "sha256": "0402b3bbf2f6fa9d970490ea420e74920f0b329a13cfea084f175fd86faccb5b"
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-endministrator-paper",
+      "path": "prints/paper/re-ignition-operator-endministrator-paper.png",
+      "nameZh": "01-管理员-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/01-管理员-普通.png"
+      },
+      "bytes": 1478524,
+      "sha256": "a61fc093fb5db2db01b56d61002af1b66c31ea1c1005a592ae33a04050689c0f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-endministrator-glitter",
+      "path": "prints/glitter/re-ignition-operator-endministrator-glitter.png",
+      "nameZh": "01-管理员-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/01-管理员-闪亮.png"
+      },
+      "bytes": 1977787,
+      "sha256": "00e69ad69d31a659c11f6c2709fb64e913fd41aaa91e71ccf814ee5f76194b86",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-endministrator-holo",
+      "path": "prints/holo/re-ignition-operator-endministrator-holo.png",
+      "nameZh": "01-管理员-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/01-管理员-全息.png"
+      },
+      "bytes": 1725686,
+      "sha256": "5b419606440bd2c5cc5e8e4f39e8332351ac26f56a76e1bbd767a6b481d24e96",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-endministrator-gold",
+      "path": "prints/gold/re-ignition-operator-endministrator-gold.png",
+      "nameZh": "01-管理员-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/01-管理员-金色.png"
+      },
+      "bytes": 1687313,
+      "sha256": "c5bebb1f89dd7b76854a02cc6a57b00ca9d6a7187a60fe403aea5fbe11a68f5a",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-chen-qianyu-paper",
+      "path": "prints/paper/re-ignition-operator-chen-qianyu-paper.png",
+      "nameZh": "02-陈千语-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/02-陈千语-普通.png"
+      },
+      "bytes": 1477748,
+      "sha256": "361ba908599363fd2c690ef73c5ec1d8caec2a967f0876afbac187c7e1c7b318",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-chen-qianyu-glitter",
+      "path": "prints/glitter/re-ignition-operator-chen-qianyu-glitter.png",
+      "nameZh": "02-陈千语-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/02-陈千语-闪亮.png"
+      },
+      "bytes": 1956217,
+      "sha256": "16a3b59ef32806570a8ae2e515056a9fc8b105c689a1e59d1260940b7712bee8",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-chen-qianyu-holo",
+      "path": "prints/holo/re-ignition-operator-chen-qianyu-holo.png",
+      "nameZh": "02-陈千语-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/02-陈千语-全息.png"
+      },
+      "bytes": 1721154,
+      "sha256": "073fe3a589170bcf38d489d8f54fdee4e7483daacdd4e64f49417f74c411b77c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-chen-qianyu-gold",
+      "path": "prints/gold/re-ignition-operator-chen-qianyu-gold.png",
+      "nameZh": "02-陈千语-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/02-陈千语-金色.png"
+      },
+      "bytes": 1691953,
+      "sha256": "908272c008f212ed89ea251c3ef8e176c8963cc52a6e07e3e59dc731d889f6be",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-perlica-paper",
+      "path": "prints/paper/re-ignition-operator-perlica-paper.png",
+      "nameZh": "03-佩丽卡-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/03-佩丽卡-普通.png"
+      },
+      "bytes": 1482796,
+      "sha256": "dcd2c6c08b1fc5b7804513e2db6485e2651bdb095fb2832f30d37335aaaece08",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-perlica-glitter",
+      "path": "prints/glitter/re-ignition-operator-perlica-glitter.png",
+      "nameZh": "03-佩丽卡-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/03-佩丽卡-闪亮.png"
+      },
+      "bytes": 1970541,
+      "sha256": "28832deb6a73b02d4ad8b5ff3aef2e237a0f95c5178bd72ee70e32cadcb0be1e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-perlica-holo",
+      "path": "prints/holo/re-ignition-operator-perlica-holo.png",
+      "nameZh": "03-佩丽卡-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/03-佩丽卡-全息.png"
+      },
+      "bytes": 1734786,
+      "sha256": "5ffd0cf611d11c1dfdea8c81a37283d8ea1ae71873509f9a05138e399219387f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-perlica-gold",
+      "path": "prints/gold/re-ignition-operator-perlica-gold.png",
+      "nameZh": "03-佩丽卡-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/03-佩丽卡-金色.png"
+      },
+      "bytes": 1703833,
+      "sha256": "330aecd2eed54364139b1606ce4637c5d618a19cc13122b8c89425bebd126199",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-lifeng-paper",
+      "path": "prints/paper/re-ignition-operator-lifeng-paper.png",
+      "nameZh": "04-黎风-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/04-黎风-普通.png"
+      },
+      "bytes": 1478845,
+      "sha256": "d4d7c45a7622dbf4a64ac197184ca478659bb5d7c10c24cacd525b26f8163657",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-lifeng-glitter",
+      "path": "prints/glitter/re-ignition-operator-lifeng-glitter.png",
+      "nameZh": "04-黎风-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/04-黎风-闪亮.png"
+      },
+      "bytes": 1961946,
+      "sha256": "ceb8cdb09b05bca5989fbef4ed8b66f82a5b6f7489b9082f9de0f4bb8ed250e7",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-lifeng-holo",
+      "path": "prints/holo/re-ignition-operator-lifeng-holo.png",
+      "nameZh": "04-黎风-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/04-黎风-全息.png"
+      },
+      "bytes": 1725359,
+      "sha256": "b94df5b55719c6cb0bd474e3557e30306c2d85dc1bec60d50b4e7f9947066362",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-lifeng-gold",
+      "path": "prints/gold/re-ignition-operator-lifeng-gold.png",
+      "nameZh": "04-黎风-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/04-黎风-金色.png"
+      },
+      "bytes": 1692326,
+      "sha256": "66ff1d0bac3dd6ad5256210a02885bc21500baa915250e314df37899250a5e82",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-arclight-paper",
+      "path": "prints/paper/re-ignition-operator-arclight-paper.png",
+      "nameZh": "05-弧光-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/05-弧光-普通.png"
+      },
+      "bytes": 1478917,
+      "sha256": "0c8b69205ef0256cb10e36b9d100e7067f46c3765a49fbd28bb64486b45311f5",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-arclight-glitter",
+      "path": "prints/glitter/re-ignition-operator-arclight-glitter.png",
+      "nameZh": "05-弧光-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/05-弧光-闪亮.png"
+      },
+      "bytes": 1971774,
+      "sha256": "d5129323aeb8e4bb368e29c798fea7a06d0fe9e5b97e3a3513f0f9786c8954c6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-arclight-holo",
+      "path": "prints/holo/re-ignition-operator-arclight-holo.png",
+      "nameZh": "05-弧光-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/05-弧光-全息.png"
+      },
+      "bytes": 1726125,
+      "sha256": "618cce610162d7ff3ac1e42827da0c2b223add8c6a9b92959e1a778fef351b41",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-arclight-gold",
+      "path": "prints/gold/re-ignition-operator-arclight-gold.png",
+      "nameZh": "05-弧光-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/05-弧光-金色.png"
+      },
+      "bytes": 1691207,
+      "sha256": "e5cca8423cbcf6175409e9dc7e56edd0da0ef4266667256622bb01ecf6c09473",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-alesh-paper",
+      "path": "prints/paper/re-ignition-operator-alesh-paper.png",
+      "nameZh": "06-阿列什-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/06-阿列什-普通.png"
+      },
+      "bytes": 1480924,
+      "sha256": "ddf6d752035cbe32015faffdb17dbee31cf1e21d69c6ca994d7cc7ff3319f145",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-alesh-glitter",
+      "path": "prints/glitter/re-ignition-operator-alesh-glitter.png",
+      "nameZh": "06-阿列什-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/06-阿列什-闪亮.png"
+      },
+      "bytes": 1966355,
+      "sha256": "583a0d34b2658b0b04cbd147860a748f0ca239847ec622a436f6b9e7257c227c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-alesh-holo",
+      "path": "prints/holo/re-ignition-operator-alesh-holo.png",
+      "nameZh": "06-阿列什-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/06-阿列什-全息.png"
+      },
+      "bytes": 1727417,
+      "sha256": "aa712a2f1f29333bd9a8116a1c2d261730f0cfc2e47431c65fc100b335d50d7f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-alesh-gold",
+      "path": "prints/gold/re-ignition-operator-alesh-gold.png",
+      "nameZh": "06-阿列什-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/06-阿列什-金色.png"
+      },
+      "bytes": 1695546,
+      "sha256": "464841e029e3b2b1002a9def24c4f25ab3462e2a7a06b02239a8d42dc706eab0",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-yvonne-paper",
+      "path": "prints/paper/re-ignition-operator-yvonne-paper.png",
+      "nameZh": "07-伊冯-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/07-伊冯-普通.png"
+      },
+      "bytes": 1481818,
+      "sha256": "335834a892244e391796e1824adaa853788074ee721ea147af22db7d7ecc941a",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-yvonne-glitter",
+      "path": "prints/glitter/re-ignition-operator-yvonne-glitter.png",
+      "nameZh": "07-伊冯-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/07-伊冯-闪亮.png"
+      },
+      "bytes": 1972046,
+      "sha256": "5005178845965aa5b5cf0c11b2515911be4584679bac34ab569f28310119257a",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-yvonne-holo",
+      "path": "prints/holo/re-ignition-operator-yvonne-holo.png",
+      "nameZh": "07-伊冯-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/07-伊冯-全息.png"
+      },
+      "bytes": 1730101,
+      "sha256": "c2ce9562008a6961f6a1a0d8554000e62d96f46a74e910d943dd65384b808718",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-yvonne-gold",
+      "path": "prints/gold/re-ignition-operator-yvonne-gold.png",
+      "nameZh": "07-伊冯-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/07-伊冯-金色.png"
+      },
+      "bytes": 1699293,
+      "sha256": "0efb8a8e6db84b5bd9d700881145e7cbb3e876ed0abfa8fe57a7d8994ae2cbb6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-last-rite-paper",
+      "path": "prints/paper/re-ignition-operator-last-rite-paper.png",
+      "nameZh": "08-别礼-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/08-别礼-普通.png"
+      },
+      "bytes": 1478142,
+      "sha256": "325448440d1165092d36729e46df72ebd91c4f3412d5adb05287ef33cde37f4b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-last-rite-glitter",
+      "path": "prints/glitter/re-ignition-operator-last-rite-glitter.png",
+      "nameZh": "08-别礼-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/08-别礼-闪亮.png"
+      },
+      "bytes": 1963756,
+      "sha256": "c54e8ade51f4091834fe6efb020b70aaa5595aca29c73d27f44bc23970c78eed",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-last-rite-holo",
+      "path": "prints/holo/re-ignition-operator-last-rite-holo.png",
+      "nameZh": "08-别礼-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/08-别礼-全息.png"
+      },
+      "bytes": 1727451,
+      "sha256": "e92bb8e61435ea71cb9b8583a83add49defd3d0cf0c3d8542b1d9e20431f05ce",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-last-rite-gold",
+      "path": "prints/gold/re-ignition-operator-last-rite-gold.png",
+      "nameZh": "08-别礼-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/08-别礼-金色.png"
+      },
+      "bytes": 1690174,
+      "sha256": "30722254b44efd5a156c83d4af6f694417aa1b4e063d43cc1b745f8a9cbd3cb6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-pogranichnik-paper",
+      "path": "prints/paper/re-ignition-operator-pogranichnik-paper.png",
+      "nameZh": "09-骏卫-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/09-骏卫-普通.png"
+      },
+      "bytes": 1482705,
+      "sha256": "068a3f72439eb7292bf754d9f71f5141d0deff8a698f4b423e4221b4475d5e94",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-pogranichnik-glitter",
+      "path": "prints/glitter/re-ignition-operator-pogranichnik-glitter.png",
+      "nameZh": "09-骏卫-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/09-骏卫-闪亮.png"
+      },
+      "bytes": 1966794,
+      "sha256": "5842b70d73d1d580e669cc2e357ea443de46365a6cb8b667c9f80bf211bab4b5",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-pogranichnik-holo",
+      "path": "prints/holo/re-ignition-operator-pogranichnik-holo.png",
+      "nameZh": "09-骏卫-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/09-骏卫-全息.png"
+      },
+      "bytes": 1734230,
+      "sha256": "88432948cf87c4eac32b04179ef786b0527068f8fd925d8dbdd48f56cf1b908e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-pogranichnik-gold",
+      "path": "prints/gold/re-ignition-operator-pogranichnik-gold.png",
+      "nameZh": "09-骏卫-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/09-骏卫-金色.png"
+      },
+      "bytes": 1704013,
+      "sha256": "d69f5532f370b445841c1364cd4b2d4e78df743257096760c13b4b32423f7b3e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-ember-paper",
+      "path": "prints/paper/re-ignition-operator-ember-paper.png",
+      "nameZh": "10-余烬-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/10-余烬-普通.png"
+      },
+      "bytes": 1479982,
+      "sha256": "ec7b7d0e5f14ad7cd680c8416ba198d2da04cd772febb6e772955be09969d5f8",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-ember-glitter",
+      "path": "prints/glitter/re-ignition-operator-ember-glitter.png",
+      "nameZh": "10-余烬-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/10-余烬-闪亮.png"
+      },
+      "bytes": 1964893,
+      "sha256": "42399e3e32252be5a2be1e6992b2c939afc785622dd9cd067a10614774d32a9a",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-ember-holo",
+      "path": "prints/holo/re-ignition-operator-ember-holo.png",
+      "nameZh": "10-余烬-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/10-余烬-全息.png"
+      },
+      "bytes": 1726534,
+      "sha256": "dff9768ff518e7910ee95c29bb24b9486fe7602cef54dee69efee7c419b3c6b6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ember-gold",
+      "path": "prints/gold/re-ignition-operator-ember-gold.png",
+      "nameZh": "10-余烬-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/10-余烬-金色.png"
+      },
+      "bytes": 1690579,
+      "sha256": "81f0af9e1d5ce13c334a192e7cf5751f2a311c769268d6024c851cbbf3d69124",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-laevatain-paper",
+      "path": "prints/paper/re-ignition-operator-laevatain-paper.png",
+      "nameZh": "11-莱万汀-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/11-莱万汀-普通.png"
+      },
+      "bytes": 1481449,
+      "sha256": "50c8cd86952e763e3c84c517cd72ab2470ef6b2c0dd70a5defc6c6a817b5fe72",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-laevatain-glitter",
+      "path": "prints/glitter/re-ignition-operator-laevatain-glitter.png",
+      "nameZh": "11-莱万汀-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/11-莱万汀-闪亮.png"
+      },
+      "bytes": 1972207,
+      "sha256": "dff2507ac5f2063e6731f3b95d880d237de75bfc15a6399e667c3fc2651282df",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-laevatain-holo",
+      "path": "prints/holo/re-ignition-operator-laevatain-holo.png",
+      "nameZh": "11-莱万汀-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/11-莱万汀-全息.png"
+      },
+      "bytes": 1731221,
+      "sha256": "c65a46ee20eee0e221240a2ffc771858069cee5bb5c1809c253f5f78796a2baf",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-laevatain-gold",
+      "path": "prints/gold/re-ignition-operator-laevatain-gold.png",
+      "nameZh": "11-莱万汀-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/11-莱万汀-金色.png"
+      },
+      "bytes": 1695329,
+      "sha256": "8b839ff2fc1f976668c1cb70394694f62a2a85e56ae40a4007c828906a26a850",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-snowshine-paper",
+      "path": "prints/paper/re-ignition-operator-snowshine-paper.png",
+      "nameZh": "12-昼雪-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/12-昼雪-普通.png"
+      },
+      "bytes": 1483996,
+      "sha256": "2f9d9cf23eda759cdaad3c9afab8bbdeb50bc9aad4fefb97743c3354d0b2724a",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-snowshine-glitter",
+      "path": "prints/glitter/re-ignition-operator-snowshine-glitter.png",
+      "nameZh": "12-昼雪-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/12-昼雪-闪亮.png"
+      },
+      "bytes": 1966609,
+      "sha256": "7321b4ea01e6fcfbe360d4fb3409d19d1226f9f932ceb44ca3b9659b21d9a7e2",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-snowshine-holo",
+      "path": "prints/holo/re-ignition-operator-snowshine-holo.png",
+      "nameZh": "12-昼雪-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/12-昼雪-全息.png"
+      },
+      "bytes": 1730675,
+      "sha256": "74cc2adb4919bee6a8a5f7889372722fe72534d211d75fed1fb37b0221db86e9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-snowshine-gold",
+      "path": "prints/gold/re-ignition-operator-snowshine-gold.png",
+      "nameZh": "12-昼雪-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/12-昼雪-金色.png"
+      },
+      "bytes": 1699871,
+      "sha256": "10a46d507f0ea45d6e3a6d607eddc22b02b57ac18b8c938397830c1d83711ee9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-wulfgard-paper",
+      "path": "prints/paper/re-ignition-operator-wulfgard-paper.png",
+      "nameZh": "13-狼卫-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/13-狼卫-普通.png"
+      },
+      "bytes": 1479255,
+      "sha256": "ca74626d59e2e026f19f6c42500400a0e6a4272d2319b7e318ada6d319965d4b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-wulfgard-glitter",
+      "path": "prints/glitter/re-ignition-operator-wulfgard-glitter.png",
+      "nameZh": "13-狼卫-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/13-狼卫-闪亮.png"
+      },
+      "bytes": 1964991,
+      "sha256": "78fee1942e7ffd180325b307eec03eb449f9d48ae3954ca589acbcd605d998ec",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-wulfgard-holo",
+      "path": "prints/holo/re-ignition-operator-wulfgard-holo.png",
+      "nameZh": "13-狼卫-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/13-狼卫-全息.png"
+      },
+      "bytes": 1722360,
+      "sha256": "517fcf94f3b53b550ae09241c55a59b08db9c1b7a9111c39a8b211dce2c51038",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-wulfgard-gold",
+      "path": "prints/gold/re-ignition-operator-wulfgard-gold.png",
+      "nameZh": "13-狼卫-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/13-狼卫-金色.png"
+      },
+      "bytes": 1692536,
+      "sha256": "f1b91f1a4e8acd548f0392ac98bd0e6bcf1d11e045c1a127c2d1f16013786afd",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-antal-paper",
+      "path": "prints/paper/re-ignition-operator-antal-paper.png",
+      "nameZh": "14-安塔尔-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/14-安塔尔-普通.png"
+      },
+      "bytes": 1477850,
+      "sha256": "1f5529675d0e4ca8f1b48c4ce10b26c2db77866cd44977b81791ab99ef5eefbb",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-antal-glitter",
+      "path": "prints/glitter/re-ignition-operator-antal-glitter.png",
+      "nameZh": "14-安塔尔-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/14-安塔尔-闪亮.png"
+      },
+      "bytes": 1972505,
+      "sha256": "015c4d43629188d5386251656190b3cead2587ef011233e7e113cfd269901f7c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-antal-holo",
+      "path": "prints/holo/re-ignition-operator-antal-holo.png",
+      "nameZh": "14-安塔尔-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/14-安塔尔-全息.png"
+      },
+      "bytes": 1723586,
+      "sha256": "2cc6af13c076c36783d7f790b1a405cb0d3033f966c4565abe1aeb232743f2a7",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-antal-gold",
+      "path": "prints/gold/re-ignition-operator-antal-gold.png",
+      "nameZh": "14-安塔尔-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/14-安塔尔-金色.png"
+      },
+      "bytes": 1687144,
+      "sha256": "74a28a3e15f9f56a6fae80a3c1f970d5f7dcc82e2006246c15b984366bf14a26",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-gilberta-paper",
+      "path": "prints/paper/re-ignition-operator-gilberta-paper.png",
+      "nameZh": "15-洁尔佩塔-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/15-洁尔佩塔-普通.png"
+      },
+      "bytes": 1482387,
+      "sha256": "b618fdaba435eba2c16e551b9e49379f40dca06e59eebc86ef20573fd9a35123",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-gilberta-glitter",
+      "path": "prints/glitter/re-ignition-operator-gilberta-glitter.png",
+      "nameZh": "15-洁尔佩塔-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/15-洁尔佩塔-闪亮.png"
+      },
+      "bytes": 1968866,
+      "sha256": "da18210d44a42e98bcbf911c00c0346029bfb906e7c39569a1fa07be775d4fd2",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-gilberta-holo",
+      "path": "prints/holo/re-ignition-operator-gilberta-holo.png",
+      "nameZh": "15-洁尔佩塔-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/15-洁尔佩塔-全息.png"
+      },
+      "bytes": 1732779,
+      "sha256": "c25e7a9d0082a4e96ad291c2f0e38ad7a984c328e50124bf2346c143a20e003d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-gilberta-gold",
+      "path": "prints/gold/re-ignition-operator-gilberta-gold.png",
+      "nameZh": "15-洁尔佩塔-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/15-洁尔佩塔-金色.png"
+      },
+      "bytes": 1702102,
+      "sha256": "2f4d91754589857744c4edbac5f5cd44a5786fc4feb584aef6cbd22f226facb3",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-ardelia-paper",
+      "path": "prints/paper/re-ignition-operator-ardelia-paper.png",
+      "nameZh": "16-艾尔黛拉-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/16-艾尔黛拉-普通.png"
+      },
+      "bytes": 1476917,
+      "sha256": "187b1fe30e4b993f1884ee0345a1238d992bb4a9e31a606a956d368c6cd6574c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-ardelia-glitter",
+      "path": "prints/glitter/re-ignition-operator-ardelia-glitter.png",
+      "nameZh": "16-艾尔黛拉-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/16-艾尔黛拉-闪亮.png"
+      },
+      "bytes": 1959934,
+      "sha256": "c3079e552a2fa26bcec92687e2a70e1e2f754f6bf0bdafbafa07ca5931f25ec3",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-ardelia-holo",
+      "path": "prints/holo/re-ignition-operator-ardelia-holo.png",
+      "nameZh": "16-艾尔黛拉-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/16-艾尔黛拉-全息.png"
+      },
+      "bytes": 1721026,
+      "sha256": "0a276cd38673fb61585c6edee4ec1820c48f4910475ea73fc63d75abdaf4ef01",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ardelia-gold",
+      "path": "prints/gold/re-ignition-operator-ardelia-gold.png",
+      "nameZh": "16-艾尔黛拉-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/16-艾尔黛拉-金色.png"
+      },
+      "bytes": 1687589,
+      "sha256": "cf36d788809e469051c8f1f6ffcb32bf8cf7baa1252b0505134ad8533ebb7707",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-tangtang-paper",
+      "path": "prints/paper/re-ignition-operator-tangtang-paper.png",
+      "nameZh": "17-汤汤-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/17-汤汤-普通.png"
+      },
+      "bytes": 1481486,
+      "sha256": "5a2dd200f04b4d31c029bcc99393d06f48a9f7b6576c1e7b296b64fd291b24fa",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-tangtang-glitter",
+      "path": "prints/glitter/re-ignition-operator-tangtang-glitter.png",
+      "nameZh": "17-汤汤-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/17-汤汤-闪亮.png"
+      },
+      "bytes": 1969859,
+      "sha256": "bb348c83aa916ff465a520c6949dd1e93961e6b059342852e7eca48651c45589",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-tangtang-holo",
+      "path": "prints/holo/re-ignition-operator-tangtang-holo.png",
+      "nameZh": "17-汤汤-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/17-汤汤-全息.png"
+      },
+      "bytes": 1730298,
+      "sha256": "24ce6b0231ebbff56c97229cc5d88d79c8909a60b852ca565cc6a141aaf4d043",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-tangtang-gold",
+      "path": "prints/gold/re-ignition-operator-tangtang-gold.png",
+      "nameZh": "17-汤汤-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/17-汤汤-金色.png"
+      },
+      "bytes": 1696797,
+      "sha256": "ebccd01434e968592a88ab4f36d85bbba9945fbeff6c188820520d0e9135c0fa",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-camille-paper",
+      "path": "prints/paper/re-ignition-operator-camille-paper.png",
+      "nameZh": "18-卡缪-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/18-卡缪-普通.png"
+      },
+      "bytes": 1482412,
+      "sha256": "e19973a1411e0293bced50b248349a7fcae99a7964316271e5392b316246a9a2",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-camille-glitter",
+      "path": "prints/glitter/re-ignition-operator-camille-glitter.png",
+      "nameZh": "18-卡缪-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/18-卡缪-闪亮.png"
+      },
+      "bytes": 1964935,
+      "sha256": "eb2205a698e2be0657c25ae10bdf700eec52f9bf4e158991ad6b1ffc88734a5b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-camille-holo",
+      "path": "prints/holo/re-ignition-operator-camille-holo.png",
+      "nameZh": "18-卡缪-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/18-卡缪-全息.png"
+      },
+      "bytes": 1729771,
+      "sha256": "130dca8f5a303516f7f5b1dd9f44f114abe11d490d6ef02a84eeb96e0304d511",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-camille-gold",
+      "path": "prints/gold/re-ignition-operator-camille-gold.png",
+      "nameZh": "18-卡缪-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/18-卡缪-金色.png"
+      },
+      "bytes": 1702633,
+      "sha256": "b5933a1d74d734489b3d3feaccd4daff505347357e02c86f6ee4f5c1359a0803",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-zhuang-fangyi-paper",
+      "path": "prints/paper/re-ignition-operator-zhuang-fangyi-paper.png",
+      "nameZh": "19-庄方宜-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/19-庄方宜-普通.png"
+      },
+      "bytes": 1482395,
+      "sha256": "9475f5eb453c14c26ed3e9aeb3637fcdca84a0264db74f34b4e0ffabc6581b23",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-zhuang-fangyi-glitter",
+      "path": "prints/glitter/re-ignition-operator-zhuang-fangyi-glitter.png",
+      "nameZh": "19-庄方宜-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/19-庄方宜-闪亮.png"
+      },
+      "bytes": 1972951,
+      "sha256": "d81bf4a2b298b1b25891eaa25f30a8a852e33d7763f2e95fc139612203b7a142",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-zhuang-fangyi-holo",
+      "path": "prints/holo/re-ignition-operator-zhuang-fangyi-holo.png",
+      "nameZh": "19-庄方宜-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/19-庄方宜-全息.png"
+      },
+      "bytes": 1732988,
+      "sha256": "104831853e940508478e4523a44e8028485f5b227eeab6f161c5dcc8da25cdfb",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-zhuang-fangyi-gold",
+      "path": "prints/gold/re-ignition-operator-zhuang-fangyi-gold.png",
+      "nameZh": "19-庄方宜-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/19-庄方宜-金色.png"
+      },
+      "bytes": 1699222,
+      "sha256": "a2a67fc1d68f0c59e90a25a84392cbdb6f07f30a63f8148b286ed711e77371a6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-rossi-paper",
+      "path": "prints/paper/re-ignition-operator-rossi-paper.png",
+      "nameZh": "20-洛茜-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/20-洛茜-普通.png"
+      },
+      "bytes": 1481156,
+      "sha256": "452a2f8dcb20162ebd85478465c3eb9d157ef4a2d294b06e0622b66fe6071311",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-rossi-glitter",
+      "path": "prints/glitter/re-ignition-operator-rossi-glitter.png",
+      "nameZh": "20-洛茜-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/20-洛茜-闪亮.png"
+      },
+      "bytes": 1958461,
+      "sha256": "f31c90d3943c2a8fa77757f24fbc00e491e1f127b24440da9f33a7c95670212a",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-rossi-holo",
+      "path": "prints/holo/re-ignition-operator-rossi-holo.png",
+      "nameZh": "20-洛茜-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/20-洛茜-全息.png"
+      },
+      "bytes": 1727333,
+      "sha256": "7b8c4b164fcf08eac6f8f3b94a8eef6840e47642c292852c33e87528f5d596d6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-rossi-gold",
+      "path": "prints/gold/re-ignition-operator-rossi-gold.png",
+      "nameZh": "20-洛茜-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/20-洛茜-金色.png"
+      },
+      "bytes": 1701300,
+      "sha256": "6df6514c5bb4eebe7d667d6fba73603dab849f3648a9e2178147b7df584b2bb6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-avywenna-paper",
+      "path": "prints/paper/re-ignition-operator-avywenna-paper.png",
+      "nameZh": "21-艾维文娜-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/21-艾维文娜-普通.png"
+      },
+      "bytes": 1479677,
+      "sha256": "0d90982d00a2b26c1e619a3a310c19bb6f9315d92f350926a9c7089accd4dc36",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-avywenna-glitter",
+      "path": "prints/glitter/re-ignition-operator-avywenna-glitter.png",
+      "nameZh": "21-艾维文娜-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/21-艾维文娜-闪亮.png"
+      },
+      "bytes": 1976473,
+      "sha256": "44ba1cf5636e044bfc5a7026e9daae6e3688dbc10a273e5b654781df39261613",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-avywenna-holo",
+      "path": "prints/holo/re-ignition-operator-avywenna-holo.png",
+      "nameZh": "21-艾维文娜-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/21-艾维文娜-全息.png"
+      },
+      "bytes": 1726482,
+      "sha256": "364218dca92d6f8f21cb41ac8ca0f8b615e735ce43a2fabadecd42a80fc80e41",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-avywenna-gold",
+      "path": "prints/gold/re-ignition-operator-avywenna-gold.png",
+      "nameZh": "21-艾维文娜-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/21-艾维文娜-金色.png"
+      },
+      "bytes": 1690097,
+      "sha256": "56bb89cfa2fc9ed29ad39502ba7d3a20d91ca419c5cc42640344268309f517b2",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-fluorite-paper",
+      "path": "prints/paper/re-ignition-operator-fluorite-paper.png",
+      "nameZh": "22-萤石-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/22-萤石-普通.png"
+      },
+      "bytes": 1483764,
+      "sha256": "02e0151d966c8da554a03d64996caed88558c8455377dc7e8341817c63c49180",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-fluorite-glitter",
+      "path": "prints/glitter/re-ignition-operator-fluorite-glitter.png",
+      "nameZh": "22-萤石-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/22-萤石-闪亮.png"
+      },
+      "bytes": 1972881,
+      "sha256": "e5132203fdd0c874b5a7ef09878ea399f027142e6ccb17c4ad14b5b04492f26b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-fluorite-holo",
+      "path": "prints/holo/re-ignition-operator-fluorite-holo.png",
+      "nameZh": "22-萤石-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/22-萤石-全息.png"
+      },
+      "bytes": 1734269,
+      "sha256": "36890aacf3829c3f2b73dd71e33e885b518f76382610eb44a9fb9f588a7d338a",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-fluorite-gold",
+      "path": "prints/gold/re-ignition-operator-fluorite-gold.png",
+      "nameZh": "22-萤石-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/22-萤石-金色.png"
+      },
+      "bytes": 1702911,
+      "sha256": "d273f1636a102bf1155f9dfa6ae3b66ca8ac0a4b70afe2f8c47b39ca0694d47f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-mi-fu-paper",
+      "path": "prints/paper/re-ignition-operator-mi-fu-paper.png",
+      "nameZh": "23-弭弗-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/23-弭弗-普通.png"
+      },
+      "bytes": 1478498,
+      "sha256": "36b191c7fa7003e40c49262f1bc8ce7b3a5e67aa640b10bcb83c4d28f08847d2",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-mi-fu-glitter",
+      "path": "prints/glitter/re-ignition-operator-mi-fu-glitter.png",
+      "nameZh": "23-弭弗-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/23-弭弗-闪亮.png"
+      },
+      "bytes": 1965931,
+      "sha256": "61e3085ee5bce921b1825e3af05ee08901baf7324efb93856221008d965fc53e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-mi-fu-holo",
+      "path": "prints/holo/re-ignition-operator-mi-fu-holo.png",
+      "nameZh": "23-弭弗-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/23-弭弗-全息.png"
+      },
+      "bytes": 1725302,
+      "sha256": "d8c305dadb950147f63c0c6738709c427dc33a63199a70f043ab63d4c7fbbdb9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-mi-fu-gold",
+      "path": "prints/gold/re-ignition-operator-mi-fu-gold.png",
+      "nameZh": "23-弭弗-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/23-弭弗-金色.png"
+      },
+      "bytes": 1690599,
+      "sha256": "e754ef4ac64552ecd6c083aff3d86ad022384f07c099bf8d19faa54eadaddc7f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-akekuri-paper",
+      "path": "prints/paper/re-ignition-operator-akekuri-paper.png",
+      "nameZh": "24-秋栗-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/24-秋栗-普通.png"
+      },
+      "bytes": 1480223,
+      "sha256": "707767e2977d5a467e963da45e4a958620f35486edfdbcb10cfc26f4a079129d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-akekuri-glitter",
+      "path": "prints/glitter/re-ignition-operator-akekuri-glitter.png",
+      "nameZh": "24-秋栗-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/24-秋栗-闪亮.png"
+      },
+      "bytes": 1968841,
+      "sha256": "71f69b3b194312c20f6978f8719bead66d31b5ae2fbec52d467332d5f86715a9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-akekuri-holo",
+      "path": "prints/holo/re-ignition-operator-akekuri-holo.png",
+      "nameZh": "24-秋栗-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/24-秋栗-全息.png"
+      },
+      "bytes": 1727966,
+      "sha256": "0d04b2330225883bcd58fb9ba8a9e8f3c977d6cf11cbc2799b05ee81e0c6bd96",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-akekuri-gold",
+      "path": "prints/gold/re-ignition-operator-akekuri-gold.png",
+      "nameZh": "24-秋栗-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/24-秋栗-金色.png"
+      },
+      "bytes": 1694082,
+      "sha256": "09a4863b27b3ac0a2c129ba0b54fd440e68a30fca4524e2e072b2b5b63923656",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-xaihi-paper",
+      "path": "prints/paper/re-ignition-operator-xaihi-paper.png",
+      "nameZh": "25-赛希-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/25-赛希-普通.png"
+      },
+      "bytes": 1482427,
+      "sha256": "6dd8f8a2b474b1701260d6a7c578ddc13d28abee44b73733a576f696b6fdb433",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-xaihi-glitter",
+      "path": "prints/glitter/re-ignition-operator-xaihi-glitter.png",
+      "nameZh": "25-赛希-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/25-赛希-闪亮.png"
+      },
+      "bytes": 1965014,
+      "sha256": "5eb5ca671c31b2e73b54f07ad7f7e0d4074ac5194e2936495498e3fe0fca68c9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-xaihi-holo",
+      "path": "prints/holo/re-ignition-operator-xaihi-holo.png",
+      "nameZh": "25-赛希-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/25-赛希-全息.png"
+      },
+      "bytes": 1733173,
+      "sha256": "5d6b54a0147f64b3a1a306a4e7b410b74f9691f3d4fd764119ca2167068b880c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-xaihi-gold",
+      "path": "prints/gold/re-ignition-operator-xaihi-gold.png",
+      "nameZh": "25-赛希-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/25-赛希-金色.png"
+      },
+      "bytes": 1703696,
+      "sha256": "709ed1090479a04b8ce7f5d7006f2d8b52749df6c6177c26296244ab1ac57d3c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-da-pan-paper",
+      "path": "prints/paper/re-ignition-operator-da-pan-paper.png",
+      "nameZh": "26-大潘-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/26-大潘-普通.png"
+      },
+      "bytes": 1481947,
+      "sha256": "ebe77299fa6e2220329fdd7099de8b11c6565463a2f1a1b4579ce344912af9f9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-da-pan-glitter",
+      "path": "prints/glitter/re-ignition-operator-da-pan-glitter.png",
+      "nameZh": "26-大潘-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/26-大潘-闪亮.png"
+      },
+      "bytes": 1965166,
+      "sha256": "ab63cbd918e73d6b53bea9ba7b2a809b08369e45b5de7f82a92b6279340525f0",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-da-pan-holo",
+      "path": "prints/holo/re-ignition-operator-da-pan-holo.png",
+      "nameZh": "26-大潘-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/26-大潘-全息.png"
+      },
+      "bytes": 1729947,
+      "sha256": "413495bcd89d99b649ddf79a1fb8f0e30a21d17da2a93d5956f774c5429a7a76",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-da-pan-gold",
+      "path": "prints/gold/re-ignition-operator-da-pan-gold.png",
+      "nameZh": "26-大潘-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/26-大潘-金色.png"
+      },
+      "bytes": 1694541,
+      "sha256": "46aa379ade30af94eab385ac83a614362b7a7ebbb8175f76a44357b6c24a2381",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-catcher-paper",
+      "path": "prints/paper/re-ignition-operator-catcher-paper.png",
+      "nameZh": "27-卡契尔-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/27-卡契尔-普通.png"
+      },
+      "bytes": 1481332,
+      "sha256": "58159233aa361466e21f05a85742b8645096ea80452157b61729611dc56045a9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-catcher-glitter",
+      "path": "prints/glitter/re-ignition-operator-catcher-glitter.png",
+      "nameZh": "27-卡契尔-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/27-卡契尔-闪亮.png"
+      },
+      "bytes": 1966934,
+      "sha256": "d46fdb5340eafc4367819a92107e7d2b44e6e0b4e36907f54ded3432edd73025",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-catcher-holo",
+      "path": "prints/holo/re-ignition-operator-catcher-holo.png",
+      "nameZh": "27-卡契尔-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/27-卡契尔-全息.png"
+      },
+      "bytes": 1730334,
+      "sha256": "0fe11bf9b6eca1bd5244f8fdd6010feec1eeedbad1ccb15e4c7c3729a9be8297",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-catcher-gold",
+      "path": "prints/gold/re-ignition-operator-catcher-gold.png",
+      "nameZh": "27-卡契尔-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/27-卡契尔-金色.png"
+      },
+      "bytes": 1696646,
+      "sha256": "d830d79d5cc64bebb092ee7d7c91a0716282945d340003428616e0e86126fa13",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-estella-paper",
+      "path": "prints/paper/re-ignition-operator-estella-paper.png",
+      "nameZh": "28-埃特拉-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "1-普通/28-埃特拉-普通.png"
+      },
+      "bytes": 1479794,
+      "sha256": "a29ccf93f941d562cd7733e8b96382bd7f68dad51ee006cb531a912682bb32c1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-estella-glitter",
+      "path": "prints/glitter/re-ignition-operator-estella-glitter.png",
+      "nameZh": "28-埃特拉-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "2-闪亮/28-埃特拉-闪亮.png"
+      },
+      "bytes": 1957782,
+      "sha256": "324e6d026333b162406dfb08a514ecb8a628dc41e05bbf9c1e73b5e1743bc582",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-estella-holo",
+      "path": "prints/holo/re-ignition-operator-estella-holo.png",
+      "nameZh": "28-埃特拉-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "3-全息/28-埃特拉-全息.png"
+      },
+      "bytes": 1723304,
+      "sha256": "67867ddaee1766decf643858e9f6c2f34535ad4c86a5ddfa9c9d08ab611b0178",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-estella-gold",
+      "path": "prints/gold/re-ignition-operator-estella-gold.png",
+      "nameZh": "28-埃特拉-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "重燃测试作战-112张透明印花.zip",
+        "entry": "4-金色/28-埃特拉-金色.png"
+      },
+      "bytes": 1693522,
+      "sha256": "db38e182924b2cff027a8d524493e66310ce6d7804a5b6cc700aaa1739d83a2e",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "subjects": [
+    {
+      "id": "operator-akekuri",
+      "nameZh": "秋栗",
+      "aliases": [
+        "Akekuri"
+      ]
+    },
+    {
+      "id": "operator-alesh",
+      "nameZh": "阿列什",
+      "aliases": [
+        "Alesh"
+      ]
+    },
+    {
+      "id": "operator-antal",
+      "nameZh": "安塔尔",
+      "aliases": [
+        "Antal"
+      ]
+    },
+    {
+      "id": "operator-arclight",
+      "nameZh": "弧光",
+      "aliases": [
+        "Arclight"
+      ]
+    },
+    {
+      "id": "operator-ardelia",
+      "nameZh": "艾尔黛拉",
+      "aliases": [
+        "Ardelia"
+      ]
+    },
+    {
+      "id": "operator-avywenna",
+      "nameZh": "艾维文娜",
+      "aliases": [
+        "Avywenna"
+      ]
+    },
+    {
+      "id": "operator-camille",
+      "nameZh": "卡缪",
+      "aliases": [
+        "Camille"
+      ]
+    },
+    {
+      "id": "operator-catcher",
+      "nameZh": "卡契尔",
+      "aliases": [
+        "Catcher"
+      ]
+    },
+    {
+      "id": "operator-chen-qianyu",
+      "nameZh": "陈千语",
+      "aliases": [
+        "Chen Qianyu"
+      ]
+    },
+    {
+      "id": "operator-da-pan",
+      "nameZh": "大潘",
+      "aliases": [
+        "Da Pan"
+      ]
+    },
+    {
+      "id": "operator-ember",
+      "nameZh": "余烬",
+      "aliases": [
+        "Ember"
+      ]
+    },
+    {
+      "id": "operator-endministrator",
+      "nameZh": "管理员",
+      "aliases": [
+        "Endministrator"
+      ]
+    },
+    {
+      "id": "operator-estella",
+      "nameZh": "埃特拉",
+      "aliases": [
+        "Estella"
+      ]
+    },
+    {
+      "id": "operator-fluorite",
+      "nameZh": "萤石",
+      "aliases": [
+        "Fluorite"
+      ]
+    },
+    {
+      "id": "operator-gilberta",
+      "nameZh": "洁尔佩塔",
+      "aliases": [
+        "Gilberta"
+      ]
+    },
+    {
+      "id": "operator-laevatain",
+      "nameZh": "莱万汀",
+      "aliases": [
+        "Laevatain"
+      ]
+    },
+    {
+      "id": "operator-last-rite",
+      "nameZh": "别礼",
+      "aliases": [
+        "Last Rite"
+      ]
+    },
+    {
+      "id": "operator-lifeng",
+      "nameZh": "黎风",
+      "aliases": [
+        "Lifeng"
+      ]
+    },
+    {
+      "id": "operator-mi-fu",
+      "nameZh": "弭弗",
+      "aliases": [
+        "Mi Fu"
+      ]
+    },
+    {
+      "id": "operator-perlica",
+      "nameZh": "佩丽卡",
+      "aliases": [
+        "Perlica"
+      ]
+    },
+    {
+      "id": "operator-pogranichnik",
+      "nameZh": "骏卫",
+      "aliases": [
+        "Pogranichnik"
+      ]
+    },
+    {
+      "id": "operator-rossi",
+      "nameZh": "洛茜",
+      "aliases": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "operator-snowshine",
+      "nameZh": "昼雪",
+      "aliases": [
+        "Snowshine"
+      ]
+    },
+    {
+      "id": "operator-tangtang",
+      "nameZh": "汤汤",
+      "aliases": [
+        "Tangtang"
+      ]
+    },
+    {
+      "id": "operator-wulfgard",
+      "nameZh": "狼卫",
+      "aliases": [
+        "Wulfgard"
+      ]
+    },
+    {
+      "id": "operator-xaihi",
+      "nameZh": "赛希",
+      "aliases": [
+        "Xaihi"
+      ]
+    },
+    {
+      "id": "operator-yvonne",
+      "nameZh": "伊冯",
+      "aliases": [
+        "Yvonne"
+      ]
+    },
+    {
+      "id": "operator-zhuang-fangyi",
+      "nameZh": "庄方宜",
+      "aliases": [
+        "Zhuang Fangyi"
+      ]
+    }
+  ],
+  "scenes": [
+    "re-ignition"
+  ],
+  "finishes": [
+    "glitter",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [],
+  "references": [],
+  "display": {
+    "id": "red",
+    "category": "危机合约",
+    "title": "重燃测试作战",
+    "subtitle": "28 位干员 · 112 张印花",
+    "note": "第 01 期。火焰底纹搭配英文铭牌。压缩包按四档材质分目录，每张为 1024 × 1024 透明 PNG。",
+    "color": "#fa5743",
+    "proofRef": {
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-previews-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "contingency-contract-re-ignition",
+        "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-ember-paper"
+      },
+      {
+        "unitId": "contingency-contract-re-ignition",
+        "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-perlica-holo"
+      },
+      {
+        "unitId": "contingency-contract-re-ignition",
+        "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-endministrator-gold"
+      }
+    ],
+    "aliases": [
+      "Re-Ignition"
+    ],
+    "editorId": "red"
+  },
+  "editorId": "red",
+  "prints": [
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-endministrator-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-endministrator-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-endministrator-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-endministrator",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-endministrator-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-chen-qianyu-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-chen-qianyu-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-chen-qianyu-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-chen-qianyu-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-perlica-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-perlica-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-perlica-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-perlica",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-perlica-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-lifeng-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-lifeng-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-lifeng-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-lifeng",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-lifeng-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-arclight-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-arclight-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-arclight-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-arclight",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-arclight-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-alesh-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-alesh-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-alesh-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-alesh",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-alesh-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-yvonne-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-yvonne-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-yvonne-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-yvonne",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-yvonne-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-last-rite-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-last-rite-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-last-rite-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-last-rite",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-last-rite-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-pogranichnik-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-pogranichnik-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-pogranichnik-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-pogranichnik",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-pogranichnik-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-ember-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-ember-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-ember-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ember",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ember-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-laevatain-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-laevatain-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-laevatain-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-laevatain",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-laevatain-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-snowshine-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-snowshine-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-snowshine-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-snowshine",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-snowshine-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-wulfgard-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-wulfgard-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-wulfgard-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-wulfgard",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-wulfgard-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-antal-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-antal-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-antal-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-antal",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-antal-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-gilberta-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-gilberta-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-gilberta-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-gilberta",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-gilberta-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-ardelia-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-ardelia-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-ardelia-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-ardelia",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-ardelia-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-tangtang-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-tangtang-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-tangtang-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-tangtang",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-tangtang-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-camille-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-camille-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-camille-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-camille",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-camille-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-zhuang-fangyi-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-zhuang-fangyi-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-zhuang-fangyi-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-zhuang-fangyi-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-rossi-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-rossi-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-rossi-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-rossi",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-rossi-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-avywenna-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-avywenna-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-avywenna-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-avywenna",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-avywenna-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-fluorite-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-fluorite-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-fluorite-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-fluorite",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-fluorite-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-mi-fu-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-mi-fu-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-mi-fu-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-mi-fu",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-mi-fu-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-akekuri-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-akekuri-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-akekuri-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-akekuri",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-akekuri-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-xaihi-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-xaihi-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-xaihi-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-xaihi",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-xaihi-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-da-pan-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-da-pan-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-da-pan-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-da-pan",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-da-pan-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-catcher-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-catcher-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-catcher-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-catcher",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-catcher-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "finish": "paper",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-paper-re-ignition-operator-estella-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "finish": "glitter",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-glitter-re-ignition-operator-estella-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "finish": "holo",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-holo-re-ignition-operator-estella-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "operator-estella",
+      "finish": "gold",
+      "unitId": "contingency-contract-re-ignition",
+      "assetId": "contingency-contract-re-ignition-prints-gold-re-ignition-operator-estella-gold"
+    }
+  ]
+}

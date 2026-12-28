@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "collections-personal-comparison",
+  "groupIds": [
+    "sheets"
+  ],
+  "nameZh": "个人签名对照",
+  "aliases": [
+    "对照图",
+    "个人签名合集"
+  ],
+  "assets": [
+    {
+      "id": "collections-personal-comparison-packages-triple-seven",
+      "path": "packages/triple-seven.zip",
+      "nameZh": "七人对照图-含科隆.zip",
+      "origin": {
+        "file": "个人签名合集/个人对照图/七人对照图-含科隆.zip",
+        "sha256": "df06c231e01402d039d7566df62edc2af99922a5b610dc49e4d13c1b0d3caf6e"
+      },
+      "entries": [
+        {
+          "path": "collections/personal-comparison/previews/individual/triple-l4rge.png",
+          "previous": "01-L4rGE-重燃浸蓝科隆.png",
+          "bytes": 3975411,
+          "crc32": "856ed294",
+          "sha256": "0f747e0d02ee146b3ad781dc420682e38e690ea616663bb2f587f263d657250f",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-triple-l4rge"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/triple-signature-c.png",
+          "previous": "02-3kcat-重燃浸蓝科隆.png",
+          "bytes": 3960729,
+          "crc32": "4ae84690",
+          "sha256": "9f9e38d94b3490caf1ac4b0c65d1bb6265764192ec2c997794e33b41cdec8a7a",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-triple-signature-c"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/triple-signature-d.png",
+          "previous": "03-签名D-重燃浸蓝科隆.png",
+          "bytes": 3931356,
+          "crc32": "6c98200f",
+          "sha256": "2a6c379635d3bcf60c6cde47c48f5263aa7cbd915c098b5386af82b0a0abc0f0",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-triple-signature-d"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/triple-signature-e.png",
+          "previous": "04-Reverser-重燃浸蓝科隆.png",
+          "bytes": 3943636,
+          "crc32": "7709d3ea",
+          "sha256": "91bb240a4fe9e827fca5892f03b6dd9f76b71168ea07342b8e781de685bcc4fa",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-triple-signature-e"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/triple-signature-original.png",
+          "previous": "05-三千猫-重燃浸蓝科隆.png",
+          "bytes": 3961273,
+          "crc32": "25f2765d",
+          "sha256": "d802a935868dce1b9ce8ea3ed225d6f7e9c0a6d15dda63780361039770fb1a6c",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-triple-signature-original"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/triple-signature-a.png",
+          "previous": "06-签名A-重燃浸蓝科隆.png",
+          "bytes": 3965152,
+          "crc32": "5bbb0ea7",
+          "sha256": "f9798fb40efb73a9277c36f7a16d6f2b25b9559b39e47714ea674c421f16f057",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-triple-signature-a"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/triple-signature-b.png",
+          "previous": "07-签名B-重燃浸蓝科隆.png",
+          "bytes": 3945317,
+          "crc32": "38069f75",
+          "sha256": "5082ee478337a8aa39d35d94cbdb9c47d0f2001b7a4118f7c65d15ed4eaa78ab",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-triple-signature-b"
+        }
+      ],
+      "bytes": 27684466,
+      "sha256": "bb8bbdb6d02baa8d270cfec30c91b4e4c047d43bae8068d1124b728ad6ba1db5",
+      "role": "package",
+      "expected": 7
+    },
+    {
+      "id": "collections-personal-comparison-packages-double-seven",
+      "path": "packages/double-seven.zip",
+      "nameZh": "七人对照图-重燃与浸蓝.zip",
+      "origin": {
+        "file": "个人签名合集/个人对照图/七人对照图-重燃与浸蓝.zip",
+        "sha256": "085670cec21a2030ec5fa1272cf732b1db39be28796bfa7dae714561b26b35a9"
+      },
+      "entries": [
+        {
+          "path": "collections/personal-comparison/previews/individual/double-l4rge.png",
+          "previous": "01-L4rGE-重燃与浸蓝.png",
+          "bytes": 2753397,
+          "crc32": "b210a59b",
+          "sha256": "ac188e01503d0e9030a9ab0706f631e8de6868456c50b22d66b931b4d83dd666",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-l4rge"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-c.png",
+          "previous": "02-3kcat-重燃与浸蓝.png",
+          "bytes": 2738138,
+          "crc32": "05423029",
+          "sha256": "35f558059d60062a1fdc5c3891aa878d3d69208c1a2f25b51d30f00eeb0fd6e2",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-c"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-d.png",
+          "previous": "03-签名D-重燃与浸蓝.png",
+          "bytes": 2714576,
+          "crc32": "ec068cbe",
+          "sha256": "2ca93460465dee48b1209535a91fb4c1571e2224e7099c6cfd8eced3035f5dd7",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-d"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-e.png",
+          "previous": "04-Reverser-重燃与浸蓝.png",
+          "bytes": 2729550,
+          "crc32": "ed11f241",
+          "sha256": "690e49485d5cbce37dc26092d517611bd085dd89ba85ac4b57a1367ab12ee7b2",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-e"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-original.png",
+          "previous": "05-三千猫-重燃与浸蓝.png",
+          "bytes": 2739843,
+          "crc32": "81bcfb67",
+          "sha256": "19f67a295fcb14651b4da01caf231d74df270e4d84bb1aa33b251f110711b63e",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-original"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-a.png",
+          "previous": "06-签名A-重燃与浸蓝.png",
+          "bytes": 2738208,
+          "crc32": "3d3fc564",
+          "sha256": "935e0233a6518805a7e38277793c940743e362f97b46da2c68b86d302f69916b",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-a"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-b.png",
+          "previous": "07-签名B-重燃与浸蓝.png",
+          "bytes": 2733554,
+          "crc32": "c4eb5c6d",
+          "sha256": "5109d8eaa6ed42e959b005803c03c5d0cae40150b09b84a58643ca9587a07c20",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-b"
+        }
+      ],
+      "bytes": 19148858,
+      "sha256": "adb36135beebcda2e66c3adc4b3f707327684c90cde8ef0785d10ed775fab21e",
+      "role": "package",
+      "expected": 7
+    },
+    {
+      "id": "collections-personal-comparison-packages-double-nine",
+      "path": "packages/double-nine.zip",
+      "nameZh": "九人对照图-重燃与浸蓝.zip",
+      "origin": {
+        "file": "个人签名合集/个人对照图/九人对照图-重燃与浸蓝.zip",
+        "sha256": "5d3bd2c9d8d7de003bf8cd958a769017eeb0e14cb11a3e6e65910dea0fcc2285"
+      },
+      "entries": [
+        {
+          "path": "collections/personal-comparison/previews/individual/double-l4rge.png",
+          "previous": "01-L4rGE-重燃与浸蓝.png",
+          "bytes": 2753397,
+          "crc32": "b210a59b",
+          "sha256": "ac188e01503d0e9030a9ab0706f631e8de6868456c50b22d66b931b4d83dd666",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-l4rge"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-c.png",
+          "previous": "02-3kcat-重燃与浸蓝.png",
+          "bytes": 2738138,
+          "crc32": "05423029",
+          "sha256": "35f558059d60062a1fdc5c3891aa878d3d69208c1a2f25b51d30f00eeb0fd6e2",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-c"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-d.png",
+          "previous": "03-签名D-重燃与浸蓝.png",
+          "bytes": 2714576,
+          "crc32": "ec068cbe",
+          "sha256": "2ca93460465dee48b1209535a91fb4c1571e2224e7099c6cfd8eced3035f5dd7",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-d"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-e.png",
+          "previous": "04-Reverser-重燃与浸蓝.png",
+          "bytes": 2729550,
+          "crc32": "ed11f241",
+          "sha256": "690e49485d5cbce37dc26092d517611bd085dd89ba85ac4b57a1367ab12ee7b2",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-e"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-original.png",
+          "previous": "05-三千猫-重燃与浸蓝.png",
+          "bytes": 2739843,
+          "crc32": "81bcfb67",
+          "sha256": "19f67a295fcb14651b4da01caf231d74df270e4d84bb1aa33b251f110711b63e",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-original"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-a.png",
+          "previous": "06-签名A-重燃与浸蓝.png",
+          "bytes": 2738208,
+          "crc32": "3d3fc564",
+          "sha256": "935e0233a6518805a7e38277793c940743e362f97b46da2c68b86d302f69916b",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-a"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-b.png",
+          "previous": "07-签名B-重燃与浸蓝.png",
+          "bytes": 2733554,
+          "crc32": "c4eb5c6d",
+          "sha256": "5109d8eaa6ed42e959b005803c03c5d0cae40150b09b84a58643ca9587a07c20",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-b"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-f.png",
+          "previous": "08-feng-重燃与浸蓝.png",
+          "bytes": 2753983,
+          "crc32": "d5d1f513",
+          "sha256": "e09b2668daa131ba1bfb89f43459dac4a8c5bfcee2c7f96a4de1f23ed540e206",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-f"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-g.png",
+          "previous": "09-apostata-重燃与浸蓝.png",
+          "bytes": 2750383,
+          "crc32": "f33724a9",
+          "sha256": "779ca2440a1f6f90046934d3f2f79828c96bed4823802bc4745564ba28b08cba",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-g"
+        }
+      ],
+      "bytes": 24653672,
+      "sha256": "d3f504de1ad0fb52605353f85a2b40565e8cceee280f00c0c2ec483e06875d23",
+      "role": "package",
+      "expected": 9
+    },
+    {
+      "id": "collections-personal-comparison-packages-double-ten",
+      "path": "packages/double-ten.zip",
+      "nameZh": "十人对照图-重燃与浸蓝.zip",
+      "origin": {
+        "file": "个人签名合集/个人对照图/十人对照图-重燃与浸蓝.zip",
+        "sha256": "cfd83d47ca3873aa8e2f8867d406448b26462c38a6a3881e72883337851060be"
+      },
+      "entries": [
+        {
+          "path": "collections/personal-comparison/previews/individual/double-l4rge.png",
+          "previous": "01-L4rGE-重燃与浸蓝.png",
+          "bytes": 2753397,
+          "crc32": "b210a59b",
+          "sha256": "ac188e01503d0e9030a9ab0706f631e8de6868456c50b22d66b931b4d83dd666",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-l4rge"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-c.png",
+          "previous": "02-3kcat-重燃与浸蓝.png",
+          "bytes": 2738138,
+          "crc32": "05423029",
+          "sha256": "35f558059d60062a1fdc5c3891aa878d3d69208c1a2f25b51d30f00eeb0fd6e2",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-c"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-d.png",
+          "previous": "03-签名D-重燃与浸蓝.png",
+          "bytes": 2714576,
+          "crc32": "ec068cbe",
+          "sha256": "2ca93460465dee48b1209535a91fb4c1571e2224e7099c6cfd8eced3035f5dd7",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-d"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-e.png",
+          "previous": "04-Reverser-重燃与浸蓝.png",
+          "bytes": 2729550,
+          "crc32": "ed11f241",
+          "sha256": "690e49485d5cbce37dc26092d517611bd085dd89ba85ac4b57a1367ab12ee7b2",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-e"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-original.png",
+          "previous": "05-三千猫-重燃与浸蓝.png",
+          "bytes": 2739843,
+          "crc32": "81bcfb67",
+          "sha256": "19f67a295fcb14651b4da01caf231d74df270e4d84bb1aa33b251f110711b63e",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-original"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-a.png",
+          "previous": "06-签名A-重燃与浸蓝.png",
+          "bytes": 2738208,
+          "crc32": "3d3fc564",
+          "sha256": "935e0233a6518805a7e38277793c940743e362f97b46da2c68b86d302f69916b",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-a"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-b.png",
+          "previous": "07-签名B-重燃与浸蓝.png",
+          "bytes": 2733554,
+          "crc32": "c4eb5c6d",
+          "sha256": "5109d8eaa6ed42e959b005803c03c5d0cae40150b09b84a58643ca9587a07c20",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-b"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-f.png",
+          "previous": "08-feng-重燃与浸蓝.png",
+          "bytes": 2753983,
+          "crc32": "d5d1f513",
+          "sha256": "e09b2668daa131ba1bfb89f43459dac4a8c5bfcee2c7f96a4de1f23ed540e206",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-f"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-g.png",
+          "previous": "09-apostata-重燃与浸蓝.png",
+          "bytes": 2750383,
+          "crc32": "f33724a9",
+          "sha256": "779ca2440a1f6f90046934d3f2f79828c96bed4823802bc4745564ba28b08cba",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-g"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-h.png",
+          "previous": "10-签名H-重燃与浸蓝.png",
+          "bytes": 2733011,
+          "crc32": "8f4e15da",
+          "sha256": "9eb3d7a38cf37356ca03850a13938919f6b3cf2eceafde64e5476a24d94cee3c",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-h"
+        }
+      ],
+      "bytes": 27386907,
+      "sha256": "337cc10727ecb78409b88ec08a8c85eff2e3523e8937143537a68973e0339e17",
+      "role": "package",
+      "expected": 10
+    },
+    {
+      "id": "collections-personal-comparison-packages-double-eleven",
+      "path": "packages/double-eleven.zip",
+      "nameZh": "双排对照图-11张-重燃与浸蓝.zip",
+      "origin": {
+        "file": "个人签名合集/个人对照图/双排对照图-11张-重燃与浸蓝.zip",
+        "sha256": "c6c5b098b63e0e492c969b99278af9770e34f3d5d743ae850b3701fe96c2e278"
+      },
+      "entries": [
+        {
+          "path": "collections/personal-comparison/previews/individual/double-l4rge.png",
+          "previous": "01-L4rGE-重燃与浸蓝.png",
+          "bytes": 2753397,
+          "crc32": "b210a59b",
+          "sha256": "ac188e01503d0e9030a9ab0706f631e8de6868456c50b22d66b931b4d83dd666",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-l4rge"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-c.png",
+          "previous": "02-3kcat-重燃与浸蓝.png",
+          "bytes": 2738138,
+          "crc32": "05423029",
+          "sha256": "35f558059d60062a1fdc5c3891aa878d3d69208c1a2f25b51d30f00eeb0fd6e2",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-c"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-d.png",
+          "previous": "03-签名D-重燃与浸蓝.png",
+          "bytes": 2714576,
+          "crc32": "ec068cbe",
+          "sha256": "2ca93460465dee48b1209535a91fb4c1571e2224e7099c6cfd8eced3035f5dd7",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-d"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-e.png",
+          "previous": "04-Reverser-重燃与浸蓝.png",
+          "bytes": 2729550,
+          "crc32": "ed11f241",
+          "sha256": "690e49485d5cbce37dc26092d517611bd085dd89ba85ac4b57a1367ab12ee7b2",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-e"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-original.png",
+          "previous": "05-三千猫-重燃与浸蓝.png",
+          "bytes": 2739843,
+          "crc32": "81bcfb67",
+          "sha256": "19f67a295fcb14651b4da01caf231d74df270e4d84bb1aa33b251f110711b63e",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-original"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-a.png",
+          "previous": "06-签名A-重燃与浸蓝.png",
+          "bytes": 2738208,
+          "crc32": "3d3fc564",
+          "sha256": "935e0233a6518805a7e38277793c940743e362f97b46da2c68b86d302f69916b",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-a"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-b.png",
+          "previous": "07-签名B-重燃与浸蓝.png",
+          "bytes": 2733554,
+          "crc32": "c4eb5c6d",
+          "sha256": "5109d8eaa6ed42e959b005803c03c5d0cae40150b09b84a58643ca9587a07c20",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-b"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-f.png",
+          "previous": "08-feng-重燃与浸蓝.png",
+          "bytes": 2753983,
+          "crc32": "d5d1f513",
+          "sha256": "e09b2668daa131ba1bfb89f43459dac4a8c5bfcee2c7f96a4de1f23ed540e206",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-f"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-g.png",
+          "previous": "09-apostata-重燃与浸蓝.png",
+          "bytes": 2750383,
+          "crc32": "f33724a9",
+          "sha256": "779ca2440a1f6f90046934d3f2f79828c96bed4823802bc4745564ba28b08cba",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-g"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-h.png",
+          "previous": "10-签名H-重燃与浸蓝.png",
+          "bytes": 2733011,
+          "crc32": "8f4e15da",
+          "sha256": "9eb3d7a38cf37356ca03850a13938919f6b3cf2eceafde64e5476a24d94cee3c",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-h"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-a1gae.png",
+          "previous": "11-A1gae-重燃与浸蓝.png",
+          "bytes": 3455689,
+          "crc32": "720ba599",
+          "sha256": "5e1d12239dfc9f771f66b602d0e5dff42b2d09c623042e5f23f4ad42c5f21e7a",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-a1gae"
+        }
+      ],
+      "bytes": 30842808,
+      "sha256": "9b76c05acf85fe2508fbe8d248982a9ecdaee6772244365dbdd43cc3aa94328d",
+      "role": "package",
+      "expected": 11
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-triple-l4rge",
+      "path": "previews/individual/triple-l4rge.png",
+      "nameZh": "01-L4rGE-重燃浸蓝科隆.png",
+      "role": "individual",
+      "scene": "triple",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "个人签名合集/个人对照图/含科隆/01-L4rGE-重燃浸蓝科隆.png"
+      },
+      "bytes": 3975411,
+      "sha256": "0f747e0d02ee146b3ad781dc420682e38e690ea616663bb2f587f263d657250f",
+      "width": 1840,
+      "height": 1524,
+      "aliases": "Falcons 猎鹰 三排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-triple-signature-c",
+      "path": "previews/individual/triple-signature-c.png",
+      "nameZh": "02-3kcat-重燃浸蓝科隆.png",
+      "role": "individual",
+      "scene": "triple",
+      "subjectId": "signature-c",
+      "origin": {
+        "file": "个人签名合集/个人对照图/含科隆/02-3kcat-重燃浸蓝科隆.png"
+      },
+      "bytes": 3960729,
+      "sha256": "9f9e38d94b3490caf1ac4b0c65d1bb6265764192ec2c997794e33b41cdec8a7a",
+      "width": 1840,
+      "height": 1524,
+      "aliases": "Falcons 猎鹰 三排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-triple-signature-d",
+      "path": "previews/individual/triple-signature-d.png",
+      "nameZh": "03-签名D-重燃浸蓝科隆.png",
+      "role": "individual",
+      "scene": "triple",
+      "subjectId": "signature-d",
+      "origin": {
+        "file": "个人签名合集/个人对照图/含科隆/03-签名D-重燃浸蓝科隆.png"
+      },
+      "bytes": 3931356,
+      "sha256": "2a6c379635d3bcf60c6cde47c48f5263aa7cbd915c098b5386af82b0a0abc0f0",
+      "width": 1840,
+      "height": 1524,
+      "aliases": "Falcons 猎鹰 三排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-triple-signature-e",
+      "path": "previews/individual/triple-signature-e.png",
+      "nameZh": "04-Reverser-重燃浸蓝科隆.png",
+      "role": "individual",
+      "scene": "triple",
+      "subjectId": "signature-e",
+      "origin": {
+        "file": "个人签名合集/个人对照图/含科隆/04-Reverser-重燃浸蓝科隆.png"
+      },
+      "bytes": 3943636,
+      "sha256": "91bb240a4fe9e827fca5892f03b6dd9f76b71168ea07342b8e781de685bcc4fa",
+      "width": 1840,
+      "height": 1524,
+      "aliases": "Falcons 猎鹰 三排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-triple-signature-original",
+      "path": "previews/individual/triple-signature-original.png",
+      "nameZh": "05-三千猫-重燃浸蓝科隆.png",
+      "role": "individual",
+      "scene": "triple",
+      "subjectId": "signature-original",
+      "origin": {
+        "file": "个人签名合集/个人对照图/含科隆/05-三千猫-重燃浸蓝科隆.png"
+      },
+      "bytes": 3961273,
+      "sha256": "d802a935868dce1b9ce8ea3ed225d6f7e9c0a6d15dda63780361039770fb1a6c",
+      "width": 1840,
+      "height": 1524,
+      "aliases": "Falcons 猎鹰 三排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-triple-signature-a",
+      "path": "previews/individual/triple-signature-a.png",
+      "nameZh": "06-签名A-重燃浸蓝科隆.png",
+      "role": "individual",
+      "scene": "triple",
+      "subjectId": "signature-a",
+      "origin": {
+        "file": "个人签名合集/个人对照图/含科隆/06-签名A-重燃浸蓝科隆.png"
+      },
+      "bytes": 3965152,
+      "sha256": "f9798fb40efb73a9277c36f7a16d6f2b25b9559b39e47714ea674c421f16f057",
+      "width": 1840,
+      "height": 1524,
+      "aliases": "Falcons 猎鹰 三排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-triple-signature-b",
+      "path": "previews/individual/triple-signature-b.png",
+      "nameZh": "07-签名B-重燃浸蓝科隆.png",
+      "role": "individual",
+      "scene": "triple",
+      "subjectId": "signature-b",
+      "origin": {
+        "file": "个人签名合集/个人对照图/含科隆/07-签名B-重燃浸蓝科隆.png"
+      },
+      "bytes": 3945317,
+      "sha256": "5082ee478337a8aa39d35d94cbdb9c47d0f2001b7a4118f7c65d15ed4eaa78ab",
+      "width": 1840,
+      "height": 1524,
+      "aliases": "Falcons 猎鹰 三排"
+    },
+    {
+      "id": "collections-personal-comparison-packages-double-additions",
+      "path": "packages/double-additions.zip",
+      "nameZh": "新增两人-重燃与浸蓝.zip",
+      "origin": {
+        "file": "个人签名合集/个人对照图/新增两人-重燃与浸蓝.zip",
+        "sha256": "c21792620a1302f79c1adc293c12513ac45b84c13e093c2a5f297dee1e63c232"
+      },
+      "entries": [
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-f.png",
+          "previous": "08-feng-重燃与浸蓝.png",
+          "bytes": 2753983,
+          "crc32": "d5d1f513",
+          "sha256": "e09b2668daa131ba1bfb89f43459dac4a8c5bfcee2c7f96a4de1f23ed540e206",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-f"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/double-signature-g.png",
+          "previous": "09-apostata-重燃与浸蓝.png",
+          "bytes": 2750383,
+          "crc32": "f33724a9",
+          "sha256": "779ca2440a1f6f90046934d3f2f79828c96bed4823802bc4745564ba28b08cba",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-double-signature-g"
+        }
+      ],
+      "bytes": 5504836,
+      "sha256": "3d1d87941a99618dbcb85b632582f42d52192242c83704452f85dd85db3b633f",
+      "role": "package",
+      "expected": 2
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-l4rge",
+      "path": "previews/individual/falcons-l4rge.png",
+      "nameZh": "01-L4rGE-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/01-L4rGE-科隆.png"
+      },
+      "bytes": 1233163,
+      "sha256": "19b91fbc265d00adb43c75861532367057f7e05bf3b1d658c0c3d04c051dee0d",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-c",
+      "path": "previews/individual/falcons-signature-c.png",
+      "nameZh": "02-3kcat-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/02-3kcat-科隆.png"
+      },
+      "bytes": 1233578,
+      "sha256": "9f38264ae4a56ab358a4155910f12f1b295b80af8d12adc04eb8fb53242569a6",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-d",
+      "path": "previews/individual/falcons-signature-d.png",
+      "nameZh": "03-签名D-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/03-签名D-科隆.png"
+      },
+      "bytes": 1228064,
+      "sha256": "e0056591e383ba5a645b8c49edaafc1d02a32b1a5b3510774e199fe3fb44412c",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-e",
+      "path": "previews/individual/falcons-signature-e.png",
+      "nameZh": "04-Reverser-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/04-Reverser-科隆.png"
+      },
+      "bytes": 1224904,
+      "sha256": "764a26bb136c099f3e935959bfb9cd42d09126f58eb5cd1310fc339e0cfcc6cd",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-original",
+      "path": "previews/individual/falcons-signature-original.png",
+      "nameZh": "05-三千猫-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/05-三千猫-科隆.png"
+      },
+      "bytes": 1232542,
+      "sha256": "b5adf130896a3e1fcbbcec5e5904ad6903cbb898cf68fcd2e1378316ff419993",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-a",
+      "path": "previews/individual/falcons-signature-a.png",
+      "nameZh": "06-签名A-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/06-签名A-科隆.png"
+      },
+      "bytes": 1237922,
+      "sha256": "2ca98fe0aab28c9412057c1d21206a1d860d391b0c6bf9d493b5eaa894b1596a",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-b",
+      "path": "previews/individual/falcons-signature-b.png",
+      "nameZh": "07-签名B-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/07-签名B-科隆.png"
+      },
+      "bytes": 1222935,
+      "sha256": "a304c23f373b359d89451c7c9097033a4978c2e1f75bf56eef094f78d5df8204",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-f",
+      "path": "previews/individual/falcons-signature-f.png",
+      "nameZh": "08-feng-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-f",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/08-feng-科隆.png"
+      },
+      "bytes": 1239658,
+      "sha256": "6ec70671340aab592aed4af805341c22d5712cc613ca53dfd90f6d6247494dff",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-g",
+      "path": "previews/individual/falcons-signature-g.png",
+      "nameZh": "09-apostata-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-g",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/09-apostata-科隆.png"
+      },
+      "bytes": 1233976,
+      "sha256": "40e452b4af20b5e27fa191868e337f9a64f17c910d9adb75e363f00a429ce441",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-falcons-signature-h",
+      "path": "previews/individual/falcons-signature-h.png",
+      "nameZh": "10-签名H-科隆.png",
+      "role": "individual",
+      "scene": "falcons",
+      "subjectId": "signature-h",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排/10-签名H-科隆.png"
+      },
+      "bytes": 1234672,
+      "sha256": "056b3c5c5eff606e7c5a30a402846ece4eea5ed537c56fedf4072de7889d3956",
+      "width": 1840,
+      "height": 556,
+      "aliases": "Falcons 猎鹰 单排"
+    },
+    {
+      "id": "collections-personal-comparison-packages-falcons-previews",
+      "path": "packages/falcons-previews.zip",
+      "nameZh": "科隆单排-10人.zip",
+      "origin": {
+        "file": "个人签名合集/个人对照图/科隆单排-10人.zip",
+        "sha256": "115b48278f037d6e84d29baa4e4d10e31f4a93cf3a20042b33c183aa5115a591"
+      },
+      "entries": [
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-l4rge.png",
+          "previous": "01-L4rGE-科隆.png",
+          "bytes": 1233163,
+          "crc32": "862566e4",
+          "sha256": "19b91fbc265d00adb43c75861532367057f7e05bf3b1d658c0c3d04c051dee0d",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-l4rge"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-c.png",
+          "previous": "02-3kcat-科隆.png",
+          "bytes": 1233578,
+          "crc32": "cdc48a4e",
+          "sha256": "9f38264ae4a56ab358a4155910f12f1b295b80af8d12adc04eb8fb53242569a6",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-c"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-d.png",
+          "previous": "03-签名D-科隆.png",
+          "bytes": 1228064,
+          "crc32": "b0bcb2d5",
+          "sha256": "e0056591e383ba5a645b8c49edaafc1d02a32b1a5b3510774e199fe3fb44412c",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-d"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-e.png",
+          "previous": "04-Reverser-科隆.png",
+          "bytes": 1224904,
+          "crc32": "fab3a869",
+          "sha256": "764a26bb136c099f3e935959bfb9cd42d09126f58eb5cd1310fc339e0cfcc6cd",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-e"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-original.png",
+          "previous": "05-三千猫-科隆.png",
+          "bytes": 1232542,
+          "crc32": "f84c9fbb",
+          "sha256": "b5adf130896a3e1fcbbcec5e5904ad6903cbb898cf68fcd2e1378316ff419993",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-original"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-a.png",
+          "previous": "06-签名A-科隆.png",
+          "bytes": 1237922,
+          "crc32": "09d16fe5",
+          "sha256": "2ca98fe0aab28c9412057c1d21206a1d860d391b0c6bf9d493b5eaa894b1596a",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-a"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-b.png",
+          "previous": "07-签名B-科隆.png",
+          "bytes": 1222935,
+          "crc32": "c0d1a73e",
+          "sha256": "a304c23f373b359d89451c7c9097033a4978c2e1f75bf56eef094f78d5df8204",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-b"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-f.png",
+          "previous": "08-feng-科隆.png",
+          "bytes": 1239658,
+          "crc32": "d3288212",
+          "sha256": "6ec70671340aab592aed4af805341c22d5712cc613ca53dfd90f6d6247494dff",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-f"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-g.png",
+          "previous": "09-apostata-科隆.png",
+          "bytes": 1233976,
+          "crc32": "20dea5bb",
+          "sha256": "40e452b4af20b5e27fa191868e337f9a64f17c910d9adb75e363f00a429ce441",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-g"
+        },
+        {
+          "path": "collections/personal-comparison/previews/individual/falcons-signature-h.png",
+          "previous": "10-签名H-科隆.png",
+          "bytes": 1234672,
+          "crc32": "532a881d",
+          "sha256": "056b3c5c5eff606e7c5a30a402846ece4eea5ed537c56fedf4072de7889d3956",
+          "unitId": "collections-personal-comparison",
+          "assetId": "collections-personal-comparison-previews-individual-falcons-signature-h"
+        }
+      ],
+      "bytes": 12323698,
+      "sha256": "0411267435588b8690a5fe7bb31d2a0b893db35d6d4abf546258e41d05ecefba",
+      "role": "package",
+      "expected": 10
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-l4rge",
+      "path": "previews/individual/double-l4rge.png",
+      "nameZh": "01-L4rGE-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/01-L4rGE-重燃与浸蓝.png"
+      },
+      "bytes": 2753397,
+      "sha256": "ac188e01503d0e9030a9ab0706f631e8de6868456c50b22d66b931b4d83dd666",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-c",
+      "path": "previews/individual/double-signature-c.png",
+      "nameZh": "02-3kcat-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-c",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/02-3kcat-重燃与浸蓝.png"
+      },
+      "bytes": 2738138,
+      "sha256": "35f558059d60062a1fdc5c3891aa878d3d69208c1a2f25b51d30f00eeb0fd6e2",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-d",
+      "path": "previews/individual/double-signature-d.png",
+      "nameZh": "03-签名D-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-d",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/03-签名D-重燃与浸蓝.png"
+      },
+      "bytes": 2714576,
+      "sha256": "2ca93460465dee48b1209535a91fb4c1571e2224e7099c6cfd8eced3035f5dd7",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-e",
+      "path": "previews/individual/double-signature-e.png",
+      "nameZh": "04-Reverser-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-e",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/04-Reverser-重燃与浸蓝.png"
+      },
+      "bytes": 2729550,
+      "sha256": "690e49485d5cbce37dc26092d517611bd085dd89ba85ac4b57a1367ab12ee7b2",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-original",
+      "path": "previews/individual/double-signature-original.png",
+      "nameZh": "05-三千猫-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-original",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/05-三千猫-重燃与浸蓝.png"
+      },
+      "bytes": 2739843,
+      "sha256": "19f67a295fcb14651b4da01caf231d74df270e4d84bb1aa33b251f110711b63e",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-a",
+      "path": "previews/individual/double-signature-a.png",
+      "nameZh": "06-签名A-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-a",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/06-签名A-重燃与浸蓝.png"
+      },
+      "bytes": 2738208,
+      "sha256": "935e0233a6518805a7e38277793c940743e362f97b46da2c68b86d302f69916b",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-b",
+      "path": "previews/individual/double-signature-b.png",
+      "nameZh": "07-签名B-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-b",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/07-签名B-重燃与浸蓝.png"
+      },
+      "bytes": 2733554,
+      "sha256": "5109d8eaa6ed42e959b005803c03c5d0cae40150b09b84a58643ca9587a07c20",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-f",
+      "path": "previews/individual/double-signature-f.png",
+      "nameZh": "08-feng-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-f",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/08-feng-重燃与浸蓝.png"
+      },
+      "bytes": 2753983,
+      "sha256": "e09b2668daa131ba1bfb89f43459dac4a8c5bfcee2c7f96a4de1f23ed540e206",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-g",
+      "path": "previews/individual/double-signature-g.png",
+      "nameZh": "09-apostata-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-g",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/09-apostata-重燃与浸蓝.png"
+      },
+      "bytes": 2750383,
+      "sha256": "779ca2440a1f6f90046934d3f2f79828c96bed4823802bc4745564ba28b08cba",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-signature-h",
+      "path": "previews/individual/double-signature-h.png",
+      "nameZh": "10-签名H-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "signature-h",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/10-签名H-重燃与浸蓝.png"
+      },
+      "bytes": 2733011,
+      "sha256": "9eb3d7a38cf37356ca03850a13938919f6b3cf2eceafde64e5476a24d94cee3c",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    },
+    {
+      "id": "collections-personal-comparison-previews-individual-double-a1gae",
+      "path": "previews/individual/double-a1gae.png",
+      "nameZh": "11-A1gae-重燃与浸蓝.png",
+      "role": "individual",
+      "scene": "double",
+      "subjectId": "a1gae",
+      "origin": {
+        "file": "个人签名合集/个人对照图/重燃与浸蓝/11-A1gae-重燃与浸蓝.png"
+      },
+      "bytes": 3455689,
+      "sha256": "5e1d12239dfc9f771f66b602d0e5dff42b2d09c623042e5f23f4ad42c5f21e7a",
+      "width": 1840,
+      "height": 1040,
+      "aliases": "双排"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "a1gae",
+      "nameZh": "A1gae",
+      "aliases": []
+    },
+    {
+      "id": "l4rge",
+      "nameZh": "L4rGE",
+      "aliases": [
+        "连锋"
+      ]
+    },
+    {
+      "id": "signature-a",
+      "nameZh": "签名 A",
+      "aliases": [
+        "A"
+      ]
+    },
+    {
+      "id": "signature-b",
+      "nameZh": "签名 B",
+      "aliases": [
+        "B",
+        "No1Ta"
+      ]
+    },
+    {
+      "id": "signature-c",
+      "nameZh": "3kcat",
+      "aliases": [
+        "签名 C",
+        "C"
+      ]
+    },
+    {
+      "id": "signature-d",
+      "nameZh": "签名 D",
+      "aliases": [
+        "D"
+      ]
+    },
+    {
+      "id": "signature-e",
+      "nameZh": "Reverser",
+      "aliases": [
+        "签名 E",
+        "E"
+      ]
+    },
+    {
+      "id": "signature-f",
+      "nameZh": "feng",
+      "aliases": [
+        "签名 F",
+        "F"
+      ]
+    },
+    {
+      "id": "signature-g",
+      "nameZh": "apostata",
+      "aliases": [
+        "签名 G",
+        "G"
+      ]
+    },
+    {
+      "id": "signature-h",
+      "nameZh": "签名 H",
+      "aliases": [
+        "H"
+      ]
+    },
+    {
+      "id": "signature-original",
+      "nameZh": "三千猫",
+      "aliases": [
+        "专属签名",
+        "原版"
+      ]
+    }
+  ],
+  "scenes": [
+    "double",
+    "falcons",
+    "triple"
+  ],
+  "finishes": [],
+  "variants": [],
+  "references": [
+    {
+      "unitId": "collections-multi-series",
+      "assetId": "collections-multi-series-prints-glitter-indigo-signature-c-glitter"
+    }
+  ],
+  "display": {
+    "id": "sheets",
+    "category": "专题合集",
+    "title": "个人签名对照",
+    "subtitle": "双排 11 张 · 三排 7 人 · 科隆单排 10 人",
+    "note": "双排第 11 张为 A1gae，11 张合集包含此前的十人版。三排含科隆的前七人，单排为 Falcons 十人。FaZe 单排见战队系列。",
+    "color": "#5fc2bc",
+    "proofRef": {
+      "unitId": "collections-personal-comparison",
+      "assetId": "collections-personal-comparison-previews-individual-triple-l4rge"
+    },
+    "coverRefs": [
+      {
+        "unitId": "collections-multi-series",
+        "assetId": "collections-multi-series-prints-glitter-indigo-signature-c-glitter"
+      }
+    ],
+    "aliases": [
+      "对照图",
+      "个人签名合集"
+    ]
+  },
+  "prints": []
+}

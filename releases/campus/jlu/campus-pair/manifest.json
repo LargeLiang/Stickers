@@ -1,0 +1,661 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "campus-jlu-campus-pair",
+  "groupIds": [
+    "jlu-duo"
+  ],
+  "nameZh": "吉林大学 · 校园双景",
+  "aliases": [
+    "JLU",
+    "吉大"
+  ],
+  "assets": [
+    {
+      "id": "campus-jlu-campus-pair-packages-jlu-double",
+      "path": "packages/jlu-double.zip",
+      "nameZh": "吉林大学-校园双景-16张透明印花.zip",
+      "origin": {
+        "file": "吉林大学/校园双景/吉林大学-校园双景-16张透明印花.zip",
+        "sha256": "7adcea62afee12bf1aac5f217ba9b649797f9dab2b0b9c4c2796de67365cfdfd"
+      },
+      "entries": [
+        {
+          "path": "campus/jlu/campus-pair/prints/paper/jlu-palace-signature-b-paper.png",
+          "previous": "吉林大学-地质宫-01-No1Ta-普通.png",
+          "bytes": 4837746,
+          "crc32": "5c277557",
+          "sha256": "32303dd062a718f1ea423eb7aabe2fd691b94ac22b048d218dd419c5f6871230",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-paper-jlu-palace-signature-b-paper"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/glitter/jlu-palace-signature-b-glitter.png",
+          "previous": "吉林大学-地质宫-01-No1Ta-闪亮.png",
+          "bytes": 6827044,
+          "crc32": "bdc7221c",
+          "sha256": "baf28427159259970b96d4efa95d3d7edb097c040d35a1cf4ce809d438cdc7e3",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-glitter-jlu-palace-signature-b-glitter"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/holo/jlu-palace-signature-b-holo.png",
+          "previous": "吉林大学-地质宫-01-No1Ta-全息.png",
+          "bytes": 5964184,
+          "crc32": "1418512a",
+          "sha256": "5b82b84c65cc6dfb21b8d7aa413178a5cd7c66939a46e9ca92c05b51f0917b16",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-holo-jlu-palace-signature-b-holo"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/gold/jlu-palace-signature-b-gold.png",
+          "previous": "吉林大学-地质宫-01-No1Ta-金色.png",
+          "bytes": 5955228,
+          "crc32": "934509f9",
+          "sha256": "cd20e088ab15e5fbcf1e6bd4b8fefaeacfb96788692910c9cd800ca16a6409d3",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-b-gold"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/paper/jlu-palace-signature-f-paper.png",
+          "previous": "吉林大学-地质宫-02-feng-普通.png",
+          "bytes": 4874613,
+          "crc32": "f9cdfb93",
+          "sha256": "5cc31e9fa1cdc234780e50dba181dd0cfdf24fb61ebf932c55857e552ebb6976",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-paper-jlu-palace-signature-f-paper"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/glitter/jlu-palace-signature-f-glitter.png",
+          "previous": "吉林大学-地质宫-02-feng-闪亮.png",
+          "bytes": 6848611,
+          "crc32": "2e8c65ea",
+          "sha256": "b17affe410bf7c8670984e908a16248a81d148833be3fd63f051feac01d8e84a",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-glitter-jlu-palace-signature-f-glitter"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/holo/jlu-palace-signature-f-holo.png",
+          "previous": "吉林大学-地质宫-02-feng-全息.png",
+          "bytes": 6046089,
+          "crc32": "147a6c4f",
+          "sha256": "500d23da1bb8cbba124a31b46928e0ecebe14eee468aa6065a6bb20835341d1e",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-holo-jlu-palace-signature-f-holo"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/gold/jlu-palace-signature-f-gold.png",
+          "previous": "吉林大学-地质宫-02-feng-金色.png",
+          "bytes": 6075457,
+          "crc32": "c0082ace",
+          "sha256": "4ad4d693cf67733719ab7fce72f74be260abace801e7e7a9a4fa9950e69308b1",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-f-gold"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/paper/jlu-lakes-signature-b-paper.png",
+          "previous": "吉林大学-清晏双湖-01-No1Ta-普通.png",
+          "bytes": 4893124,
+          "crc32": "7942e337",
+          "sha256": "fecaa0cb01fe5d113f79ae3a6985d86526c1cfe61e5c6723d3d51a6b3a8f1c63",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-paper-jlu-lakes-signature-b-paper"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/glitter/jlu-lakes-signature-b-glitter.png",
+          "previous": "吉林大学-清晏双湖-01-No1Ta-闪亮.png",
+          "bytes": 6761047,
+          "crc32": "8a13e68b",
+          "sha256": "37e9ad4982e4a97b1cd06bc551c56aa9ae49498984da48a81fcb1a0dcc5eb48b",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-glitter-jlu-lakes-signature-b-glitter"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/holo/jlu-lakes-signature-b-holo.png",
+          "previous": "吉林大学-清晏双湖-01-No1Ta-全息.png",
+          "bytes": 5977622,
+          "crc32": "91320ddb",
+          "sha256": "ab5fbe13c670904906eba6462549d6846b3a7891703d428792f136971e8ebfc6",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-holo-jlu-lakes-signature-b-holo"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/gold/jlu-lakes-signature-b-gold.png",
+          "previous": "吉林大学-清晏双湖-01-No1Ta-金色.png",
+          "bytes": 5912290,
+          "crc32": "dcf5e9db",
+          "sha256": "8ef89b4063c062c23665d1eeddec6e461565a2695d714294f25a6aa00f1cc9d2",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-b-gold"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/paper/jlu-lakes-signature-f-paper.png",
+          "previous": "吉林大学-清晏双湖-02-feng-普通.png",
+          "bytes": 4863199,
+          "crc32": "2be3a9ad",
+          "sha256": "5edd41fb6c35f71cd71515bf815e5efaa3e068cf02450bcd416bf187527edcf8",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-paper-jlu-lakes-signature-f-paper"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/glitter/jlu-lakes-signature-f-glitter.png",
+          "previous": "吉林大学-清晏双湖-02-feng-闪亮.png",
+          "bytes": 6699744,
+          "crc32": "a369b71b",
+          "sha256": "d7e0144b6708b520223adb0ab520766102064c12fa282b07274a7ab3431067ff",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-glitter-jlu-lakes-signature-f-glitter"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/holo/jlu-lakes-signature-f-holo.png",
+          "previous": "吉林大学-清晏双湖-02-feng-全息.png",
+          "bytes": 5974524,
+          "crc32": "80bf2b20",
+          "sha256": "3674b7bd44b4a3ec2ee0902122e1e406fcd907b93dc5274ad9be3b69e0d8a856",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-holo-jlu-lakes-signature-f-holo"
+        },
+        {
+          "path": "campus/jlu/campus-pair/prints/gold/jlu-lakes-signature-f-gold.png",
+          "previous": "吉林大学-清晏双湖-02-feng-金色.png",
+          "bytes": 5914357,
+          "crc32": "0dad25a9",
+          "sha256": "bf52dd3d91e5f9f93d7f040a4f9fd47ec1202115ff96f0b9026fb87285d78e74",
+          "unitId": "campus-jlu-campus-pair",
+          "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-f-gold"
+        }
+      ],
+      "bytes": 94428277,
+      "sha256": "88a095c61cac3ff162cdeb9937a6eef41d3559886722b0d8162db5d6272b8e64",
+      "role": "package",
+      "expected": 16
+    },
+    {
+      "id": "campus-jlu-campus-pair-previews-overview",
+      "path": "previews/overview.png",
+      "nameZh": "吉林大学-校园双景-双人预览.png",
+      "role": "preview-overview",
+      "origin": {
+        "file": "吉林大学/校园双景/吉林大学-校园双景-双人预览.png"
+      },
+      "bytes": 4404078,
+      "sha256": "a1f5bd373c728b418e2ee83234060cf672e6f2bce04aa57218c325b1e8b77032",
+      "width": 1960,
+      "height": 1770
+    },
+    {
+      "id": "campus-jlu-campus-pair-previews-finishes",
+      "path": "previews/finishes.png",
+      "nameZh": "吉林大学-校园双景-四档对照.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "吉林大学/校园双景/吉林大学-校园双景-四档对照.png"
+      },
+      "bytes": 8051230,
+      "sha256": "6af95b648bf027ef743cce0cf3e4543c02a4fe3a40c3ec7e75ebf62d8fa8544e",
+      "width": 2460,
+      "height": 2432
+    },
+    {
+      "id": "campus-jlu-campus-pair-viewer",
+      "path": "viewer.html",
+      "nameZh": "吉林大学-校园双景.html",
+      "role": "viewer",
+      "origin": {
+        "file": "吉林大学/校园双景/吉林大学-校园双景.html"
+      },
+      "bytes": 204431,
+      "sha256": "e58a568f9614a23c0d83d33eea5878d4d244e8045a73d8623fd43842067ab7ee"
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-holo-jlu-palace-signature-b-holo",
+      "path": "prints/holo/jlu-palace-signature-b-holo.png",
+      "nameZh": "吉林大学-地质宫-01-No1Ta-全息.png",
+      "role": "print",
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-地质宫-01-No1Ta-全息.png"
+      },
+      "bytes": 5964184,
+      "sha256": "5b82b84c65cc6dfb21b8d7aa413178a5cd7c66939a46e9ca92c05b51f0917b16",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-paper-jlu-palace-signature-b-paper",
+      "path": "prints/paper/jlu-palace-signature-b-paper.png",
+      "nameZh": "吉林大学-地质宫-01-No1Ta-普通.png",
+      "role": "print",
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-地质宫-01-No1Ta-普通.png"
+      },
+      "bytes": 4837746,
+      "sha256": "32303dd062a718f1ea423eb7aabe2fd691b94ac22b048d218dd419c5f6871230",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-b-gold",
+      "path": "prints/gold/jlu-palace-signature-b-gold.png",
+      "nameZh": "吉林大学-地质宫-01-No1Ta-金色.png",
+      "role": "print",
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-地质宫-01-No1Ta-金色.png"
+      },
+      "bytes": 5955228,
+      "sha256": "cd20e088ab15e5fbcf1e6bd4b8fefaeacfb96788692910c9cd800ca16a6409d3",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-glitter-jlu-palace-signature-b-glitter",
+      "path": "prints/glitter/jlu-palace-signature-b-glitter.png",
+      "nameZh": "吉林大学-地质宫-01-No1Ta-闪亮.png",
+      "role": "print",
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-地质宫-01-No1Ta-闪亮.png"
+      },
+      "bytes": 6827044,
+      "sha256": "baf28427159259970b96d4efa95d3d7edb097c040d35a1cf4ce809d438cdc7e3",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-holo-jlu-palace-signature-f-holo",
+      "path": "prints/holo/jlu-palace-signature-f-holo.png",
+      "nameZh": "吉林大学-地质宫-02-feng-全息.png",
+      "role": "print",
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-地质宫-02-feng-全息.png"
+      },
+      "bytes": 6046089,
+      "sha256": "500d23da1bb8cbba124a31b46928e0ecebe14eee468aa6065a6bb20835341d1e",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-paper-jlu-palace-signature-f-paper",
+      "path": "prints/paper/jlu-palace-signature-f-paper.png",
+      "nameZh": "吉林大学-地质宫-02-feng-普通.png",
+      "role": "print",
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-地质宫-02-feng-普通.png"
+      },
+      "bytes": 4874613,
+      "sha256": "5cc31e9fa1cdc234780e50dba181dd0cfdf24fb61ebf932c55857e552ebb6976",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-f-gold",
+      "path": "prints/gold/jlu-palace-signature-f-gold.png",
+      "nameZh": "吉林大学-地质宫-02-feng-金色.png",
+      "role": "print",
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-地质宫-02-feng-金色.png"
+      },
+      "bytes": 6075457,
+      "sha256": "4ad4d693cf67733719ab7fce72f74be260abace801e7e7a9a4fa9950e69308b1",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-glitter-jlu-palace-signature-f-glitter",
+      "path": "prints/glitter/jlu-palace-signature-f-glitter.png",
+      "nameZh": "吉林大学-地质宫-02-feng-闪亮.png",
+      "role": "print",
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-地质宫-02-feng-闪亮.png"
+      },
+      "bytes": 6848611,
+      "sha256": "b17affe410bf7c8670984e908a16248a81d148833be3fd63f051feac01d8e84a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-holo-jlu-lakes-signature-b-holo",
+      "path": "prints/holo/jlu-lakes-signature-b-holo.png",
+      "nameZh": "吉林大学-清晏双湖-01-No1Ta-全息.png",
+      "role": "print",
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-清晏双湖-01-No1Ta-全息.png"
+      },
+      "bytes": 5977622,
+      "sha256": "ab5fbe13c670904906eba6462549d6846b3a7891703d428792f136971e8ebfc6",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-paper-jlu-lakes-signature-b-paper",
+      "path": "prints/paper/jlu-lakes-signature-b-paper.png",
+      "nameZh": "吉林大学-清晏双湖-01-No1Ta-普通.png",
+      "role": "print",
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-清晏双湖-01-No1Ta-普通.png"
+      },
+      "bytes": 4893124,
+      "sha256": "fecaa0cb01fe5d113f79ae3a6985d86526c1cfe61e5c6723d3d51a6b3a8f1c63",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-b-gold",
+      "path": "prints/gold/jlu-lakes-signature-b-gold.png",
+      "nameZh": "吉林大学-清晏双湖-01-No1Ta-金色.png",
+      "role": "print",
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-清晏双湖-01-No1Ta-金色.png"
+      },
+      "bytes": 5912290,
+      "sha256": "8ef89b4063c062c23665d1eeddec6e461565a2695d714294f25a6aa00f1cc9d2",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-glitter-jlu-lakes-signature-b-glitter",
+      "path": "prints/glitter/jlu-lakes-signature-b-glitter.png",
+      "nameZh": "吉林大学-清晏双湖-01-No1Ta-闪亮.png",
+      "role": "print",
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-清晏双湖-01-No1Ta-闪亮.png"
+      },
+      "bytes": 6761047,
+      "sha256": "37e9ad4982e4a97b1cd06bc551c56aa9ae49498984da48a81fcb1a0dcc5eb48b",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-holo-jlu-lakes-signature-f-holo",
+      "path": "prints/holo/jlu-lakes-signature-f-holo.png",
+      "nameZh": "吉林大学-清晏双湖-02-feng-全息.png",
+      "role": "print",
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-清晏双湖-02-feng-全息.png"
+      },
+      "bytes": 5974524,
+      "sha256": "3674b7bd44b4a3ec2ee0902122e1e406fcd907b93dc5274ad9be3b69e0d8a856",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-paper-jlu-lakes-signature-f-paper",
+      "path": "prints/paper/jlu-lakes-signature-f-paper.png",
+      "nameZh": "吉林大学-清晏双湖-02-feng-普通.png",
+      "role": "print",
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-清晏双湖-02-feng-普通.png"
+      },
+      "bytes": 4863199,
+      "sha256": "5edd41fb6c35f71cd71515bf815e5efaa3e068cf02450bcd416bf187527edcf8",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-f-gold",
+      "path": "prints/gold/jlu-lakes-signature-f-gold.png",
+      "nameZh": "吉林大学-清晏双湖-02-feng-金色.png",
+      "role": "print",
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-清晏双湖-02-feng-金色.png"
+      },
+      "bytes": 5914357,
+      "sha256": "bf52dd3d91e5f9f93d7f040a4f9fd47ec1202115ff96f0b9026fb87285d78e74",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-jlu-campus-pair-prints-glitter-jlu-lakes-signature-f-glitter",
+      "path": "prints/glitter/jlu-lakes-signature-f-glitter.png",
+      "nameZh": "吉林大学-清晏双湖-02-feng-闪亮.png",
+      "role": "print",
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "吉林大学/校园双景/透明印花/吉林大学-清晏双湖-02-feng-闪亮.png"
+      },
+      "bytes": 6699744,
+      "sha256": "d7e0144b6708b520223adb0ab520766102064c12fa282b07274a7ab3431067ff",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "signature-b",
+      "nameZh": "签名 B",
+      "aliases": [
+        "B",
+        "No1Ta"
+      ]
+    },
+    {
+      "id": "signature-f",
+      "nameZh": "feng",
+      "aliases": [
+        "签名 F",
+        "F"
+      ]
+    }
+  ],
+  "scenes": [
+    "jlu-lakes",
+    "jlu-palace"
+  ],
+  "finishes": [
+    "glitter",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [],
+  "references": [],
+  "display": {
+    "id": "jlu-duo",
+    "category": "校园系列",
+    "title": "吉林大学 · 校园双景",
+    "subtitle": "地质宫与清晏双湖 · 16 张印花",
+    "note": "No1Ta 与 feng 的两套校园图案。清晏双湖中，晏湖朝日与清湖月夜各配一枚签名。",
+    "color": "#16c7c5",
+    "proofRef": {
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-previews-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "campus-jlu-campus-pair",
+        "assetId": "campus-jlu-campus-pair-prints-holo-jlu-lakes-signature-f-holo"
+      },
+      {
+        "unitId": "campus-jlu-campus-pair",
+        "assetId": "campus-jlu-campus-pair-prints-paper-jlu-palace-signature-b-paper"
+      },
+      {
+        "unitId": "campus-jlu-campus-pair",
+        "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-b-gold"
+      }
+    ],
+    "aliases": [
+      "JLU",
+      "吉大"
+    ],
+    "editorId": "jlu-duo"
+  },
+  "editorId": "jlu-duo",
+  "prints": [
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "finish": "holo",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-holo-jlu-palace-signature-b-holo"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "finish": "paper",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-paper-jlu-palace-signature-b-paper"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-b-gold"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-b",
+      "finish": "glitter",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-glitter-jlu-palace-signature-b-glitter"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "finish": "holo",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-holo-jlu-palace-signature-f-holo"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "finish": "paper",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-paper-jlu-palace-signature-f-paper"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-palace-signature-f-gold"
+    },
+    {
+      "scene": "jlu-palace",
+      "subjectId": "signature-f",
+      "finish": "glitter",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-glitter-jlu-palace-signature-f-glitter"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "finish": "holo",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-holo-jlu-lakes-signature-b-holo"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "finish": "paper",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-paper-jlu-lakes-signature-b-paper"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-b-gold"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-b",
+      "finish": "glitter",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-glitter-jlu-lakes-signature-b-glitter"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "finish": "holo",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-holo-jlu-lakes-signature-f-holo"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "finish": "paper",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-paper-jlu-lakes-signature-f-paper"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "finish": "gold",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-gold-jlu-lakes-signature-f-gold"
+    },
+    {
+      "scene": "jlu-lakes",
+      "subjectId": "signature-f",
+      "finish": "glitter",
+      "unitId": "campus-jlu-campus-pair",
+      "assetId": "campus-jlu-campus-pair-prints-glitter-jlu-lakes-signature-f-glitter"
+    }
+  ]
+}

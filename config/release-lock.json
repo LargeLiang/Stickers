@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "manifestSha256": "56cabca437004053c88d54523789add026bec0f4a31303d5aa58a9cae082fb1b",
+  "evidence": {
+    "baseline.json": "ae4e5f36deb64b6d5d276eda28a285168795b61dccd4c68470f97fa88c79b1e4",
+    "candidate-check.json": "4fd300c36978a2d826b84fcabfbfdd2d9932fe368e49cae442721ddffd115cd8",
+    "migration-map.csv": "fa074fa1a365d299ea0c99b3bf43c051fb94af3f4bc1eeb6c3ecbec80071939b",
+    "pilot-check.json": "df2c0f8909d97311e570ae6afbf6e4eb4f27741549377c86b9b04460ab8c50f2",
+    "rollback-test.json": "020ca6fb0d775bf4ef65158ac6f4eb19c63e8aeee4e53b6210d55aa62e9838c9",
+    "source-inventory.json": "b7fd7d3d66753d3925c267b582d0faaecf58a4f8cb32da259d04ab30095aef34",
+    "source-map.json": "2c3c0ea2f893091b791bea996561216ceb2a89b7ce706d33f22b0209d3902078"
+  }
+}

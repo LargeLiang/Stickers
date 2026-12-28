@@ -1,0 +1,1670 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "personal-l4rge",
+  "groupIds": [
+    "l4rge"
+  ],
+  "nameZh": "L4rGE · 连锋",
+  "aliases": [],
+  "assets": [
+    {
+      "id": "personal-l4rge-packages-alternate-prints",
+      "path": "packages/alternate-prints.zip",
+      "nameZh": "L4rGE-24张透明印花.zip",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "sha256": "970f5cccd209f54f3ffd96a3b17b6c259abd70a8b21a7677944d61e7bba0c6e9"
+      },
+      "entries": [
+        {
+          "path": "personal/l4rge/prints/paper/re-ignition-l4rge-slant-paper.png",
+          "previous": "L4rGE-斜锋/重燃测试作战-01-L4rGE-斜锋-普通.png",
+          "bytes": 4089914,
+          "crc32": "0c365b06",
+          "sha256": "687a5227277eb59ae1c21274fbd7236beafcecbb8a1ab84c1fd7d518ae783b3d",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-paper-re-ignition-l4rge-slant-paper"
+        },
+        {
+          "path": "personal/l4rge/prints/glitter/re-ignition-l4rge-slant-glitter.png",
+          "previous": "L4rGE-斜锋/重燃测试作战-01-L4rGE-斜锋-闪亮.png",
+          "bytes": 5814234,
+          "crc32": "81753c5a",
+          "sha256": "b2f907f572e2b69842dad8cec1e99006dd5ef36c4c2b0d569da5d180e17458de",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-glitter-re-ignition-l4rge-slant-glitter"
+        },
+        {
+          "path": "personal/l4rge/prints/holo/re-ignition-l4rge-slant-holo.png",
+          "previous": "L4rGE-斜锋/重燃测试作战-01-L4rGE-斜锋-全息.png",
+          "bytes": 5232004,
+          "crc32": "7876a688",
+          "sha256": "c74fff2c6f34aac7c4c9b70aedd05456627a8f887380a8df4bbab9c569b30caf",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-slant-holo"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/re-ignition-l4rge-slant-gold.png",
+          "previous": "L4rGE-斜锋/重燃测试作战-01-L4rGE-斜锋-金色.png",
+          "bytes": 5983225,
+          "crc32": "5be8ec2d",
+          "sha256": "5a8d76677514c9aa7a10290ac3ad19fbabdc2a28eaf4c499eecb7f80bd500c71",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-slant-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/paper/indigo-l4rge-slant-paper.png",
+          "previous": "L4rGE-斜锋/浸蓝测试作战-02-L4rGE-斜锋-普通.png",
+          "bytes": 3857678,
+          "crc32": "41322a69",
+          "sha256": "344de77d51071518337ba71a330d03c5c9992c649e607e72c8a825820a53d374",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-paper-indigo-l4rge-slant-paper"
+        },
+        {
+          "path": "personal/l4rge/prints/glitter/indigo-l4rge-slant-glitter.png",
+          "previous": "L4rGE-斜锋/浸蓝测试作战-02-L4rGE-斜锋-闪亮.png",
+          "bytes": 5233266,
+          "crc32": "b1169d56",
+          "sha256": "75a9e7853ed48d50c2c926634ccd19a5ba8e1b9c9b5c169b8dc73c69cf59712a",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-glitter-indigo-l4rge-slant-glitter"
+        },
+        {
+          "path": "personal/l4rge/prints/holo/indigo-l4rge-slant-holo.png",
+          "previous": "L4rGE-斜锋/浸蓝测试作战-02-L4rGE-斜锋-全息.png",
+          "bytes": 4861208,
+          "crc32": "f35845dd",
+          "sha256": "ed2d79d54c525eb19f3d6ef8bc52aff98ce33de79a932b97742eb3a92f4c3e82",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-holo-indigo-l4rge-slant-holo"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/indigo-l4rge-slant-gold.png",
+          "previous": "L4rGE-斜锋/浸蓝测试作战-02-L4rGE-斜锋-金色.png",
+          "bytes": 5475078,
+          "crc32": "c69f291d",
+          "sha256": "b0d4a54125e40f2ee22d3cd8a3bec049dbb5c8062674ff7428ba48a482bf9328",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-indigo-l4rge-slant-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/paper/re-ignition-l4rge-loop-paper.png",
+          "previous": "L4rGE-回环/重燃测试作战-01-L4rGE-回环-普通.png",
+          "bytes": 4096709,
+          "crc32": "284043cb",
+          "sha256": "19ea0317e3b7df4d5643c661bffeefe30d186248eec7ec8b863f90078de66a3d",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-paper-re-ignition-l4rge-loop-paper"
+        },
+        {
+          "path": "personal/l4rge/prints/glitter/re-ignition-l4rge-loop-glitter.png",
+          "previous": "L4rGE-回环/重燃测试作战-01-L4rGE-回环-闪亮.png",
+          "bytes": 5841125,
+          "crc32": "48d1fd5c",
+          "sha256": "113259ebd57664141e29d0154bf5ee9caa7a0c76e982a00ec186cb78c5438829",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-glitter-re-ignition-l4rge-loop-glitter"
+        },
+        {
+          "path": "personal/l4rge/prints/holo/re-ignition-l4rge-loop-holo.png",
+          "previous": "L4rGE-回环/重燃测试作战-01-L4rGE-回环-全息.png",
+          "bytes": 5242679,
+          "crc32": "c39352d4",
+          "sha256": "5675fcf181eb9a6663606252aba5b389456e4390eafa5c6561c10ec3705768c2",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-loop-holo"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/re-ignition-l4rge-loop-gold.png",
+          "previous": "L4rGE-回环/重燃测试作战-01-L4rGE-回环-金色.png",
+          "bytes": 5984965,
+          "crc32": "5dfa9ed8",
+          "sha256": "2563a3873f6ae83b4ae4de401cc7f2b8d311bc3d980f30c30424225aaeab3aea",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-loop-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/paper/indigo-l4rge-loop-paper.png",
+          "previous": "L4rGE-回环/浸蓝测试作战-02-L4rGE-回环-普通.png",
+          "bytes": 3864002,
+          "crc32": "1cc774e2",
+          "sha256": "4f81e13f4e1e7d30204f790358280f881a9a68c3fb4f1c388cf2a0f379b9be74",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-paper-indigo-l4rge-loop-paper"
+        },
+        {
+          "path": "personal/l4rge/prints/glitter/indigo-l4rge-loop-glitter.png",
+          "previous": "L4rGE-回环/浸蓝测试作战-02-L4rGE-回环-闪亮.png",
+          "bytes": 5266085,
+          "crc32": "2e15d462",
+          "sha256": "de3a83da5b78294afec46687713fcd2a6fe0e58aaeb2535987a283e01c2901d0",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-glitter-indigo-l4rge-loop-glitter"
+        },
+        {
+          "path": "personal/l4rge/prints/holo/indigo-l4rge-loop-holo.png",
+          "previous": "L4rGE-回环/浸蓝测试作战-02-L4rGE-回环-全息.png",
+          "bytes": 4875245,
+          "crc32": "2ea00256",
+          "sha256": "b860375a58e8499fc3b4d128fcc3c2b92dd69e973cfcadc39dc486ed61bef998",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-holo-indigo-l4rge-loop-holo"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/indigo-l4rge-loop-gold.png",
+          "previous": "L4rGE-回环/浸蓝测试作战-02-L4rGE-回环-金色.png",
+          "bytes": 5482278,
+          "crc32": "bbdf70fb",
+          "sha256": "01fa51bc36260d5109330c0fa9385da87b054beed178bf7a9dcfcc0ae9f80e5f",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-indigo-l4rge-loop-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/paper/re-ignition-l4rge-flow-paper.png",
+          "previous": "L4rGE-流线/重燃测试作战-01-L4rGE-流线-普通.png",
+          "bytes": 4101680,
+          "crc32": "02eec01e",
+          "sha256": "0be2cc3ac9dc25b1125e8e08576258411458fd7b3a13a9a786f284aa16251ef8",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-paper-re-ignition-l4rge-flow-paper"
+        },
+        {
+          "path": "personal/l4rge/prints/glitter/re-ignition-l4rge-flow-glitter.png",
+          "previous": "L4rGE-流线/重燃测试作战-01-L4rGE-流线-闪亮.png",
+          "bytes": 5873647,
+          "crc32": "ef5032ab",
+          "sha256": "8f4944f0ece4a279ea0cb817b8e30a1bbc0bd3760c8d1859689f7166417c6d55",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-glitter-re-ignition-l4rge-flow-glitter"
+        },
+        {
+          "path": "personal/l4rge/prints/holo/re-ignition-l4rge-flow-holo.png",
+          "previous": "L4rGE-流线/重燃测试作战-01-L4rGE-流线-全息.png",
+          "bytes": 5255106,
+          "crc32": "066b6584",
+          "sha256": "ccab1f21ac19c8f1bd5197e0f74f9b373126dd7a73b13c51b0ceb62d4ad5b581",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-flow-holo"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/re-ignition-l4rge-flow-gold.png",
+          "previous": "L4rGE-流线/重燃测试作战-01-L4rGE-流线-金色.png",
+          "bytes": 5979214,
+          "crc32": "587d5be0",
+          "sha256": "63178cdb2b3ea5f4688a37f18f2c3ca066a98f359e9e14bc7a0c81867fae00f0",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-flow-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/paper/indigo-l4rge-flow-paper.png",
+          "previous": "L4rGE-流线/浸蓝测试作战-02-L4rGE-流线-普通.png",
+          "bytes": 3866382,
+          "crc32": "cc8909ac",
+          "sha256": "b6c9f51503beedffda39905df477f7adb12eddd7f42b370a1de1c9a85692b30a",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-paper-indigo-l4rge-flow-paper"
+        },
+        {
+          "path": "personal/l4rge/prints/glitter/indigo-l4rge-flow-glitter.png",
+          "previous": "L4rGE-流线/浸蓝测试作战-02-L4rGE-流线-闪亮.png",
+          "bytes": 5296318,
+          "crc32": "21e2c42b",
+          "sha256": "5167690232638f70d5afa5cd53c250bc3f2c198c3df0c1e82eeb91a1e0f0b3e2",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-glitter-indigo-l4rge-flow-glitter"
+        },
+        {
+          "path": "personal/l4rge/prints/holo/indigo-l4rge-flow-holo.png",
+          "previous": "L4rGE-流线/浸蓝测试作战-02-L4rGE-流线-全息.png",
+          "bytes": 4882001,
+          "crc32": "258112c3",
+          "sha256": "79d8abc188e1fe3a0767d8d2d4e91fd1ee4359931daa67d89008b1e1262955f0",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-holo-indigo-l4rge-flow-holo"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/indigo-l4rge-flow-gold.png",
+          "previous": "L4rGE-流线/浸蓝测试作战-02-L4rGE-流线-金色.png",
+          "bytes": 5472477,
+          "crc32": "42fb217d",
+          "sha256": "332924832eb73aa6143f3d7ce5dbcc52cd6857e2ccec8c79e8347125387f41e2",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-indigo-l4rge-flow-gold"
+        }
+      ],
+      "bytes": 121931142,
+      "sha256": "6220f9032b54a2a908ac98cab4641e4c5003da8272c65a13885b44eed3b6844a",
+      "role": "package",
+      "expected": 24
+    },
+    {
+      "id": "personal-l4rge-previews-variants",
+      "path": "previews/variants.png",
+      "nameZh": "L4rGE-三款签名.png",
+      "role": "preview-variants",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-三款签名.png"
+      },
+      "bytes": 1147424,
+      "sha256": "23692b7f0cd5a4fda803f81e5d25fe7c3986e845c853c109a8b4e7fa4c22b2a8",
+      "width": 1480,
+      "height": 1230
+    },
+    {
+      "id": "personal-l4rge-previews-slant-finishes",
+      "path": "previews/slant-finishes.png",
+      "nameZh": "L4rGE-斜锋-两期四档.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-斜锋-两期四档.png"
+      },
+      "bytes": 3449695,
+      "sha256": "ec5b49ee66b46dce447c9be40af0cb4f91440c94f6c6ad3051c44809e4931b3c",
+      "width": 1840,
+      "height": 1040
+    },
+    {
+      "id": "personal-l4rge-packages-alternate-ink",
+      "path": "packages/alternate-ink.zip",
+      "nameZh": "L4rGE-矢量与透明签名.zip",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-矢量与透明签名.zip",
+        "sha256": "e0ff198642bd7e1451b0adeb9a89aa8f00b04be64b05d81c5c95cdc85534c993"
+      },
+      "entries": [
+        {
+          "path": "personal/l4rge/ink/loop-white.png",
+          "previous": "L4rGE-回环-白.png",
+          "bytes": 178107,
+          "crc32": "1b7a9485",
+          "sha256": "89e8b823c6e38ebeff981ec581a371b075ba32a1489dc416e08b642edb0d549d",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-loop-white"
+        },
+        {
+          "path": "personal/l4rge/ink/loop-black.png",
+          "previous": "L4rGE-回环-黑.png",
+          "bytes": 169300,
+          "crc32": "4557e795",
+          "sha256": "8c24d03cbcb0c3367d35576f873233d1d10ae7df626a15924bf1dc8f5b9b6f9e",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-loop-black"
+        },
+        {
+          "path": "personal/l4rge/ink/loop-outline.svg",
+          "previous": "L4rGE-回环.svg",
+          "bytes": 1509,
+          "crc32": "23f2855e",
+          "sha256": "d79bdb3a84f6111b048267fd607bc355d113092f1bec4c4be96980cce977247c",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-loop-outline"
+        },
+        {
+          "path": "personal/l4rge/ink/slant-white.png",
+          "previous": "L4rGE-斜锋-白.png",
+          "bytes": 175665,
+          "crc32": "ba62cdbb",
+          "sha256": "270be1ac16e36183075b129dd77b00065c179b1a0ec05426f7f73b5b817a0c77",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-slant-white"
+        },
+        {
+          "path": "personal/l4rge/ink/slant-black.png",
+          "previous": "L4rGE-斜锋-黑.png",
+          "bytes": 167438,
+          "crc32": "cd097038",
+          "sha256": "295b0ea3428d38eaf3a161151199befd214cea484f9c46f0dd49f35c21f48c04",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-slant-black"
+        },
+        {
+          "path": "personal/l4rge/ink/slant-outline.svg",
+          "previous": "L4rGE-斜锋.svg",
+          "bytes": 1380,
+          "crc32": "7f14150f",
+          "sha256": "ae6144f4e96cc11ac3082939360e79aeaa82521c190cd15fb6837d377b5ab124",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-slant-outline"
+        },
+        {
+          "path": "personal/l4rge/ink/flow-white.png",
+          "previous": "L4rGE-流线-白.png",
+          "bytes": 147713,
+          "crc32": "66d50cbb",
+          "sha256": "a04e857c0ecae6f3a6bdd78a923036d315d10baf8f16809d95b611d1ae890ed3",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-flow-white"
+        },
+        {
+          "path": "personal/l4rge/ink/flow-black.png",
+          "previous": "L4rGE-流线-黑.png",
+          "bytes": 140526,
+          "crc32": "5163ab81",
+          "sha256": "e14552205fcb6f6c8ded4e3d739314efe92fc5135158b7be6e0bc99f6660f43a",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-flow-black"
+        },
+        {
+          "path": "personal/l4rge/ink/flow-outline.svg",
+          "previous": "L4rGE-流线.svg",
+          "bytes": 1448,
+          "crc32": "8a497f41",
+          "sha256": "cfdc9d2cf303a6bb17058524301015c384b6b1ad922fdccad3dd3d666d8ed4ac",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-flow-outline"
+        }
+      ],
+      "bytes": 984404,
+      "sha256": "e80537df164f58aece789ed4a8e205958a2c044d3d7f78a27600fd7f0b7274ac",
+      "role": "package",
+      "expected": 9
+    },
+    {
+      "id": "personal-l4rge-ink-replay",
+      "path": "ink/replay.html",
+      "nameZh": "L4rGE-连笔演示.html",
+      "role": "replay",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-连笔演示.html"
+      },
+      "bytes": 140475,
+      "sha256": "be4b217425b956978fc23a280f5410656364b7781e84d10537e08c7bb37a6c94"
+    },
+    {
+      "id": "personal-l4rge-packages-linked-prints",
+      "path": "packages/linked-prints.zip",
+      "nameZh": "L4rGE-连锋-8张透明印花.zip",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "sha256": "dd9d01630af787f8c09d775396f7697c2d61cfb105d0b347dd2b4a0656216573"
+      },
+      "entries": [
+        {
+          "path": "personal/l4rge/prints/paper/re-ignition-l4rge-paper.png",
+          "previous": "重燃测试作战-01-L4rGE-连锋-普通.png",
+          "bytes": 4118671,
+          "crc32": "fdc44681",
+          "sha256": "4cf7610f28f7f2194e94c7f566c3ccef1c22ba34a97c2f4d01df231a6a14de12",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-paper-re-ignition-l4rge-paper"
+        },
+        {
+          "path": "personal/l4rge/prints/glitter/re-ignition-l4rge-glitter.png",
+          "previous": "重燃测试作战-01-L4rGE-连锋-闪亮.png",
+          "bytes": 5865369,
+          "crc32": "0138d722",
+          "sha256": "d206f8d28088f528e39d72492d3932e79dbfc314bba8977b92de73972bf4aa6f",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-glitter-re-ignition-l4rge-glitter"
+        },
+        {
+          "path": "personal/l4rge/prints/holo/re-ignition-l4rge-holo.png",
+          "previous": "重燃测试作战-01-L4rGE-连锋-全息.png",
+          "bytes": 5269722,
+          "crc32": "4d5b7c10",
+          "sha256": "ef73ef49b17c08e3128c898fd2ac9bae697b0d619ecc6225ae2396c247f459d9",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-holo"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/re-ignition-l4rge-gold.png",
+          "previous": "重燃测试作战-01-L4rGE-连锋-金色.png",
+          "bytes": 6018334,
+          "crc32": "ab87b41d",
+          "sha256": "c1ffd6aa3510e4f654f76dfa15385ed55e18d1d43112a3d6cbf2ae36cfb7afdb",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-gold"
+        },
+        {
+          "path": "personal/l4rge/prints/paper/indigo-l4rge-paper.png",
+          "previous": "浸蓝测试作战-02-L4rGE-连锋-普通.png",
+          "bytes": 3900638,
+          "crc32": "7b76ca68",
+          "sha256": "9365ce379e9a553a8a4802a93bdc30a95cb83c314bb3a192554697a23b912639",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-paper-indigo-l4rge-paper"
+        },
+        {
+          "path": "personal/l4rge/prints/glitter/indigo-l4rge-glitter.png",
+          "previous": "浸蓝测试作战-02-L4rGE-连锋-闪亮.png",
+          "bytes": 5299316,
+          "crc32": "7c10082a",
+          "sha256": "e6aa239ba57d1cb0428ae1f67bac15d7998a4cca4c9cb09f21da7c1bf1fb32c3",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-glitter-indigo-l4rge-glitter"
+        },
+        {
+          "path": "personal/l4rge/prints/holo/indigo-l4rge-holo.png",
+          "previous": "浸蓝测试作战-02-L4rGE-连锋-全息.png",
+          "bytes": 4912814,
+          "crc32": "8a1862e3",
+          "sha256": "8048cb88be5147613bf1c2eaa46610d1c0ebd005423f632b1ba50df5bfb9f9db",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-holo-indigo-l4rge-holo"
+        },
+        {
+          "path": "personal/l4rge/prints/gold/indigo-l4rge-gold.png",
+          "previous": "浸蓝测试作战-02-L4rGE-连锋-金色.png",
+          "bytes": 5523723,
+          "crc32": "f9282c80",
+          "sha256": "f40fb6062aa088c250e6077ed9c37ebb6a8b6b7b9e46915ad45ff955954ae2c7",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-prints-gold-indigo-l4rge-gold"
+        }
+      ],
+      "bytes": 40910057,
+      "sha256": "1262323fc1b82a54fac593df3b7c2aa7f58f90523a3ad5dddee3862392488d9c",
+      "role": "package",
+      "expected": 8
+    },
+    {
+      "id": "personal-l4rge-previews-linked-finishes",
+      "path": "previews/linked-finishes.png",
+      "nameZh": "L4rGE-连锋-两期四档.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-连锋-两期四档.png"
+      },
+      "bytes": 3471171,
+      "sha256": "aaec5c65441f9add5dec30fc25b952d6da3f048164c9c2ab7b83a8bc3990aec2",
+      "width": 1840,
+      "height": 1040
+    },
+    {
+      "id": "personal-l4rge-packages-linked-ink",
+      "path": "packages/linked-ink.zip",
+      "nameZh": "L4rGE-连锋-签名包.zip",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-连锋-签名包.zip",
+        "sha256": "5a6ae1291c64c87b1a4327feebf99e45f69e563c9eac47f1d30824e8cdbef4a9"
+      },
+      "entries": [
+        {
+          "path": "personal/l4rge/ink/linked-skeleton.svg",
+          "previous": "L4rGE-连锋-单线.svg",
+          "bytes": 949,
+          "crc32": "b35fa9f9",
+          "sha256": "be9867e428d8318cba1440d0da439d575cb79d242e51613081cdd27ad82c33c7",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-linked-skeleton"
+        },
+        {
+          "path": "personal/l4rge/ink/linked-white.png",
+          "previous": "L4rGE-连锋-白.png",
+          "bytes": 198828,
+          "crc32": "2e0b199c",
+          "sha256": "6da43413ba4c4b3ef9c879d59a397d065e560abef6387239269222da53d53ae6",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-linked-white"
+        },
+        {
+          "path": "personal/l4rge/ink/linked-black.png",
+          "previous": "L4rGE-连锋-黑.png",
+          "bytes": 188282,
+          "crc32": "cf811e10",
+          "sha256": "678a4f52fcdc87d8a9dfb0abf6aa33db2cbfeb98e2fa3f0052ad7e40e28d6493",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-linked-black"
+        },
+        {
+          "path": "personal/l4rge/ink/linked-outline.svg",
+          "previous": "L4rGE-连锋.svg",
+          "bytes": 12114,
+          "crc32": "dc8313d4",
+          "sha256": "8062a65a194b95084edd403c1c2ef40fc1b1876650ae084b976ff8924a311017",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-linked-outline"
+        },
+        {
+          "path": "personal/l4rge/ink/replay.html",
+          "previous": "L4rGE-连笔演示.html",
+          "bytes": 140475,
+          "crc32": "bf18df45",
+          "sha256": "be4b217425b956978fc23a280f5410656364b7781e84d10537e08c7bb37a6c94",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-replay"
+        },
+        {
+          "path": "personal/l4rge/ink/linked-motion.gif",
+          "previous": "L4rGE-连锋-运笔.gif",
+          "bytes": 75170,
+          "crc32": "26a4d783",
+          "sha256": "f415fbe841eb002f27d3c20f4a613c1e7376d69abc15803008848d4c06e70ee8",
+          "unitId": "personal-l4rge",
+          "assetId": "personal-l4rge-ink-linked-motion"
+        }
+      ],
+      "bytes": 616718,
+      "sha256": "f8422aef2b86d1e83769779ea022aa424a6ccdae8afd874f3f79282ccb5e914d",
+      "role": "package",
+      "expected": 6
+    },
+    {
+      "id": "personal-l4rge-ink-linked-motion",
+      "path": "ink/linked-motion.gif",
+      "nameZh": "L4rGE-连锋-运笔.gif",
+      "role": "ink-motion",
+      "variant": "linked",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "专属签名-L4rGE/L4rGE-连锋-运笔.gif"
+      },
+      "bytes": 75170,
+      "sha256": "f415fbe841eb002f27d3c20f4a613c1e7376d69abc15803008848d4c06e70ee8",
+      "width": 1200,
+      "height": 422
+    },
+    {
+      "id": "personal-l4rge-viewer",
+      "path": "viewer.html",
+      "nameZh": "危机合约-专属签名-L4rGE.html",
+      "role": "viewer",
+      "origin": {
+        "file": "专属签名-L4rGE/危机合约-专属签名-L4rGE.html"
+      },
+      "bytes": 104228,
+      "sha256": "eb94f2d9a97dad99415d0789e8d8b527aaa002552973d29ac9eee00284ecd36a"
+    },
+    {
+      "id": "personal-l4rge-ink-loop-white",
+      "path": "ink/loop-white.png",
+      "nameZh": "L4rGE-回环-白.png",
+      "role": "ink-white",
+      "variant": "loop",
+      "subjectId": "l4rge-loop",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-回环-白.png"
+      },
+      "bytes": 178107,
+      "sha256": "89e8b823c6e38ebeff981ec581a371b075ba32a1489dc416e08b642edb0d549d",
+      "width": 3200,
+      "height": 1306
+    },
+    {
+      "id": "personal-l4rge-ink-loop-black",
+      "path": "ink/loop-black.png",
+      "nameZh": "L4rGE-回环-黑.png",
+      "role": "ink-black",
+      "variant": "loop",
+      "subjectId": "l4rge-loop",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-回环-黑.png"
+      },
+      "bytes": 169300,
+      "sha256": "8c24d03cbcb0c3367d35576f873233d1d10ae7df626a15924bf1dc8f5b9b6f9e",
+      "width": 3200,
+      "height": 1306
+    },
+    {
+      "id": "personal-l4rge-ink-loop-outline",
+      "path": "ink/loop-outline.svg",
+      "nameZh": "L4rGE-回环.svg",
+      "role": "ink-outline",
+      "variant": "loop",
+      "subjectId": "l4rge-loop",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-回环.svg"
+      },
+      "bytes": 1509,
+      "sha256": "d79bdb3a84f6111b048267fd607bc355d113092f1bec4c4be96980cce977247c",
+      "width": 1176.0,
+      "height": 480.0
+    },
+    {
+      "id": "personal-l4rge-ink-slant-white",
+      "path": "ink/slant-white.png",
+      "nameZh": "L4rGE-斜锋-白.png",
+      "role": "ink-white",
+      "variant": "slant",
+      "subjectId": "l4rge-slant",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-斜锋-白.png"
+      },
+      "bytes": 175665,
+      "sha256": "270be1ac16e36183075b129dd77b00065c179b1a0ec05426f7f73b5b817a0c77",
+      "width": 3200,
+      "height": 1218
+    },
+    {
+      "id": "personal-l4rge-ink-slant-black",
+      "path": "ink/slant-black.png",
+      "nameZh": "L4rGE-斜锋-黑.png",
+      "role": "ink-black",
+      "variant": "slant",
+      "subjectId": "l4rge-slant",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-斜锋-黑.png"
+      },
+      "bytes": 167438,
+      "sha256": "295b0ea3428d38eaf3a161151199befd214cea484f9c46f0dd49f35c21f48c04",
+      "width": 3200,
+      "height": 1218
+    },
+    {
+      "id": "personal-l4rge-ink-slant-outline",
+      "path": "ink/slant-outline.svg",
+      "nameZh": "L4rGE-斜锋.svg",
+      "role": "ink-outline",
+      "variant": "slant",
+      "subjectId": "l4rge-slant",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-斜锋.svg"
+      },
+      "bytes": 1380,
+      "sha256": "ae6144f4e96cc11ac3082939360e79aeaa82521c190cd15fb6837d377b5ab124",
+      "width": 1109.0,
+      "height": 422.0
+    },
+    {
+      "id": "personal-l4rge-ink-flow-white",
+      "path": "ink/flow-white.png",
+      "nameZh": "L4rGE-流线-白.png",
+      "role": "ink-white",
+      "variant": "flow",
+      "subjectId": "l4rge-flow",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-流线-白.png"
+      },
+      "bytes": 147713,
+      "sha256": "a04e857c0ecae6f3a6bdd78a923036d315d10baf8f16809d95b611d1ae890ed3",
+      "width": 3200,
+      "height": 1033
+    },
+    {
+      "id": "personal-l4rge-ink-flow-black",
+      "path": "ink/flow-black.png",
+      "nameZh": "L4rGE-流线-黑.png",
+      "role": "ink-black",
+      "variant": "flow",
+      "subjectId": "l4rge-flow",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-流线-黑.png"
+      },
+      "bytes": 140526,
+      "sha256": "e14552205fcb6f6c8ded4e3d739314efe92fc5135158b7be6e0bc99f6660f43a",
+      "width": 3200,
+      "height": 1033
+    },
+    {
+      "id": "personal-l4rge-ink-flow-outline",
+      "path": "ink/flow-outline.svg",
+      "nameZh": "L4rGE-流线.svg",
+      "role": "ink-outline",
+      "variant": "flow",
+      "subjectId": "l4rge-flow",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-流线.svg"
+      },
+      "bytes": 1448,
+      "sha256": "cfdc9d2cf303a6bb17058524301015c384b6b1ad922fdccad3dd3d666d8ed4ac",
+      "width": 1218.0,
+      "height": 393.0
+    },
+    {
+      "id": "personal-l4rge-ink-linked-skeleton",
+      "path": "ink/linked-skeleton.svg",
+      "nameZh": "L4rGE-连锋-单线.svg",
+      "role": "ink-skeleton",
+      "variant": "linked",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-连锋-单线.svg"
+      },
+      "bytes": 949,
+      "sha256": "be9867e428d8318cba1440d0da439d575cb79d242e51613081cdd27ad82c33c7",
+      "width": 10977.0,
+      "height": 3811.0
+    },
+    {
+      "id": "personal-l4rge-ink-linked-white",
+      "path": "ink/linked-white.png",
+      "nameZh": "L4rGE-连锋-白.png",
+      "role": "ink-white",
+      "variant": "linked",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-连锋-白.png"
+      },
+      "bytes": 198828,
+      "sha256": "6da43413ba4c4b3ef9c879d59a397d065e560abef6387239269222da53d53ae6",
+      "width": 3200,
+      "height": 1111
+    },
+    {
+      "id": "personal-l4rge-ink-linked-black",
+      "path": "ink/linked-black.png",
+      "nameZh": "L4rGE-连锋-黑.png",
+      "role": "ink-black",
+      "variant": "linked",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-连锋-黑.png"
+      },
+      "bytes": 188282,
+      "sha256": "678a4f52fcdc87d8a9dfb0abf6aa33db2cbfeb98e2fa3f0052ad7e40e28d6493",
+      "width": 3200,
+      "height": 1111
+    },
+    {
+      "id": "personal-l4rge-ink-linked-outline",
+      "path": "ink/linked-outline.svg",
+      "nameZh": "L4rGE-连锋.svg",
+      "role": "ink-outline",
+      "variant": "linked",
+      "subjectId": "l4rge",
+      "origin": {
+        "file": "专属签名-L4rGE/签名/L4rGE-连锋.svg"
+      },
+      "bytes": 12114,
+      "sha256": "8062a65a194b95084edd403c1c2ef40fc1b1876650ae084b976ff8924a311017",
+      "width": 10977.0,
+      "height": 3811.0
+    },
+    {
+      "id": "personal-l4rge-prints-paper-re-ignition-l4rge-slant-paper",
+      "path": "prints/paper/re-ignition-l4rge-slant-paper.png",
+      "nameZh": "重燃测试作战-01-L4rGE-斜锋-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "slant",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-斜锋/重燃测试作战-01-L4rGE-斜锋-普通.png"
+      },
+      "bytes": 4089914,
+      "sha256": "687a5227277eb59ae1c21274fbd7236beafcecbb8a1ab84c1fd7d518ae783b3d",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-glitter-re-ignition-l4rge-slant-glitter",
+      "path": "prints/glitter/re-ignition-l4rge-slant-glitter.png",
+      "nameZh": "重燃测试作战-01-L4rGE-斜锋-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "variant": "slant",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-斜锋/重燃测试作战-01-L4rGE-斜锋-闪亮.png"
+      },
+      "bytes": 5814234,
+      "sha256": "b2f907f572e2b69842dad8cec1e99006dd5ef36c4c2b0d569da5d180e17458de",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-holo-re-ignition-l4rge-slant-holo",
+      "path": "prints/holo/re-ignition-l4rge-slant-holo.png",
+      "nameZh": "重燃测试作战-01-L4rGE-斜锋-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "slant",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-斜锋/重燃测试作战-01-L4rGE-斜锋-全息.png"
+      },
+      "bytes": 5232004,
+      "sha256": "c74fff2c6f34aac7c4c9b70aedd05456627a8f887380a8df4bbab9c569b30caf",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-gold-re-ignition-l4rge-slant-gold",
+      "path": "prints/gold/re-ignition-l4rge-slant-gold.png",
+      "nameZh": "重燃测试作战-01-L4rGE-斜锋-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "slant",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-斜锋/重燃测试作战-01-L4rGE-斜锋-金色.png"
+      },
+      "bytes": 5983225,
+      "sha256": "5a8d76677514c9aa7a10290ac3ad19fbabdc2a28eaf4c499eecb7f80bd500c71",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-paper-indigo-l4rge-slant-paper",
+      "path": "prints/paper/indigo-l4rge-slant-paper.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-斜锋-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "slant",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-斜锋/浸蓝测试作战-02-L4rGE-斜锋-普通.png"
+      },
+      "bytes": 3857678,
+      "sha256": "344de77d51071518337ba71a330d03c5c9992c649e607e72c8a825820a53d374",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-glitter-indigo-l4rge-slant-glitter",
+      "path": "prints/glitter/indigo-l4rge-slant-glitter.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-斜锋-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "variant": "slant",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-斜锋/浸蓝测试作战-02-L4rGE-斜锋-闪亮.png"
+      },
+      "bytes": 5233266,
+      "sha256": "75a9e7853ed48d50c2c926634ccd19a5ba8e1b9c9b5c169b8dc73c69cf59712a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-holo-indigo-l4rge-slant-holo",
+      "path": "prints/holo/indigo-l4rge-slant-holo.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-斜锋-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "slant",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-斜锋/浸蓝测试作战-02-L4rGE-斜锋-全息.png"
+      },
+      "bytes": 4861208,
+      "sha256": "ed2d79d54c525eb19f3d6ef8bc52aff98ce33de79a932b97742eb3a92f4c3e82",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-gold-indigo-l4rge-slant-gold",
+      "path": "prints/gold/indigo-l4rge-slant-gold.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-斜锋-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "slant",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-斜锋/浸蓝测试作战-02-L4rGE-斜锋-金色.png"
+      },
+      "bytes": 5475078,
+      "sha256": "b0d4a54125e40f2ee22d3cd8a3bec049dbb5c8062674ff7428ba48a482bf9328",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-paper-re-ignition-l4rge-loop-paper",
+      "path": "prints/paper/re-ignition-l4rge-loop-paper.png",
+      "nameZh": "重燃测试作战-01-L4rGE-回环-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "loop",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-回环/重燃测试作战-01-L4rGE-回环-普通.png"
+      },
+      "bytes": 4096709,
+      "sha256": "19ea0317e3b7df4d5643c661bffeefe30d186248eec7ec8b863f90078de66a3d",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-glitter-re-ignition-l4rge-loop-glitter",
+      "path": "prints/glitter/re-ignition-l4rge-loop-glitter.png",
+      "nameZh": "重燃测试作战-01-L4rGE-回环-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "variant": "loop",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-回环/重燃测试作战-01-L4rGE-回环-闪亮.png"
+      },
+      "bytes": 5841125,
+      "sha256": "113259ebd57664141e29d0154bf5ee9caa7a0c76e982a00ec186cb78c5438829",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-holo-re-ignition-l4rge-loop-holo",
+      "path": "prints/holo/re-ignition-l4rge-loop-holo.png",
+      "nameZh": "重燃测试作战-01-L4rGE-回环-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "loop",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-回环/重燃测试作战-01-L4rGE-回环-全息.png"
+      },
+      "bytes": 5242679,
+      "sha256": "5675fcf181eb9a6663606252aba5b389456e4390eafa5c6561c10ec3705768c2",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-gold-re-ignition-l4rge-loop-gold",
+      "path": "prints/gold/re-ignition-l4rge-loop-gold.png",
+      "nameZh": "重燃测试作战-01-L4rGE-回环-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "loop",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-回环/重燃测试作战-01-L4rGE-回环-金色.png"
+      },
+      "bytes": 5984965,
+      "sha256": "2563a3873f6ae83b4ae4de401cc7f2b8d311bc3d980f30c30424225aaeab3aea",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-paper-indigo-l4rge-loop-paper",
+      "path": "prints/paper/indigo-l4rge-loop-paper.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-回环-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "loop",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-回环/浸蓝测试作战-02-L4rGE-回环-普通.png"
+      },
+      "bytes": 3864002,
+      "sha256": "4f81e13f4e1e7d30204f790358280f881a9a68c3fb4f1c388cf2a0f379b9be74",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-glitter-indigo-l4rge-loop-glitter",
+      "path": "prints/glitter/indigo-l4rge-loop-glitter.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-回环-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "variant": "loop",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-回环/浸蓝测试作战-02-L4rGE-回环-闪亮.png"
+      },
+      "bytes": 5266085,
+      "sha256": "de3a83da5b78294afec46687713fcd2a6fe0e58aaeb2535987a283e01c2901d0",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-holo-indigo-l4rge-loop-holo",
+      "path": "prints/holo/indigo-l4rge-loop-holo.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-回环-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "loop",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-回环/浸蓝测试作战-02-L4rGE-回环-全息.png"
+      },
+      "bytes": 4875245,
+      "sha256": "b860375a58e8499fc3b4d128fcc3c2b92dd69e973cfcadc39dc486ed61bef998",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-gold-indigo-l4rge-loop-gold",
+      "path": "prints/gold/indigo-l4rge-loop-gold.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-回环-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "loop",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-回环/浸蓝测试作战-02-L4rGE-回环-金色.png"
+      },
+      "bytes": 5482278,
+      "sha256": "01fa51bc36260d5109330c0fa9385da87b054beed178bf7a9dcfcc0ae9f80e5f",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-paper-re-ignition-l4rge-flow-paper",
+      "path": "prints/paper/re-ignition-l4rge-flow-paper.png",
+      "nameZh": "重燃测试作战-01-L4rGE-流线-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "flow",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-流线/重燃测试作战-01-L4rGE-流线-普通.png"
+      },
+      "bytes": 4101680,
+      "sha256": "0be2cc3ac9dc25b1125e8e08576258411458fd7b3a13a9a786f284aa16251ef8",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-glitter-re-ignition-l4rge-flow-glitter",
+      "path": "prints/glitter/re-ignition-l4rge-flow-glitter.png",
+      "nameZh": "重燃测试作战-01-L4rGE-流线-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "variant": "flow",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-流线/重燃测试作战-01-L4rGE-流线-闪亮.png"
+      },
+      "bytes": 5873647,
+      "sha256": "8f4944f0ece4a279ea0cb817b8e30a1bbc0bd3760c8d1859689f7166417c6d55",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-holo-re-ignition-l4rge-flow-holo",
+      "path": "prints/holo/re-ignition-l4rge-flow-holo.png",
+      "nameZh": "重燃测试作战-01-L4rGE-流线-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "flow",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-流线/重燃测试作战-01-L4rGE-流线-全息.png"
+      },
+      "bytes": 5255106,
+      "sha256": "ccab1f21ac19c8f1bd5197e0f74f9b373126dd7a73b13c51b0ceb62d4ad5b581",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-gold-re-ignition-l4rge-flow-gold",
+      "path": "prints/gold/re-ignition-l4rge-flow-gold.png",
+      "nameZh": "重燃测试作战-01-L4rGE-流线-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "flow",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-流线/重燃测试作战-01-L4rGE-流线-金色.png"
+      },
+      "bytes": 5979214,
+      "sha256": "63178cdb2b3ea5f4688a37f18f2c3ca066a98f359e9e14bc7a0c81867fae00f0",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-paper-indigo-l4rge-flow-paper",
+      "path": "prints/paper/indigo-l4rge-flow-paper.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-流线-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "flow",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-流线/浸蓝测试作战-02-L4rGE-流线-普通.png"
+      },
+      "bytes": 3866382,
+      "sha256": "b6c9f51503beedffda39905df477f7adb12eddd7f42b370a1de1c9a85692b30a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-glitter-indigo-l4rge-flow-glitter",
+      "path": "prints/glitter/indigo-l4rge-flow-glitter.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-流线-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "variant": "flow",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-流线/浸蓝测试作战-02-L4rGE-流线-闪亮.png"
+      },
+      "bytes": 5296318,
+      "sha256": "5167690232638f70d5afa5cd53c250bc3f2c198c3df0c1e82eeb91a1e0f0b3e2",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-holo-indigo-l4rge-flow-holo",
+      "path": "prints/holo/indigo-l4rge-flow-holo.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-流线-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "flow",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-流线/浸蓝测试作战-02-L4rGE-流线-全息.png"
+      },
+      "bytes": 4882001,
+      "sha256": "79d8abc188e1fe3a0767d8d2d4e91fd1ee4359931daa67d89008b1e1262955f0",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-gold-indigo-l4rge-flow-gold",
+      "path": "prints/gold/indigo-l4rge-flow-gold.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-流线-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "flow",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-24张透明印花.zip",
+        "entry": "L4rGE-流线/浸蓝测试作战-02-L4rGE-流线-金色.png"
+      },
+      "bytes": 5472477,
+      "sha256": "332924832eb73aa6143f3d7ce5dbcc52cd6857e2ccec8c79e8347125387f41e2",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-paper-re-ignition-l4rge-paper",
+      "path": "prints/paper/re-ignition-l4rge-paper.png",
+      "nameZh": "重燃测试作战-01-L4rGE-连锋-普通.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "linked",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "entry": "重燃测试作战-01-L4rGE-连锋-普通.png"
+      },
+      "bytes": 4118671,
+      "sha256": "4cf7610f28f7f2194e94c7f566c3ccef1c22ba34a97c2f4d01df231a6a14de12",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-glitter-re-ignition-l4rge-glitter",
+      "path": "prints/glitter/re-ignition-l4rge-glitter.png",
+      "nameZh": "重燃测试作战-01-L4rGE-连锋-闪亮.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "variant": "linked",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "entry": "重燃测试作战-01-L4rGE-连锋-闪亮.png"
+      },
+      "bytes": 5865369,
+      "sha256": "d206f8d28088f528e39d72492d3932e79dbfc314bba8977b92de73972bf4aa6f",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-holo-re-ignition-l4rge-holo",
+      "path": "prints/holo/re-ignition-l4rge-holo.png",
+      "nameZh": "重燃测试作战-01-L4rGE-连锋-全息.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "linked",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "entry": "重燃测试作战-01-L4rGE-连锋-全息.png"
+      },
+      "bytes": 5269722,
+      "sha256": "ef73ef49b17c08e3128c898fd2ac9bae697b0d619ecc6225ae2396c247f459d9",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-gold-re-ignition-l4rge-gold",
+      "path": "prints/gold/re-ignition-l4rge-gold.png",
+      "nameZh": "重燃测试作战-01-L4rGE-连锋-金色.png",
+      "role": "print",
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "linked",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "entry": "重燃测试作战-01-L4rGE-连锋-金色.png"
+      },
+      "bytes": 6018334,
+      "sha256": "c1ffd6aa3510e4f654f76dfa15385ed55e18d1d43112a3d6cbf2ae36cfb7afdb",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-paper-indigo-l4rge-paper",
+      "path": "prints/paper/indigo-l4rge-paper.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-连锋-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "linked",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "entry": "浸蓝测试作战-02-L4rGE-连锋-普通.png"
+      },
+      "bytes": 3900638,
+      "sha256": "9365ce379e9a553a8a4802a93bdc30a95cb83c314bb3a192554697a23b912639",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-glitter-indigo-l4rge-glitter",
+      "path": "prints/glitter/indigo-l4rge-glitter.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-连锋-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "variant": "linked",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "entry": "浸蓝测试作战-02-L4rGE-连锋-闪亮.png"
+      },
+      "bytes": 5299316,
+      "sha256": "e6aa239ba57d1cb0428ae1f67bac15d7998a4cca4c9cb09f21da7c1bf1fb32c3",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-holo-indigo-l4rge-holo",
+      "path": "prints/holo/indigo-l4rge-holo.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-连锋-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "linked",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "entry": "浸蓝测试作战-02-L4rGE-连锋-全息.png"
+      },
+      "bytes": 4912814,
+      "sha256": "8048cb88be5147613bf1c2eaa46610d1c0ebd005423f632b1ba50df5bfb9f9db",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "personal-l4rge-prints-gold-indigo-l4rge-gold",
+      "path": "prints/gold/indigo-l4rge-gold.png",
+      "nameZh": "浸蓝测试作战-02-L4rGE-连锋-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "linked",
+      "origin": {
+        "zip": "专属签名-L4rGE/L4rGE-连锋-8张透明印花.zip",
+        "entry": "浸蓝测试作战-02-L4rGE-连锋-金色.png"
+      },
+      "bytes": 5523723,
+      "sha256": "f40fb6062aa088c250e6077ed9c37ebb6a8b6b7b9e46915ad45ff955954ae2c7",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "l4rge",
+      "nameZh": "L4rGE",
+      "aliases": [
+        "连锋"
+      ]
+    },
+    {
+      "id": "l4rge-flow",
+      "nameZh": "L4rGE · 流线",
+      "aliases": [
+        "流线"
+      ]
+    },
+    {
+      "id": "l4rge-loop",
+      "nameZh": "L4rGE · 回环",
+      "aliases": [
+        "回环"
+      ]
+    },
+    {
+      "id": "l4rge-slant",
+      "nameZh": "L4rGE · 斜锋",
+      "aliases": [
+        "斜锋"
+      ]
+    }
+  ],
+  "scenes": [
+    "indigo",
+    "re-ignition"
+  ],
+  "finishes": [
+    "glitter",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [
+    "flow",
+    "linked",
+    "loop",
+    "slant"
+  ],
+  "references": [],
+  "display": {
+    "id": "l4rge",
+    "category": "专属签名",
+    "title": "L4rGE · 连锋",
+    "subtitle": "4 种字形 · 笔顺演示",
+    "note": "连锋的八张印花单独打包，斜锋、回环与流线共 24 张。签名包还保留了矢量轮廓、黑白笔迹与笔顺。",
+    "color": "#fa9746",
+    "proofRef": {
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-previews-linked-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "personal-l4rge",
+        "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-holo"
+      }
+    ],
+    "aliases": [],
+    "editorId": "l4rge"
+  },
+  "editorId": "l4rge",
+  "prints": [
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "finish": "paper",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-paper-re-ignition-l4rge-slant-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "finish": "glitter",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-glitter-re-ignition-l4rge-slant-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "finish": "holo",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-slant-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-slant",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-slant-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "finish": "paper",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-paper-indigo-l4rge-slant-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "finish": "glitter",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-glitter-indigo-l4rge-slant-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "finish": "holo",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-holo-indigo-l4rge-slant-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-slant",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-slant-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "finish": "paper",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-paper-re-ignition-l4rge-loop-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "finish": "glitter",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-glitter-re-ignition-l4rge-loop-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "finish": "holo",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-loop-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-loop",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-loop-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "finish": "paper",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-paper-indigo-l4rge-loop-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "finish": "glitter",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-glitter-indigo-l4rge-loop-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "finish": "holo",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-holo-indigo-l4rge-loop-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-loop",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-loop-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "finish": "paper",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-paper-re-ignition-l4rge-flow-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "finish": "glitter",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-glitter-re-ignition-l4rge-flow-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "finish": "holo",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-flow-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge-flow",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-flow-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "finish": "paper",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-paper-indigo-l4rge-flow-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "finish": "glitter",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-glitter-indigo-l4rge-flow-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "finish": "holo",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-holo-indigo-l4rge-flow-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge-flow",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-flow-gold"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "finish": "paper",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-paper-re-ignition-l4rge-paper"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "finish": "glitter",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-glitter-re-ignition-l4rge-glitter"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "finish": "holo",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-holo-re-ignition-l4rge-holo"
+    },
+    {
+      "scene": "re-ignition",
+      "subjectId": "l4rge",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-re-ignition-l4rge-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "finish": "paper",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-paper-indigo-l4rge-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "finish": "glitter",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-glitter-indigo-l4rge-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "finish": "holo",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-holo-indigo-l4rge-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "l4rge",
+      "finish": "gold",
+      "unitId": "personal-l4rge",
+      "assetId": "personal-l4rge-prints-gold-indigo-l4rge-gold"
+    }
+  ]
+}

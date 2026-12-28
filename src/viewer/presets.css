@@ -1,0 +1,12 @@
+.preset-dialog {width:min(420px,94vw);font-size:14px;line-height:1.7;padding:22px}
+.preset-dialog p {color:#bbbfc9;font-size:13px;margin:12px 0}
+.preset-dialog #presetInfo,.preset-dialog #presetTarget {color:var(--accent)}
+.preset-dialog .dlgHead {display:flex;align-items:center;justify-content:space-between}
+.preset-dialog .dismiss {font-size:25px}
+.preset-row {display:flex;gap:7px;margin:10px 0;align-items:center}
+.preset-row :is(button,input,select) {padding:7px;min-width:0;border-radius:4px;
+  color:inherit;background:#242831;border:1px solid #ffffff25;height:38px;font:inherit}
+.preset-row button {padding-inline:12px}
+.preset-row :is(input,select) {flex:1;width:auto}
+.preset-row button:enabled:hover {border-color:var(--accent)}
+.preset-row button:disabled {opacity:.4}

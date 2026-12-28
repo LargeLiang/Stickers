@@ -1,0 +1,4957 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "contingency-contract-indigo",
+  "groupIds": [
+    "blue"
+  ],
+  "nameZh": "浸蓝测试作战",
+  "aliases": [
+    "Indigo",
+    "潮起云涌"
+  ],
+  "assets": [
+    {
+      "id": "contingency-contract-indigo-packages-indigo-prints",
+      "path": "packages/indigo-prints.zip",
+      "nameZh": "潮起云涌-136张透明印花.zip",
+      "origin": {
+        "file": "潮起云涌-136张透明印花.zip",
+        "sha256": "523fcf3979ad0440ca3b8809b1928294aab38b621876b0d4b8b0d15d4992bac9"
+      },
+      "entries": [
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-endministrator-paper.png",
+          "previous": "1-普通/01-管理员-普通.png",
+          "bytes": 1404600,
+          "crc32": "91eda3d1",
+          "sha256": "177283d32e3349e575fd3aaf315cc8faa44c2cbcdd40d7b3f2947effb9fd97cc",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-endministrator-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-endministrator-glitter.png",
+          "previous": "2-闪亮/01-管理员-闪亮.png",
+          "bytes": 1824183,
+          "crc32": "743a6a3e",
+          "sha256": "4be73204c41da7f80bbf0f16452d1545c25bce2e57624bd3a6dc711d7f293382",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-endministrator-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-endministrator-holo.png",
+          "previous": "3-全息/01-管理员-全息.png",
+          "bytes": 1631700,
+          "crc32": "bddaf0a2",
+          "sha256": "4dba7b90dbad7510feab63d2e85c8c57e9c086abcefabebc27c241e73e26af3b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-endministrator-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-endministrator-gold.png",
+          "previous": "4-金色/01-管理员-金色.png",
+          "bytes": 1543186,
+          "crc32": "9fb208eb",
+          "sha256": "eb799ae7e60a5bea8a9918ddf91bb2b2dea56c3692b7e75738ed4515b81c4c4e",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-endministrator-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-chen-qianyu-paper.png",
+          "previous": "1-普通/02-陈千语-普通.png",
+          "bytes": 1401146,
+          "crc32": "7dcbb368",
+          "sha256": "cd495233617465fb3270a07905cfda33f9edbb983ebc3d10604e2ae5c7f3858e",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-chen-qianyu-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-chen-qianyu-glitter.png",
+          "previous": "2-闪亮/02-陈千语-闪亮.png",
+          "bytes": 1799924,
+          "crc32": "3294380f",
+          "sha256": "3682812f7fd9dee2e6f6469a5a1cc558ab3dc907d25e589bb6f100d395ebb38b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-chen-qianyu-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-chen-qianyu-holo.png",
+          "previous": "3-全息/02-陈千语-全息.png",
+          "bytes": 1627477,
+          "crc32": "1a6417fa",
+          "sha256": "754bd0b87c26c3c9ad4eb79d4f45fa3aa4845e1ef96ecc6a48e5885a1f0b3c72",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-chen-qianyu-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-chen-qianyu-gold.png",
+          "previous": "4-金色/02-陈千语-金色.png",
+          "bytes": 1550567,
+          "crc32": "76fa35a8",
+          "sha256": "04cc7369d939c2137e08cb969a6227ceb34a2cbf1938d152fe231dd0b254ad7f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-chen-qianyu-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-perlica-paper.png",
+          "previous": "1-普通/03-佩丽卡-普通.png",
+          "bytes": 1410419,
+          "crc32": "a7c9e3c5",
+          "sha256": "edd0a980a441e5f8f5c80198805662e5f9d1b6031e0cf22964dbcb9aaa9cba07",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-perlica-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-perlica-glitter.png",
+          "previous": "2-闪亮/03-佩丽卡-闪亮.png",
+          "bytes": 1813955,
+          "crc32": "8b306ad8",
+          "sha256": "99c36126fd0dbb09d9ecfca18f3e078ef102a77294eb98df8ee79fd29713c0d3",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-perlica-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-perlica-holo.png",
+          "previous": "3-全息/03-佩丽卡-全息.png",
+          "bytes": 1637396,
+          "crc32": "ab0529c5",
+          "sha256": "171730bd81ca7a3fb642285eac4344bcf77919b429b7b51124a13381caea2f58",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-perlica-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-perlica-gold.png",
+          "previous": "4-金色/03-佩丽卡-金色.png",
+          "bytes": 1557682,
+          "crc32": "e03d76a0",
+          "sha256": "fccc7a0c4ad380583a6436e7ecbfd0c27a63efd0a2155e9753c38e79902b7b14",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-perlica-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-yvonne-paper.png",
+          "previous": "1-普通/04-伊冯-普通.png",
+          "bytes": 1406814,
+          "crc32": "9e34f4ba",
+          "sha256": "d967aa5fed5acbdd60cb9db95a104560bdc8374ccbb92021ba436c8e5785a85c",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-yvonne-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-yvonne-glitter.png",
+          "previous": "2-闪亮/04-伊冯-闪亮.png",
+          "bytes": 1818588,
+          "crc32": "c57f0ac0",
+          "sha256": "614ca5352344bdd58db58886d855fadbef99dcf4b96256e7df91a8a33fb53503",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-yvonne-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-yvonne-holo.png",
+          "previous": "3-全息/04-伊冯-全息.png",
+          "bytes": 1634964,
+          "crc32": "65ebde64",
+          "sha256": "c6600a0951d638b54512e60ef1ff345b591cd627c78f64770253d2ec3af835fb",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-yvonne-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-yvonne-gold.png",
+          "previous": "4-金色/04-伊冯-金色.png",
+          "bytes": 1554942,
+          "crc32": "df62705a",
+          "sha256": "4bd063bf3d651e941a8032a89d6e2499cc900243ef004e0b4b916cb2611ea88f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-yvonne-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-pogranichnik-paper.png",
+          "previous": "1-普通/05-骏卫-普通.png",
+          "bytes": 1404245,
+          "crc32": "4659ccdf",
+          "sha256": "830c20097622ba35a13928e1d9e9fb21f351ffaf96d6290ec64746787f5c12ac",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-pogranichnik-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-pogranichnik-glitter.png",
+          "previous": "2-闪亮/05-骏卫-闪亮.png",
+          "bytes": 1809549,
+          "crc32": "03f92eba",
+          "sha256": "7e44194f3422d489759d843d3cd8eb313d70491e1ddd37f8f4508c026f81187c",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-pogranichnik-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-pogranichnik-holo.png",
+          "previous": "3-全息/05-骏卫-全息.png",
+          "bytes": 1635222,
+          "crc32": "48733f62",
+          "sha256": "d177783be6f9991db5ef2be35759969b94a2251bc2e2bc8fb3581d734fe037a4",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-pogranichnik-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-pogranichnik-gold.png",
+          "previous": "4-金色/05-骏卫-金色.png",
+          "bytes": 1556489,
+          "crc32": "56efc28b",
+          "sha256": "4de94ed8fcccf6f284714f3ecd982b7b30e449b587afdc41658c00757105eb8c",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-pogranichnik-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-ember-paper.png",
+          "previous": "1-普通/06-余烬-普通.png",
+          "bytes": 1409056,
+          "crc32": "c1921120",
+          "sha256": "7a54197c21e02f9bf9699945d46b536e9461ffd5471132ea18218e66ab083581",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-ember-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-ember-glitter.png",
+          "previous": "2-闪亮/06-余烬-闪亮.png",
+          "bytes": 1808639,
+          "crc32": "e8145599",
+          "sha256": "a688da65c2ca4ec06dc5fc584cf1e10a23478d3689ddf8d1284eb2786c50732e",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-ember-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-ember-holo.png",
+          "previous": "3-全息/06-余烬-全息.png",
+          "bytes": 1634758,
+          "crc32": "b81f202d",
+          "sha256": "f38cf0840068b0722712284ddcb3aae2e495dded58ba3e0589a1fac2374979ea",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-ember-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-ember-gold.png",
+          "previous": "4-金色/06-余烬-金色.png",
+          "bytes": 1548850,
+          "crc32": "bd9a4eef",
+          "sha256": "e4d598f790281fdf3b87710983fefaf94f622b52819857121a7163f4ba5f787f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ember-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-lifeng-paper.png",
+          "previous": "1-普通/07-黎风-普通.png",
+          "bytes": 1412308,
+          "crc32": "de4685b3",
+          "sha256": "e128656c39dc28449c8baf2916cdc47fae667b25a480b15ad3c7a48565f86f70",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-lifeng-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-lifeng-glitter.png",
+          "previous": "2-闪亮/07-黎风-闪亮.png",
+          "bytes": 1806507,
+          "crc32": "4d605baa",
+          "sha256": "4fa01ea53d07c5c968c045db108171a0d197d05f16d43e26ec50f6ac0c9ab802",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-lifeng-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-lifeng-holo.png",
+          "previous": "3-全息/07-黎风-全息.png",
+          "bytes": 1637635,
+          "crc32": "6ed1b552",
+          "sha256": "630dde91d3fc0a1b8066ac2eb1a57692f9f1a491a364e4486f1774b42fdced23",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-lifeng-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-lifeng-gold.png",
+          "previous": "4-金色/07-黎风-金色.png",
+          "bytes": 1554965,
+          "crc32": "5b088686",
+          "sha256": "1eeeb22db98477a7e73c0b435585c5472f58c71eb6f69d8421f92cab06bcc3f8",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-lifeng-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-last-rite-paper.png",
+          "previous": "1-普通/08-别礼-普通.png",
+          "bytes": 1415349,
+          "crc32": "8a713341",
+          "sha256": "a2b2a08f6a14dc0db6b85bd457bf9be2de1fa77408ac6aa6d02d8c2ac2f3a77f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-last-rite-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-last-rite-glitter.png",
+          "previous": "2-闪亮/08-别礼-闪亮.png",
+          "bytes": 1805192,
+          "crc32": "d7b88863",
+          "sha256": "85e114cbfe44ae04fbee741bee00d5511a0e2acccd41f3c25f2171d0db896b19",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-last-rite-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-last-rite-holo.png",
+          "previous": "3-全息/08-别礼-全息.png",
+          "bytes": 1636451,
+          "crc32": "e388dbea",
+          "sha256": "32102257d5afe081d8cf4ff9040b9f0b19933776905a5d02ca8fdca8f2296579",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-last-rite-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-last-rite-gold.png",
+          "previous": "4-金色/08-别礼-金色.png",
+          "bytes": 1551920,
+          "crc32": "cba86e75",
+          "sha256": "9ac111cd06e4def7df2e396a3a30cad32303b8928b944d908a7669dd603e62d1",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-last-rite-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-arclight-paper.png",
+          "previous": "1-普通/09-弧光-普通.png",
+          "bytes": 1403506,
+          "crc32": "8394c29e",
+          "sha256": "3dcbe17f4f2fb0608e0f2953d19e265d86c1643e703e469aa637f6e5b4aa5730",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-arclight-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-arclight-glitter.png",
+          "previous": "2-闪亮/09-弧光-闪亮.png",
+          "bytes": 1818133,
+          "crc32": "d8e44fe5",
+          "sha256": "560db943836fcb727ca6424ae06ad922a7511929f82de70926fc97559f6d55e5",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-arclight-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-arclight-holo.png",
+          "previous": "3-全息/09-弧光-全息.png",
+          "bytes": 1631757,
+          "crc32": "d5b5626a",
+          "sha256": "51c6753e6ed7c40ead947dbe7a27485b28026e74079b9966621404e659f6eeda",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-arclight-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-arclight-gold.png",
+          "previous": "4-金色/09-弧光-金色.png",
+          "bytes": 1547667,
+          "crc32": "e00c58c1",
+          "sha256": "9ee1ef31d4884cbd975152865b1ed491f28df77f155cefe2e81e6c5d28e954d0",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arclight-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-ardelia-paper.png",
+          "previous": "1-普通/10-艾尔黛拉-普通.png",
+          "bytes": 1405714,
+          "crc32": "35526f14",
+          "sha256": "c8d76a2d93c8521891d9f1211397de65b66bb1a1360a59b7013da0bbb37d5d17",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-ardelia-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-ardelia-glitter.png",
+          "previous": "2-闪亮/10-艾尔黛拉-闪亮.png",
+          "bytes": 1800727,
+          "crc32": "40a8a707",
+          "sha256": "859d2a9a48e7fc6b58b98cf81552c68c013f7b98d5bd2b0772e269d1b5dcd355",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-ardelia-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-ardelia-holo.png",
+          "previous": "3-全息/10-艾尔黛拉-全息.png",
+          "bytes": 1629708,
+          "crc32": "2dbfcde3",
+          "sha256": "20239ac8dd5b26b1339a8860456c3dc7566098d048f8385c4af8b97be5854dce",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-ardelia-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-ardelia-gold.png",
+          "previous": "4-金色/10-艾尔黛拉-金色.png",
+          "bytes": 1545175,
+          "crc32": "554ba497",
+          "sha256": "2c31f0ab03ccac940c487480c4e74adf1405a4364899c02202e4be5dffee326b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ardelia-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-tangtang-paper.png",
+          "previous": "1-普通/11-汤汤-普通.png",
+          "bytes": 1419693,
+          "crc32": "a43b7b7e",
+          "sha256": "bb8542c240a94f64233de45cb55e72351454442fa3f19ea65742c292c492e03c",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-tangtang-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-tangtang-glitter.png",
+          "previous": "2-闪亮/11-汤汤-闪亮.png",
+          "bytes": 1815175,
+          "crc32": "63786fb0",
+          "sha256": "9d6424c2f62f72328268fe8a3728d77ecc6ead62f90ca37befbcf9d75ec17349",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-tangtang-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-tangtang-holo.png",
+          "previous": "3-全息/11-汤汤-全息.png",
+          "bytes": 1642381,
+          "crc32": "f4b22087",
+          "sha256": "35ce3b2c22e75eb6c6c6602392f44c0fd8967b195650fdca6d5216821899214b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-tangtang-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-tangtang-gold.png",
+          "previous": "4-金色/11-汤汤-金色.png",
+          "bytes": 1560461,
+          "crc32": "71fe8897",
+          "sha256": "feaba629aab050c030d49e56f6088faa677ff45d82634e0a7c005e771964e07f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-tangtang-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-arcane-paper.png",
+          "previous": "1-普通/12-诀-普通.png",
+          "bytes": 1405656,
+          "crc32": "222590e4",
+          "sha256": "1093b2f6d51362884366316fadd56bdd74e2a751e6ae059c1de1a34af410d02f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-arcane-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-arcane-glitter.png",
+          "previous": "2-闪亮/12-诀-闪亮.png",
+          "bytes": 1802065,
+          "crc32": "b9d71a62",
+          "sha256": "5ee74b1c3429ff435fb5801319a0b7df5f5c713e261e972ac794af0c97a753fc",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-arcane-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-arcane-holo.png",
+          "previous": "3-全息/12-诀-全息.png",
+          "bytes": 1633292,
+          "crc32": "d36be405",
+          "sha256": "524e87b1ee3db2adf240306c9a9fde120d50171a1bd2a93b9fea3e50f94bb8e2",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-arcane-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-arcane-gold.png",
+          "previous": "4-金色/12-诀-金色.png",
+          "bytes": 1549446,
+          "crc32": "44686292",
+          "sha256": "1d40fac43d3e72ca4bb0a0819350a057c00b9d0eaeb3a558d03741954c3d6e02",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arcane-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-typhoeus-paper.png",
+          "previous": "1-普通/13-提弗洛斯-普通.png",
+          "bytes": 1407189,
+          "crc32": "bb3f354d",
+          "sha256": "bbb9c7c77c4f7b3d3194d895315d48a404906cb91a0ae068a3189c066b0ac784",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-typhoeus-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-typhoeus-glitter.png",
+          "previous": "2-闪亮/13-提弗洛斯-闪亮.png",
+          "bytes": 1805052,
+          "crc32": "9ce0c387",
+          "sha256": "bc026545a452655ba8fa4d198a15f48add69a20fc78da32fb20ddc332a18e364",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-typhoeus-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-typhoeus-holo.png",
+          "previous": "3-全息/13-提弗洛斯-全息.png",
+          "bytes": 1634954,
+          "crc32": "9f2f563b",
+          "sha256": "ea7b47adf5102df4ae5a144c08159cf8a7410e0d742f023d5929c079c48f4b65",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-typhoeus-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-typhoeus-gold.png",
+          "previous": "4-金色/13-提弗洛斯-金色.png",
+          "bytes": 1555585,
+          "crc32": "17534cf8",
+          "sha256": "6f4afc734e76d8b298f8bf1d199079cc6f5dc8f02d09f82eca3bc416e83eb426",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-typhoeus-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-si-paper.png",
+          "previous": "1-普通/14-祀-普通.png",
+          "bytes": 1400241,
+          "crc32": "5a04c674",
+          "sha256": "7603eb3a268f0d5e9bda70b3b2543089a577b06b5a31504b91cc1ed6b7f53286",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-si-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-si-glitter.png",
+          "previous": "2-闪亮/14-祀-闪亮.png",
+          "bytes": 1792201,
+          "crc32": "e0844889",
+          "sha256": "ecda4027de03c548fa3087307ca436ae16fd1b9df1f6b37320730726af774775",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-si-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-si-holo.png",
+          "previous": "3-全息/14-祀-全息.png",
+          "bytes": 1622898,
+          "crc32": "f0a31de9",
+          "sha256": "952b3750b29e6335ea389bf957a1bc89126d3a67c25d2cc72352d71ad1deffa9",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-si-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-si-gold.png",
+          "previous": "4-金色/14-祀-金色.png",
+          "bytes": 1545618,
+          "crc32": "258938ee",
+          "sha256": "8c273c59bc2182b59229713b733041290c3d8f6c9c11f31de99d3c795c046c86",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-si-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-purrchena-paper.png",
+          "previous": "1-普通/15-噗切娜-普通.png",
+          "bytes": 1418273,
+          "crc32": "904dff7c",
+          "sha256": "cb3d5d2b239ae934ef9a82d4256eadba413aafd8f03038c14b63c00e30958c1d",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-purrchena-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-purrchena-glitter.png",
+          "previous": "2-闪亮/15-噗切娜-闪亮.png",
+          "bytes": 1821676,
+          "crc32": "5506ed2d",
+          "sha256": "cbd63c1617f22c871b1900c5e777098e6c0eb5db53e385b3999e9d5fe7b74671",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-purrchena-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-purrchena-holo.png",
+          "previous": "3-全息/15-噗切娜-全息.png",
+          "bytes": 1646447,
+          "crc32": "c04d2a22",
+          "sha256": "1a57f3a62f3c9d75b3f3f4a65ae72c285a5a12b145af315322930770007aeeb6",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-purrchena-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-purrchena-gold.png",
+          "previous": "4-金色/15-噗切娜-金色.png",
+          "bytes": 1569182,
+          "crc32": "e446d777",
+          "sha256": "0aa26f4b8b1f269fa2056aaf3c8fa48895b6c7c5eb724fe62ebd4468af16ac3d",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-purrchena-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-argent-flow-paper.png",
+          "previous": "1-普通/16-明河-普通.png",
+          "bytes": 1402903,
+          "crc32": "689ead0b",
+          "sha256": "3ef79b417767f6a4da569a7cbf2a7816d7e2db23c7c2e6938610eeb696c0d27d",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-argent-flow-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-argent-flow-glitter.png",
+          "previous": "2-闪亮/16-明河-闪亮.png",
+          "bytes": 1795284,
+          "crc32": "5704789d",
+          "sha256": "a8d22f6a71efcfd5a7a6aa8beba3eaf51f4edeba14be9212c66f9ae775abb865",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-argent-flow-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-argent-flow-holo.png",
+          "previous": "3-全息/16-明河-全息.png",
+          "bytes": 1629274,
+          "crc32": "8f10bf03",
+          "sha256": "1619aa2ddd589794ee8b36ab3a2e049fffb2e1ee34ebf1792664612a28ce0e67",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-argent-flow-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-argent-flow-gold.png",
+          "previous": "4-金色/16-明河-金色.png",
+          "bytes": 1553613,
+          "crc32": "cc819c17",
+          "sha256": "1b03982bd14a45c868931f115cfea8f4b3ee94964fc3612b29286c2c985e7018",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-argent-flow-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-xaihi-paper.png",
+          "previous": "1-普通/17-赛希-普通.png",
+          "bytes": 1407182,
+          "crc32": "38256bfb",
+          "sha256": "9f2b93f985e51fd8a2b24814c4f79e91f5b396fdf26f900807cc05ed64fc9f55",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-xaihi-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-xaihi-glitter.png",
+          "previous": "2-闪亮/17-赛希-闪亮.png",
+          "bytes": 1807853,
+          "crc32": "214de50a",
+          "sha256": "6ac03768adf6009c4d612e7474bb79306cff56fbf6fa2d85bc1d42a98bee4685",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-xaihi-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-xaihi-holo.png",
+          "previous": "3-全息/17-赛希-全息.png",
+          "bytes": 1635655,
+          "crc32": "01fb4f90",
+          "sha256": "3b145f3b22d24f47ced08d86d37cbcfca403946f74b684527ae618060c781b2a",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-xaihi-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-xaihi-gold.png",
+          "previous": "4-金色/17-赛希-金色.png",
+          "bytes": 1558528,
+          "crc32": "67abdd6e",
+          "sha256": "e7405e4a563cf6826e0260e7e9ef143c2e3163d829785c04b9dcdac3148ac41f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-xaihi-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-rossi-paper.png",
+          "previous": "1-普通/18-洛茜-普通.png",
+          "bytes": 1403877,
+          "crc32": "0b527b61",
+          "sha256": "84d557594158285df87c13e091cfd2e4da3a2cbde285ce8162cd0aa7f6020a8f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-rossi-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-rossi-glitter.png",
+          "previous": "2-闪亮/18-洛茜-闪亮.png",
+          "bytes": 1795912,
+          "crc32": "8d0608cd",
+          "sha256": "804f87aae9c57c2957ca632d705f2f76dbd06a132c6acd6536bf54fd75a40fc4",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-rossi-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-rossi-holo.png",
+          "previous": "3-全息/18-洛茜-全息.png",
+          "bytes": 1629365,
+          "crc32": "288e5902",
+          "sha256": "112c4274981c3338fed2dd0f659961aa4a19ca12192762ccbc4eef64843ac522",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-rossi-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-rossi-gold.png",
+          "previous": "4-金色/18-洛茜-金色.png",
+          "bytes": 1552144,
+          "crc32": "98bb293e",
+          "sha256": "ec1c8710d3de7d70194d1e96d4ecaa6900a60b2848c161c60b40c904d1caf328",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-rossi-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-alesh-paper.png",
+          "previous": "1-普通/19-阿列什-普通.png",
+          "bytes": 1400512,
+          "crc32": "ebe8aceb",
+          "sha256": "3ce7e1f0dff53a016f1180206f7ba45f33de3cc16ec5a825c2f4744b161bbe9f",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-alesh-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-alesh-glitter.png",
+          "previous": "2-闪亮/19-阿列什-闪亮.png",
+          "bytes": 1806455,
+          "crc32": "e47bd4f9",
+          "sha256": "91c446d1a33c14c3b949aa70e4767431683147101ff492796b5e8c9897ab60b9",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-alesh-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-alesh-holo.png",
+          "previous": "3-全息/19-阿列什-全息.png",
+          "bytes": 1626417,
+          "crc32": "c42979c0",
+          "sha256": "3d95c5fc09fa94244468772c1df85f0e6386d04e2fbca69447405c83242fd6a3",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-alesh-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-alesh-gold.png",
+          "previous": "4-金色/19-阿列什-金色.png",
+          "bytes": 1545534,
+          "crc32": "43110e70",
+          "sha256": "cf1d6c0f60fda61061cc3fb08ec07e18ec1735a3f0a0d1ae6449ee538d355828",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-alesh-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-camille-paper.png",
+          "previous": "1-普通/20-卡缪-普通.png",
+          "bytes": 1414600,
+          "crc32": "8df28bc4",
+          "sha256": "e6efec66ee2d13db7f22dc2c15e6759f23c76d0fe642c4cd5e273327cb6e756e",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-camille-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-camille-glitter.png",
+          "previous": "2-闪亮/20-卡缪-闪亮.png",
+          "bytes": 1807876,
+          "crc32": "3cb85f6e",
+          "sha256": "c1f233375c8b178c45fffa1421d06f074764aa303b07d832820c865bfc7aa747",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-camille-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-camille-holo.png",
+          "previous": "3-全息/20-卡缪-全息.png",
+          "bytes": 1637756,
+          "crc32": "5ec48700",
+          "sha256": "8488da1b204179552c06e1a8baa653b7214f8f7dad3d6125df04a5d3c35c0356",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-camille-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-camille-gold.png",
+          "previous": "4-金色/20-卡缪-金色.png",
+          "bytes": 1559527,
+          "crc32": "602a5c22",
+          "sha256": "9a4a8ab33d975ccb75a65d9949a9878201dfb516c57b7333e277f2042b4a3e6d",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-camille-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-zhuang-fangyi-paper.png",
+          "previous": "1-普通/21-庄方宜-普通.png",
+          "bytes": 1409286,
+          "crc32": "fc15215c",
+          "sha256": "132e8b6da0f3d3f651e93972c3c1ef1db05e7f84d052f6a1c4eabb9ece0adcd9",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-zhuang-fangyi-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-zhuang-fangyi-glitter.png",
+          "previous": "2-闪亮/21-庄方宜-闪亮.png",
+          "bytes": 1819875,
+          "crc32": "f0427d9e",
+          "sha256": "616d485f74b4171e33efedaf5f2cbbce92ae752f32132f4d6ca96932fa2c47df",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-zhuang-fangyi-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-zhuang-fangyi-holo.png",
+          "previous": "3-全息/21-庄方宜-全息.png",
+          "bytes": 1639085,
+          "crc32": "06281d3e",
+          "sha256": "4cf2f0a91fcb63f0367d4cddc203a216f10f990f215ffda765f6e068546f16ef",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-zhuang-fangyi-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-zhuang-fangyi-gold.png",
+          "previous": "4-金色/21-庄方宜-金色.png",
+          "bytes": 1556875,
+          "crc32": "751674d3",
+          "sha256": "e71bf6aaa892ed5a5f425c6c0438c437ea324bce61b15a35bf5212517c013e68",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-zhuang-fangyi-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-mi-fu-paper.png",
+          "previous": "1-普通/22-弭弗-普通.png",
+          "bytes": 1404063,
+          "crc32": "85b5b33b",
+          "sha256": "eceb59cc3e632c15299813842bef528dbfc84df664b7427546b1e27ab2145c01",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-mi-fu-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-mi-fu-glitter.png",
+          "previous": "2-闪亮/22-弭弗-闪亮.png",
+          "bytes": 1809633,
+          "crc32": "12fb279b",
+          "sha256": "cb3a38632c2b19e2f979ffa94664a55cee3ec58e0a1622bd0fe1533ce76e2287",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-mi-fu-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-mi-fu-holo.png",
+          "previous": "3-全息/22-弭弗-全息.png",
+          "bytes": 1632260,
+          "crc32": "bf71fe31",
+          "sha256": "faf5ce216733cd51375e2651d79df2af407e8b1f1f9a68830fe915873bc1ead6",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-mi-fu-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-mi-fu-gold.png",
+          "previous": "4-金色/22-弭弗-金色.png",
+          "bytes": 1547593,
+          "crc32": "aa85b239",
+          "sha256": "bc9cfb4eea1b09d73329343fdbe54dfabe4ec077c0ef14aa6d5417451b892d11",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-mi-fu-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-wulfgard-paper.png",
+          "previous": "1-普通/23-狼卫-普通.png",
+          "bytes": 1408489,
+          "crc32": "4b4f7daf",
+          "sha256": "023608aacf5bde6b1251324a124f8f84bfede36d1d81d9788c4a4909f3153e70",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-wulfgard-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-wulfgard-glitter.png",
+          "previous": "2-闪亮/23-狼卫-闪亮.png",
+          "bytes": 1810442,
+          "crc32": "e69a2152",
+          "sha256": "cdda0a2bbd32a8a788fc774f30ff9e666ffbe20699dc80f4f0cc5f778bb1da22",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-wulfgard-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-wulfgard-holo.png",
+          "previous": "3-全息/23-狼卫-全息.png",
+          "bytes": 1630137,
+          "crc32": "4d6c88d1",
+          "sha256": "7880d0ff4783ee6dd33126748f519d43105b05c7e18ab19780a23a5db2c4dadc",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-wulfgard-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-wulfgard-gold.png",
+          "previous": "4-金色/23-狼卫-金色.png",
+          "bytes": 1550558,
+          "crc32": "d1e94380",
+          "sha256": "5a42dadccda3ee634fde1ff2fb2c8fe2da787613d0605ae36d4888812fdd91b0",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-wulfgard-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-liino-paper.png",
+          "previous": "1-普通/24-梨诺-普通.png",
+          "bytes": 1418572,
+          "crc32": "49d8e580",
+          "sha256": "93d9796d791c2abacf5af2a46ce9ee79c1abfb2f28bd1af68103b143c3db0e10",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-liino-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-liino-glitter.png",
+          "previous": "2-闪亮/24-梨诺-闪亮.png",
+          "bytes": 1825091,
+          "crc32": "7a185573",
+          "sha256": "56bc9bdc04a80cdfe73b9bdc66336f1b21a0a5775fc41ccea9f1c6d44e66ad2b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-liino-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-liino-holo.png",
+          "previous": "3-全息/24-梨诺-全息.png",
+          "bytes": 1641526,
+          "crc32": "b884c0d4",
+          "sha256": "a938b370bd717e081dbf8ae0749529fe1511ca42d09fe92375c91b49a305eaba",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-liino-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-liino-gold.png",
+          "previous": "4-金色/24-梨诺-金色.png",
+          "bytes": 1560423,
+          "crc32": "43762a4e",
+          "sha256": "ddd6d423fc26e99f0a8b291787f9d8dffef5b9a4b4448bcc9ed0e53d90514681",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-liino-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-laevatain-paper.png",
+          "previous": "1-普通/25-莱万汀-普通.png",
+          "bytes": 1409284,
+          "crc32": "969bfce5",
+          "sha256": "077195bb1fd59c28f9cd5f190e2199330cef5e007f0003639fb590352ed5df71",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-laevatain-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-laevatain-glitter.png",
+          "previous": "2-闪亮/25-莱万汀-闪亮.png",
+          "bytes": 1813951,
+          "crc32": "0309ac73",
+          "sha256": "57e9fbd79adfce06174bebe02f4ae2061c8e4fae93aa4d23fa813ade1d1189a5",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-laevatain-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-laevatain-holo.png",
+          "previous": "3-全息/25-莱万汀-全息.png",
+          "bytes": 1636462,
+          "crc32": "fe298793",
+          "sha256": "17607e1ffae4c8d0550bcdfa8900d1289eaffab7ac6243e168d480e019a4cc7c",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-laevatain-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-laevatain-gold.png",
+          "previous": "4-金色/25-莱万汀-金色.png",
+          "bytes": 1550279,
+          "crc32": "5f7828fe",
+          "sha256": "1874d1d78556e4835aa3284adc70f9f6ae5c5474919d4a93801c4947ccdd0af4",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-laevatain-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-snowshine-paper.png",
+          "previous": "1-普通/26-昼雪-普通.png",
+          "bytes": 1409585,
+          "crc32": "e655647b",
+          "sha256": "47a6fca754ace5fa7d2a0a88dcb57ed50dfecf71f44d9eed2dd31de9b1375532",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-snowshine-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-snowshine-glitter.png",
+          "previous": "2-闪亮/26-昼雪-闪亮.png",
+          "bytes": 1808640,
+          "crc32": "7b33499b",
+          "sha256": "1cf95df6ce574fcf4abe50217c0ce48feb8bb9de795d48897c3988a91321e433",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-snowshine-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-snowshine-holo.png",
+          "previous": "3-全息/26-昼雪-全息.png",
+          "bytes": 1634513,
+          "crc32": "8b324044",
+          "sha256": "4e29bf20ece330ce784524a95b8bf0e54c00019fc6d4b8587e2e33470ea3c9b1",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-snowshine-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-snowshine-gold.png",
+          "previous": "4-金色/26-昼雪-金色.png",
+          "bytes": 1554600,
+          "crc32": "2783b1bb",
+          "sha256": "b93ba30273216ed824ed2e42969a016670347a8fb370de75bcf048da6cc8ed71",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-snowshine-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-da-pan-paper.png",
+          "previous": "1-普通/27-大潘-普通.png",
+          "bytes": 1416930,
+          "crc32": "419f38cc",
+          "sha256": "fb51e7bf2313f2f30d65b82e765fe8a93a9392b445e1b8227878387596932189",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-da-pan-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-da-pan-glitter.png",
+          "previous": "2-闪亮/27-大潘-闪亮.png",
+          "bytes": 1809075,
+          "crc32": "b8aaf30c",
+          "sha256": "b7b71479c274a312b2ea293011a6ac423225dfcabaf1928f8eff21f9ddee9c27",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-da-pan-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-da-pan-holo.png",
+          "previous": "3-全息/27-大潘-全息.png",
+          "bytes": 1640950,
+          "crc32": "e8b48dac",
+          "sha256": "b9ff65ef02e80c4488673032f23b55efdd1eaf0e784b7fc891587807e2661962",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-da-pan-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-da-pan-gold.png",
+          "previous": "4-金色/27-大潘-金色.png",
+          "bytes": 1556748,
+          "crc32": "6238adf4",
+          "sha256": "fcc878b63af47f0f29034981d31867c0dbe5f4b64d22d3c7833ff5c7f9d1085d",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-da-pan-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-avywenna-paper.png",
+          "previous": "1-普通/28-艾维文娜-普通.png",
+          "bytes": 1401499,
+          "crc32": "f9aa25e0",
+          "sha256": "b38a2d81c59129119688448ddbd5fa7300a5d3d3600df90a908c1d617ebc382b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-avywenna-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-avywenna-glitter.png",
+          "previous": "2-闪亮/28-艾维文娜-闪亮.png",
+          "bytes": 1823090,
+          "crc32": "a4a51e6f",
+          "sha256": "45be921af92f6350f9f4fd7c0302a9447b5ef4cfee7c9d416f2b9c5b92a50c4b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-avywenna-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-avywenna-holo.png",
+          "previous": "3-全息/28-艾维文娜-全息.png",
+          "bytes": 1631872,
+          "crc32": "16b9a041",
+          "sha256": "01a8c5b3e15f708669fab12a0f6247f502c609743adc903eaed5496e75e6f4a1",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-avywenna-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-avywenna-gold.png",
+          "previous": "4-金色/28-艾维文娜-金色.png",
+          "bytes": 1545951,
+          "crc32": "54817739",
+          "sha256": "7307a9649bf15df989853893e679f6fe4d33c82ff5bc7b4a2126791217321f89",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-avywenna-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-fluorite-paper.png",
+          "previous": "1-普通/29-萤石-普通.png",
+          "bytes": 1411395,
+          "crc32": "b1ac30a7",
+          "sha256": "9816f1cf4a097a4c88b00dbf8f176b63fb88329214013dfa76ec0812007a5b91",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-fluorite-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-fluorite-glitter.png",
+          "previous": "2-闪亮/29-萤石-闪亮.png",
+          "bytes": 1819234,
+          "crc32": "01c1da27",
+          "sha256": "215fb229c0f960cbf615552ac18163c2fe43ba864747a7992cd3feef49d5261c",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-fluorite-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-fluorite-holo.png",
+          "previous": "3-全息/29-萤石-全息.png",
+          "bytes": 1639831,
+          "crc32": "25846971",
+          "sha256": "64b50d3408eaed36745c7242fe9f0969c3abec39b7a35de2f352515e12741e45",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-fluorite-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-fluorite-gold.png",
+          "previous": "4-金色/29-萤石-金色.png",
+          "bytes": 1562056,
+          "crc32": "d1e34ca8",
+          "sha256": "37c9b4753d77016d1acb25d7c2b80f92e32ccbea8b951461796700681217a8d9",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-fluorite-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-akekuri-paper.png",
+          "previous": "1-普通/30-秋栗-普通.png",
+          "bytes": 1408296,
+          "crc32": "132b1af5",
+          "sha256": "f32c637c9223301a582a6c13e8ae77a2094a2c3e55f6ba7ea5350d24ac16d7cf",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-akekuri-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-akekuri-glitter.png",
+          "previous": "2-闪亮/30-秋栗-闪亮.png",
+          "bytes": 1810775,
+          "crc32": "8bdb5a79",
+          "sha256": "54c1c8dae1d1afa145f2c2e7ef0465eb82d64ee17d180cc972f88d18128c1877",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-akekuri-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-akekuri-holo.png",
+          "previous": "3-全息/30-秋栗-全息.png",
+          "bytes": 1633930,
+          "crc32": "d20ecadb",
+          "sha256": "db9320eef612ccfbd0185b3a2eed94b4c37c6935ee558c92df41df5fa807a3b4",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-akekuri-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-akekuri-gold.png",
+          "previous": "4-金色/30-秋栗-金色.png",
+          "bytes": 1548688,
+          "crc32": "056847fc",
+          "sha256": "f8a2377b45f45b8e9f8bbfb7b5e6676459a05d387a36d777d687bbee4158608b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-akekuri-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-catcher-paper.png",
+          "previous": "1-普通/31-卡契尔-普通.png",
+          "bytes": 1413175,
+          "crc32": "afb79e01",
+          "sha256": "29ffa8291a8bbc92d51965bc7a0ad29b581e5cf92212fb7dbb2aab7b41f11cd8",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-catcher-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-catcher-glitter.png",
+          "previous": "2-闪亮/31-卡契尔-闪亮.png",
+          "bytes": 1808000,
+          "crc32": "d0e570ef",
+          "sha256": "c57ac5c2f6c1ed85829c8997d568d848f27b8b14496bcee0d7ffbf8698c54a5e",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-catcher-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-catcher-holo.png",
+          "previous": "3-全息/31-卡契尔-全息.png",
+          "bytes": 1637191,
+          "crc32": "02731097",
+          "sha256": "9d3a0726cea0519edb9139231f3f24ba86f7053723e6c89a94151fe2865306ae",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-catcher-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-catcher-gold.png",
+          "previous": "4-金色/31-卡契尔-金色.png",
+          "bytes": 1551461,
+          "crc32": "c2d0f6e1",
+          "sha256": "e4a3138a85ecd49aa87d636af465eea3cdea5395a94ff6d5ccd3213678ccc4ba",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-catcher-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-estella-paper.png",
+          "previous": "1-普通/32-埃特拉-普通.png",
+          "bytes": 1408286,
+          "crc32": "08ddcedf",
+          "sha256": "85f7940d289573e9146e2531575700b94a54d9bd8ec220d20e1e4db1041e3bcf",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-estella-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-estella-glitter.png",
+          "previous": "2-闪亮/32-埃特拉-闪亮.png",
+          "bytes": 1801051,
+          "crc32": "00962122",
+          "sha256": "f9bc51deee21fd3fc7edfb269c5d53e6c1c5d12ed91cd08cc721c21308b3d2e6",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-estella-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-estella-holo.png",
+          "previous": "3-全息/32-埃特拉-全息.png",
+          "bytes": 1631448,
+          "crc32": "8eed2b18",
+          "sha256": "5aa9c682a927ec7ef0f7c970350baa3dd07a20f233d8c3286dd01bf9eb565001",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-estella-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-estella-gold.png",
+          "previous": "4-金色/32-埃特拉-金色.png",
+          "bytes": 1554947,
+          "crc32": "44f1c0d7",
+          "sha256": "58c5244c2d389e40efd114238f94dd63b311529d0c474a1342bc29c0b722cf21",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-estella-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-antal-paper.png",
+          "previous": "1-普通/33-安塔尔-普通.png",
+          "bytes": 1397720,
+          "crc32": "f636c719",
+          "sha256": "f750f52ae1ef0c56226fe2603a0c364375cfa1d8802f98ec76c26e4c6e008734",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-antal-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-antal-glitter.png",
+          "previous": "2-闪亮/33-安塔尔-闪亮.png",
+          "bytes": 1817367,
+          "crc32": "b3c54e34",
+          "sha256": "9eba85f1ef8aa66a425ab5430552be4039957e26795b5db7d770806b425382e2",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-antal-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-antal-holo.png",
+          "previous": "3-全息/33-安塔尔-全息.png",
+          "bytes": 1629218,
+          "crc32": "bc5855e8",
+          "sha256": "e740db2fca67a1e0ec6e62942a6101dcd136ee80e745b0db708137e9e52233e7",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-antal-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-antal-gold.png",
+          "previous": "4-金色/33-安塔尔-金色.png",
+          "bytes": 1542301,
+          "crc32": "6af806aa",
+          "sha256": "1ff65efa12d1e4f8e8121414121d2ddc7a342f67f5822a161f81c894804d4991",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-antal-gold"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/paper/indigo-operator-gilberta-paper.png",
+          "previous": "1-普通/34-洁尔佩塔-普通.png",
+          "bytes": 1417301,
+          "crc32": "2182b09a",
+          "sha256": "ec3a37330e9d1b92bedb902d96f4fb28490ca86036a36682a16031a12ef3197b",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-gilberta-paper"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/glitter/indigo-operator-gilberta-glitter.png",
+          "previous": "2-闪亮/34-洁尔佩塔-闪亮.png",
+          "bytes": 1815457,
+          "crc32": "5b851335",
+          "sha256": "95aeedda0b11756bab306684562ca72abea1f6943152c6ce47a523683376574c",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-gilberta-glitter"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/holo/indigo-operator-gilberta-holo.png",
+          "previous": "3-全息/34-洁尔佩塔-全息.png",
+          "bytes": 1641381,
+          "crc32": "c8c4ec50",
+          "sha256": "15612e32713d4478d6d157128508056bf9a1f8f1fbca1173fced0df03c265c82",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-gilberta-holo"
+        },
+        {
+          "path": "contingency-contract/indigo/prints/gold/indigo-operator-gilberta-gold.png",
+          "previous": "4-金色/34-洁尔佩塔-金色.png",
+          "bytes": 1561589,
+          "crc32": "12b7eef6",
+          "sha256": "79d7a92d350064a3d2fc73e4597a38264ec2302dcc1eff1d6a991b2503f9a994",
+          "unitId": "contingency-contract-indigo",
+          "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-gilberta-gold"
+        }
+      ],
+      "bytes": 217844882,
+      "sha256": "572e1e8471c5a4954cc84f837bb1f7989abdb47dd72fb1bdbe93af5bb8cf9aac",
+      "role": "package",
+      "expected": 136
+    },
+    {
+      "id": "contingency-contract-indigo-viewer",
+      "path": "viewer.html",
+      "nameZh": "潮起云涌.html",
+      "role": "viewer",
+      "origin": {
+        "file": "潮起云涌.html"
+      },
+      "bytes": 897987,
+      "sha256": "d92b4fb11bd199a323627ab67cd72763b5a818d3425df5e3500c22d4aa1d96c2"
+    },
+    {
+      "id": "contingency-contract-indigo-previews-finishes",
+      "path": "previews/finishes.png",
+      "nameZh": "陈千语-四档预览.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "陈千语-四档预览.png"
+      },
+      "bytes": 1402472,
+      "sha256": "6a2687a6ad2b9ffd7d3ff1e404cc50fa2741c8f16afdb558aa5b7d88f8dcfb47",
+      "width": 1800,
+      "height": 574
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-endministrator-paper",
+      "path": "prints/paper/indigo-operator-endministrator-paper.png",
+      "nameZh": "01-管理员-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/01-管理员-普通.png"
+      },
+      "bytes": 1404600,
+      "sha256": "177283d32e3349e575fd3aaf315cc8faa44c2cbcdd40d7b3f2947effb9fd97cc",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-endministrator-glitter",
+      "path": "prints/glitter/indigo-operator-endministrator-glitter.png",
+      "nameZh": "01-管理员-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/01-管理员-闪亮.png"
+      },
+      "bytes": 1824183,
+      "sha256": "4be73204c41da7f80bbf0f16452d1545c25bce2e57624bd3a6dc711d7f293382",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-endministrator-holo",
+      "path": "prints/holo/indigo-operator-endministrator-holo.png",
+      "nameZh": "01-管理员-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/01-管理员-全息.png"
+      },
+      "bytes": 1631700,
+      "sha256": "4dba7b90dbad7510feab63d2e85c8c57e9c086abcefabebc27c241e73e26af3b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-endministrator-gold",
+      "path": "prints/gold/indigo-operator-endministrator-gold.png",
+      "nameZh": "01-管理员-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/01-管理员-金色.png"
+      },
+      "bytes": 1543186,
+      "sha256": "eb799ae7e60a5bea8a9918ddf91bb2b2dea56c3692b7e75738ed4515b81c4c4e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-chen-qianyu-paper",
+      "path": "prints/paper/indigo-operator-chen-qianyu-paper.png",
+      "nameZh": "02-陈千语-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/02-陈千语-普通.png"
+      },
+      "bytes": 1401146,
+      "sha256": "cd495233617465fb3270a07905cfda33f9edbb983ebc3d10604e2ae5c7f3858e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-chen-qianyu-glitter",
+      "path": "prints/glitter/indigo-operator-chen-qianyu-glitter.png",
+      "nameZh": "02-陈千语-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/02-陈千语-闪亮.png"
+      },
+      "bytes": 1799924,
+      "sha256": "3682812f7fd9dee2e6f6469a5a1cc558ab3dc907d25e589bb6f100d395ebb38b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-chen-qianyu-holo",
+      "path": "prints/holo/indigo-operator-chen-qianyu-holo.png",
+      "nameZh": "02-陈千语-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/02-陈千语-全息.png"
+      },
+      "bytes": 1627477,
+      "sha256": "754bd0b87c26c3c9ad4eb79d4f45fa3aa4845e1ef96ecc6a48e5885a1f0b3c72",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-chen-qianyu-gold",
+      "path": "prints/gold/indigo-operator-chen-qianyu-gold.png",
+      "nameZh": "02-陈千语-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/02-陈千语-金色.png"
+      },
+      "bytes": 1550567,
+      "sha256": "04cc7369d939c2137e08cb969a6227ceb34a2cbf1938d152fe231dd0b254ad7f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-perlica-paper",
+      "path": "prints/paper/indigo-operator-perlica-paper.png",
+      "nameZh": "03-佩丽卡-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/03-佩丽卡-普通.png"
+      },
+      "bytes": 1410419,
+      "sha256": "edd0a980a441e5f8f5c80198805662e5f9d1b6031e0cf22964dbcb9aaa9cba07",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-perlica-glitter",
+      "path": "prints/glitter/indigo-operator-perlica-glitter.png",
+      "nameZh": "03-佩丽卡-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/03-佩丽卡-闪亮.png"
+      },
+      "bytes": 1813955,
+      "sha256": "99c36126fd0dbb09d9ecfca18f3e078ef102a77294eb98df8ee79fd29713c0d3",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-perlica-holo",
+      "path": "prints/holo/indigo-operator-perlica-holo.png",
+      "nameZh": "03-佩丽卡-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/03-佩丽卡-全息.png"
+      },
+      "bytes": 1637396,
+      "sha256": "171730bd81ca7a3fb642285eac4344bcf77919b429b7b51124a13381caea2f58",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-perlica-gold",
+      "path": "prints/gold/indigo-operator-perlica-gold.png",
+      "nameZh": "03-佩丽卡-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/03-佩丽卡-金色.png"
+      },
+      "bytes": 1557682,
+      "sha256": "fccc7a0c4ad380583a6436e7ecbfd0c27a63efd0a2155e9753c38e79902b7b14",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-yvonne-paper",
+      "path": "prints/paper/indigo-operator-yvonne-paper.png",
+      "nameZh": "04-伊冯-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/04-伊冯-普通.png"
+      },
+      "bytes": 1406814,
+      "sha256": "d967aa5fed5acbdd60cb9db95a104560bdc8374ccbb92021ba436c8e5785a85c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-yvonne-glitter",
+      "path": "prints/glitter/indigo-operator-yvonne-glitter.png",
+      "nameZh": "04-伊冯-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/04-伊冯-闪亮.png"
+      },
+      "bytes": 1818588,
+      "sha256": "614ca5352344bdd58db58886d855fadbef99dcf4b96256e7df91a8a33fb53503",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-yvonne-holo",
+      "path": "prints/holo/indigo-operator-yvonne-holo.png",
+      "nameZh": "04-伊冯-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/04-伊冯-全息.png"
+      },
+      "bytes": 1634964,
+      "sha256": "c6600a0951d638b54512e60ef1ff345b591cd627c78f64770253d2ec3af835fb",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-yvonne-gold",
+      "path": "prints/gold/indigo-operator-yvonne-gold.png",
+      "nameZh": "04-伊冯-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/04-伊冯-金色.png"
+      },
+      "bytes": 1554942,
+      "sha256": "4bd063bf3d651e941a8032a89d6e2499cc900243ef004e0b4b916cb2611ea88f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-pogranichnik-paper",
+      "path": "prints/paper/indigo-operator-pogranichnik-paper.png",
+      "nameZh": "05-骏卫-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/05-骏卫-普通.png"
+      },
+      "bytes": 1404245,
+      "sha256": "830c20097622ba35a13928e1d9e9fb21f351ffaf96d6290ec64746787f5c12ac",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-pogranichnik-glitter",
+      "path": "prints/glitter/indigo-operator-pogranichnik-glitter.png",
+      "nameZh": "05-骏卫-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/05-骏卫-闪亮.png"
+      },
+      "bytes": 1809549,
+      "sha256": "7e44194f3422d489759d843d3cd8eb313d70491e1ddd37f8f4508c026f81187c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-pogranichnik-holo",
+      "path": "prints/holo/indigo-operator-pogranichnik-holo.png",
+      "nameZh": "05-骏卫-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/05-骏卫-全息.png"
+      },
+      "bytes": 1635222,
+      "sha256": "d177783be6f9991db5ef2be35759969b94a2251bc2e2bc8fb3581d734fe037a4",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-pogranichnik-gold",
+      "path": "prints/gold/indigo-operator-pogranichnik-gold.png",
+      "nameZh": "05-骏卫-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/05-骏卫-金色.png"
+      },
+      "bytes": 1556489,
+      "sha256": "4de94ed8fcccf6f284714f3ecd982b7b30e449b587afdc41658c00757105eb8c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-ember-paper",
+      "path": "prints/paper/indigo-operator-ember-paper.png",
+      "nameZh": "06-余烬-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/06-余烬-普通.png"
+      },
+      "bytes": 1409056,
+      "sha256": "7a54197c21e02f9bf9699945d46b536e9461ffd5471132ea18218e66ab083581",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-ember-glitter",
+      "path": "prints/glitter/indigo-operator-ember-glitter.png",
+      "nameZh": "06-余烬-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/06-余烬-闪亮.png"
+      },
+      "bytes": 1808639,
+      "sha256": "a688da65c2ca4ec06dc5fc584cf1e10a23478d3689ddf8d1284eb2786c50732e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-ember-holo",
+      "path": "prints/holo/indigo-operator-ember-holo.png",
+      "nameZh": "06-余烬-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/06-余烬-全息.png"
+      },
+      "bytes": 1634758,
+      "sha256": "f38cf0840068b0722712284ddcb3aae2e495dded58ba3e0589a1fac2374979ea",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-ember-gold",
+      "path": "prints/gold/indigo-operator-ember-gold.png",
+      "nameZh": "06-余烬-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/06-余烬-金色.png"
+      },
+      "bytes": 1548850,
+      "sha256": "e4d598f790281fdf3b87710983fefaf94f622b52819857121a7163f4ba5f787f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-lifeng-paper",
+      "path": "prints/paper/indigo-operator-lifeng-paper.png",
+      "nameZh": "07-黎风-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/07-黎风-普通.png"
+      },
+      "bytes": 1412308,
+      "sha256": "e128656c39dc28449c8baf2916cdc47fae667b25a480b15ad3c7a48565f86f70",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-lifeng-glitter",
+      "path": "prints/glitter/indigo-operator-lifeng-glitter.png",
+      "nameZh": "07-黎风-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/07-黎风-闪亮.png"
+      },
+      "bytes": 1806507,
+      "sha256": "4fa01ea53d07c5c968c045db108171a0d197d05f16d43e26ec50f6ac0c9ab802",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-lifeng-holo",
+      "path": "prints/holo/indigo-operator-lifeng-holo.png",
+      "nameZh": "07-黎风-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/07-黎风-全息.png"
+      },
+      "bytes": 1637635,
+      "sha256": "630dde91d3fc0a1b8066ac2eb1a57692f9f1a491a364e4486f1774b42fdced23",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-lifeng-gold",
+      "path": "prints/gold/indigo-operator-lifeng-gold.png",
+      "nameZh": "07-黎风-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/07-黎风-金色.png"
+      },
+      "bytes": 1554965,
+      "sha256": "1eeeb22db98477a7e73c0b435585c5472f58c71eb6f69d8421f92cab06bcc3f8",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-last-rite-paper",
+      "path": "prints/paper/indigo-operator-last-rite-paper.png",
+      "nameZh": "08-别礼-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/08-别礼-普通.png"
+      },
+      "bytes": 1415349,
+      "sha256": "a2b2a08f6a14dc0db6b85bd457bf9be2de1fa77408ac6aa6d02d8c2ac2f3a77f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-last-rite-glitter",
+      "path": "prints/glitter/indigo-operator-last-rite-glitter.png",
+      "nameZh": "08-别礼-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/08-别礼-闪亮.png"
+      },
+      "bytes": 1805192,
+      "sha256": "85e114cbfe44ae04fbee741bee00d5511a0e2acccd41f3c25f2171d0db896b19",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-last-rite-holo",
+      "path": "prints/holo/indigo-operator-last-rite-holo.png",
+      "nameZh": "08-别礼-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/08-别礼-全息.png"
+      },
+      "bytes": 1636451,
+      "sha256": "32102257d5afe081d8cf4ff9040b9f0b19933776905a5d02ca8fdca8f2296579",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-last-rite-gold",
+      "path": "prints/gold/indigo-operator-last-rite-gold.png",
+      "nameZh": "08-别礼-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/08-别礼-金色.png"
+      },
+      "bytes": 1551920,
+      "sha256": "9ac111cd06e4def7df2e396a3a30cad32303b8928b944d908a7669dd603e62d1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-arclight-paper",
+      "path": "prints/paper/indigo-operator-arclight-paper.png",
+      "nameZh": "09-弧光-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/09-弧光-普通.png"
+      },
+      "bytes": 1403506,
+      "sha256": "3dcbe17f4f2fb0608e0f2953d19e265d86c1643e703e469aa637f6e5b4aa5730",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-arclight-glitter",
+      "path": "prints/glitter/indigo-operator-arclight-glitter.png",
+      "nameZh": "09-弧光-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/09-弧光-闪亮.png"
+      },
+      "bytes": 1818133,
+      "sha256": "560db943836fcb727ca6424ae06ad922a7511929f82de70926fc97559f6d55e5",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-arclight-holo",
+      "path": "prints/holo/indigo-operator-arclight-holo.png",
+      "nameZh": "09-弧光-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/09-弧光-全息.png"
+      },
+      "bytes": 1631757,
+      "sha256": "51c6753e6ed7c40ead947dbe7a27485b28026e74079b9966621404e659f6eeda",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-arclight-gold",
+      "path": "prints/gold/indigo-operator-arclight-gold.png",
+      "nameZh": "09-弧光-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/09-弧光-金色.png"
+      },
+      "bytes": 1547667,
+      "sha256": "9ee1ef31d4884cbd975152865b1ed491f28df77f155cefe2e81e6c5d28e954d0",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-ardelia-paper",
+      "path": "prints/paper/indigo-operator-ardelia-paper.png",
+      "nameZh": "10-艾尔黛拉-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/10-艾尔黛拉-普通.png"
+      },
+      "bytes": 1405714,
+      "sha256": "c8d76a2d93c8521891d9f1211397de65b66bb1a1360a59b7013da0bbb37d5d17",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-ardelia-glitter",
+      "path": "prints/glitter/indigo-operator-ardelia-glitter.png",
+      "nameZh": "10-艾尔黛拉-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/10-艾尔黛拉-闪亮.png"
+      },
+      "bytes": 1800727,
+      "sha256": "859d2a9a48e7fc6b58b98cf81552c68c013f7b98d5bd2b0772e269d1b5dcd355",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-ardelia-holo",
+      "path": "prints/holo/indigo-operator-ardelia-holo.png",
+      "nameZh": "10-艾尔黛拉-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/10-艾尔黛拉-全息.png"
+      },
+      "bytes": 1629708,
+      "sha256": "20239ac8dd5b26b1339a8860456c3dc7566098d048f8385c4af8b97be5854dce",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-ardelia-gold",
+      "path": "prints/gold/indigo-operator-ardelia-gold.png",
+      "nameZh": "10-艾尔黛拉-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/10-艾尔黛拉-金色.png"
+      },
+      "bytes": 1545175,
+      "sha256": "2c31f0ab03ccac940c487480c4e74adf1405a4364899c02202e4be5dffee326b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-tangtang-paper",
+      "path": "prints/paper/indigo-operator-tangtang-paper.png",
+      "nameZh": "11-汤汤-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/11-汤汤-普通.png"
+      },
+      "bytes": 1419693,
+      "sha256": "bb8542c240a94f64233de45cb55e72351454442fa3f19ea65742c292c492e03c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-tangtang-glitter",
+      "path": "prints/glitter/indigo-operator-tangtang-glitter.png",
+      "nameZh": "11-汤汤-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/11-汤汤-闪亮.png"
+      },
+      "bytes": 1815175,
+      "sha256": "9d6424c2f62f72328268fe8a3728d77ecc6ead62f90ca37befbcf9d75ec17349",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-tangtang-holo",
+      "path": "prints/holo/indigo-operator-tangtang-holo.png",
+      "nameZh": "11-汤汤-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/11-汤汤-全息.png"
+      },
+      "bytes": 1642381,
+      "sha256": "35ce3b2c22e75eb6c6c6602392f44c0fd8967b195650fdca6d5216821899214b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-tangtang-gold",
+      "path": "prints/gold/indigo-operator-tangtang-gold.png",
+      "nameZh": "11-汤汤-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/11-汤汤-金色.png"
+      },
+      "bytes": 1560461,
+      "sha256": "feaba629aab050c030d49e56f6088faa677ff45d82634e0a7c005e771964e07f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-arcane-paper",
+      "path": "prints/paper/indigo-operator-arcane-paper.png",
+      "nameZh": "12-诀-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/12-诀-普通.png"
+      },
+      "bytes": 1405656,
+      "sha256": "1093b2f6d51362884366316fadd56bdd74e2a751e6ae059c1de1a34af410d02f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-arcane-glitter",
+      "path": "prints/glitter/indigo-operator-arcane-glitter.png",
+      "nameZh": "12-诀-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/12-诀-闪亮.png"
+      },
+      "bytes": 1802065,
+      "sha256": "5ee74b1c3429ff435fb5801319a0b7df5f5c713e261e972ac794af0c97a753fc",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-arcane-holo",
+      "path": "prints/holo/indigo-operator-arcane-holo.png",
+      "nameZh": "12-诀-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/12-诀-全息.png"
+      },
+      "bytes": 1633292,
+      "sha256": "524e87b1ee3db2adf240306c9a9fde120d50171a1bd2a93b9fea3e50f94bb8e2",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-arcane-gold",
+      "path": "prints/gold/indigo-operator-arcane-gold.png",
+      "nameZh": "12-诀-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/12-诀-金色.png"
+      },
+      "bytes": 1549446,
+      "sha256": "1d40fac43d3e72ca4bb0a0819350a057c00b9d0eaeb3a558d03741954c3d6e02",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-typhoeus-paper",
+      "path": "prints/paper/indigo-operator-typhoeus-paper.png",
+      "nameZh": "13-提弗洛斯-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/13-提弗洛斯-普通.png"
+      },
+      "bytes": 1407189,
+      "sha256": "bbb9c7c77c4f7b3d3194d895315d48a404906cb91a0ae068a3189c066b0ac784",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-typhoeus-glitter",
+      "path": "prints/glitter/indigo-operator-typhoeus-glitter.png",
+      "nameZh": "13-提弗洛斯-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/13-提弗洛斯-闪亮.png"
+      },
+      "bytes": 1805052,
+      "sha256": "bc026545a452655ba8fa4d198a15f48add69a20fc78da32fb20ddc332a18e364",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-typhoeus-holo",
+      "path": "prints/holo/indigo-operator-typhoeus-holo.png",
+      "nameZh": "13-提弗洛斯-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/13-提弗洛斯-全息.png"
+      },
+      "bytes": 1634954,
+      "sha256": "ea7b47adf5102df4ae5a144c08159cf8a7410e0d742f023d5929c079c48f4b65",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-typhoeus-gold",
+      "path": "prints/gold/indigo-operator-typhoeus-gold.png",
+      "nameZh": "13-提弗洛斯-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/13-提弗洛斯-金色.png"
+      },
+      "bytes": 1555585,
+      "sha256": "6f4afc734e76d8b298f8bf1d199079cc6f5dc8f02d09f82eca3bc416e83eb426",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-si-paper",
+      "path": "prints/paper/indigo-operator-si-paper.png",
+      "nameZh": "14-祀-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/14-祀-普通.png"
+      },
+      "bytes": 1400241,
+      "sha256": "7603eb3a268f0d5e9bda70b3b2543089a577b06b5a31504b91cc1ed6b7f53286",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-si-glitter",
+      "path": "prints/glitter/indigo-operator-si-glitter.png",
+      "nameZh": "14-祀-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/14-祀-闪亮.png"
+      },
+      "bytes": 1792201,
+      "sha256": "ecda4027de03c548fa3087307ca436ae16fd1b9df1f6b37320730726af774775",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-si-holo",
+      "path": "prints/holo/indigo-operator-si-holo.png",
+      "nameZh": "14-祀-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/14-祀-全息.png"
+      },
+      "bytes": 1622898,
+      "sha256": "952b3750b29e6335ea389bf957a1bc89126d3a67c25d2cc72352d71ad1deffa9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-si-gold",
+      "path": "prints/gold/indigo-operator-si-gold.png",
+      "nameZh": "14-祀-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/14-祀-金色.png"
+      },
+      "bytes": 1545618,
+      "sha256": "8c273c59bc2182b59229713b733041290c3d8f6c9c11f31de99d3c795c046c86",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-purrchena-paper",
+      "path": "prints/paper/indigo-operator-purrchena-paper.png",
+      "nameZh": "15-噗切娜-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/15-噗切娜-普通.png"
+      },
+      "bytes": 1418273,
+      "sha256": "cb3d5d2b239ae934ef9a82d4256eadba413aafd8f03038c14b63c00e30958c1d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-purrchena-glitter",
+      "path": "prints/glitter/indigo-operator-purrchena-glitter.png",
+      "nameZh": "15-噗切娜-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/15-噗切娜-闪亮.png"
+      },
+      "bytes": 1821676,
+      "sha256": "cbd63c1617f22c871b1900c5e777098e6c0eb5db53e385b3999e9d5fe7b74671",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-purrchena-holo",
+      "path": "prints/holo/indigo-operator-purrchena-holo.png",
+      "nameZh": "15-噗切娜-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/15-噗切娜-全息.png"
+      },
+      "bytes": 1646447,
+      "sha256": "1a57f3a62f3c9d75b3f3f4a65ae72c285a5a12b145af315322930770007aeeb6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-purrchena-gold",
+      "path": "prints/gold/indigo-operator-purrchena-gold.png",
+      "nameZh": "15-噗切娜-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/15-噗切娜-金色.png"
+      },
+      "bytes": 1569182,
+      "sha256": "0aa26f4b8b1f269fa2056aaf3c8fa48895b6c7c5eb724fe62ebd4468af16ac3d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-argent-flow-paper",
+      "path": "prints/paper/indigo-operator-argent-flow-paper.png",
+      "nameZh": "16-明河-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/16-明河-普通.png"
+      },
+      "bytes": 1402903,
+      "sha256": "3ef79b417767f6a4da569a7cbf2a7816d7e2db23c7c2e6938610eeb696c0d27d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-argent-flow-glitter",
+      "path": "prints/glitter/indigo-operator-argent-flow-glitter.png",
+      "nameZh": "16-明河-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/16-明河-闪亮.png"
+      },
+      "bytes": 1795284,
+      "sha256": "a8d22f6a71efcfd5a7a6aa8beba3eaf51f4edeba14be9212c66f9ae775abb865",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-argent-flow-holo",
+      "path": "prints/holo/indigo-operator-argent-flow-holo.png",
+      "nameZh": "16-明河-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/16-明河-全息.png"
+      },
+      "bytes": 1629274,
+      "sha256": "1619aa2ddd589794ee8b36ab3a2e049fffb2e1ee34ebf1792664612a28ce0e67",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-argent-flow-gold",
+      "path": "prints/gold/indigo-operator-argent-flow-gold.png",
+      "nameZh": "16-明河-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/16-明河-金色.png"
+      },
+      "bytes": 1553613,
+      "sha256": "1b03982bd14a45c868931f115cfea8f4b3ee94964fc3612b29286c2c985e7018",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-xaihi-paper",
+      "path": "prints/paper/indigo-operator-xaihi-paper.png",
+      "nameZh": "17-赛希-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/17-赛希-普通.png"
+      },
+      "bytes": 1407182,
+      "sha256": "9f2b93f985e51fd8a2b24814c4f79e91f5b396fdf26f900807cc05ed64fc9f55",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-xaihi-glitter",
+      "path": "prints/glitter/indigo-operator-xaihi-glitter.png",
+      "nameZh": "17-赛希-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/17-赛希-闪亮.png"
+      },
+      "bytes": 1807853,
+      "sha256": "6ac03768adf6009c4d612e7474bb79306cff56fbf6fa2d85bc1d42a98bee4685",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-xaihi-holo",
+      "path": "prints/holo/indigo-operator-xaihi-holo.png",
+      "nameZh": "17-赛希-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/17-赛希-全息.png"
+      },
+      "bytes": 1635655,
+      "sha256": "3b145f3b22d24f47ced08d86d37cbcfca403946f74b684527ae618060c781b2a",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-xaihi-gold",
+      "path": "prints/gold/indigo-operator-xaihi-gold.png",
+      "nameZh": "17-赛希-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/17-赛希-金色.png"
+      },
+      "bytes": 1558528,
+      "sha256": "e7405e4a563cf6826e0260e7e9ef143c2e3163d829785c04b9dcdac3148ac41f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-rossi-paper",
+      "path": "prints/paper/indigo-operator-rossi-paper.png",
+      "nameZh": "18-洛茜-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/18-洛茜-普通.png"
+      },
+      "bytes": 1403877,
+      "sha256": "84d557594158285df87c13e091cfd2e4da3a2cbde285ce8162cd0aa7f6020a8f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-rossi-glitter",
+      "path": "prints/glitter/indigo-operator-rossi-glitter.png",
+      "nameZh": "18-洛茜-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/18-洛茜-闪亮.png"
+      },
+      "bytes": 1795912,
+      "sha256": "804f87aae9c57c2957ca632d705f2f76dbd06a132c6acd6536bf54fd75a40fc4",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-rossi-holo",
+      "path": "prints/holo/indigo-operator-rossi-holo.png",
+      "nameZh": "18-洛茜-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/18-洛茜-全息.png"
+      },
+      "bytes": 1629365,
+      "sha256": "112c4274981c3338fed2dd0f659961aa4a19ca12192762ccbc4eef64843ac522",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-rossi-gold",
+      "path": "prints/gold/indigo-operator-rossi-gold.png",
+      "nameZh": "18-洛茜-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/18-洛茜-金色.png"
+      },
+      "bytes": 1552144,
+      "sha256": "ec1c8710d3de7d70194d1e96d4ecaa6900a60b2848c161c60b40c904d1caf328",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-alesh-paper",
+      "path": "prints/paper/indigo-operator-alesh-paper.png",
+      "nameZh": "19-阿列什-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/19-阿列什-普通.png"
+      },
+      "bytes": 1400512,
+      "sha256": "3ce7e1f0dff53a016f1180206f7ba45f33de3cc16ec5a825c2f4744b161bbe9f",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-alesh-glitter",
+      "path": "prints/glitter/indigo-operator-alesh-glitter.png",
+      "nameZh": "19-阿列什-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/19-阿列什-闪亮.png"
+      },
+      "bytes": 1806455,
+      "sha256": "91c446d1a33c14c3b949aa70e4767431683147101ff492796b5e8c9897ab60b9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-alesh-holo",
+      "path": "prints/holo/indigo-operator-alesh-holo.png",
+      "nameZh": "19-阿列什-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/19-阿列什-全息.png"
+      },
+      "bytes": 1626417,
+      "sha256": "3d95c5fc09fa94244468772c1df85f0e6386d04e2fbca69447405c83242fd6a3",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-alesh-gold",
+      "path": "prints/gold/indigo-operator-alesh-gold.png",
+      "nameZh": "19-阿列什-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/19-阿列什-金色.png"
+      },
+      "bytes": 1545534,
+      "sha256": "cf1d6c0f60fda61061cc3fb08ec07e18ec1735a3f0a0d1ae6449ee538d355828",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-camille-paper",
+      "path": "prints/paper/indigo-operator-camille-paper.png",
+      "nameZh": "20-卡缪-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/20-卡缪-普通.png"
+      },
+      "bytes": 1414600,
+      "sha256": "e6efec66ee2d13db7f22dc2c15e6759f23c76d0fe642c4cd5e273327cb6e756e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-camille-glitter",
+      "path": "prints/glitter/indigo-operator-camille-glitter.png",
+      "nameZh": "20-卡缪-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/20-卡缪-闪亮.png"
+      },
+      "bytes": 1807876,
+      "sha256": "c1f233375c8b178c45fffa1421d06f074764aa303b07d832820c865bfc7aa747",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-camille-holo",
+      "path": "prints/holo/indigo-operator-camille-holo.png",
+      "nameZh": "20-卡缪-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/20-卡缪-全息.png"
+      },
+      "bytes": 1637756,
+      "sha256": "8488da1b204179552c06e1a8baa653b7214f8f7dad3d6125df04a5d3c35c0356",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-camille-gold",
+      "path": "prints/gold/indigo-operator-camille-gold.png",
+      "nameZh": "20-卡缪-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/20-卡缪-金色.png"
+      },
+      "bytes": 1559527,
+      "sha256": "9a4a8ab33d975ccb75a65d9949a9878201dfb516c57b7333e277f2042b4a3e6d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-zhuang-fangyi-paper",
+      "path": "prints/paper/indigo-operator-zhuang-fangyi-paper.png",
+      "nameZh": "21-庄方宜-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/21-庄方宜-普通.png"
+      },
+      "bytes": 1409286,
+      "sha256": "132e8b6da0f3d3f651e93972c3c1ef1db05e7f84d052f6a1c4eabb9ece0adcd9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-zhuang-fangyi-glitter",
+      "path": "prints/glitter/indigo-operator-zhuang-fangyi-glitter.png",
+      "nameZh": "21-庄方宜-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/21-庄方宜-闪亮.png"
+      },
+      "bytes": 1819875,
+      "sha256": "616d485f74b4171e33efedaf5f2cbbce92ae752f32132f4d6ca96932fa2c47df",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-zhuang-fangyi-holo",
+      "path": "prints/holo/indigo-operator-zhuang-fangyi-holo.png",
+      "nameZh": "21-庄方宜-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/21-庄方宜-全息.png"
+      },
+      "bytes": 1639085,
+      "sha256": "4cf2f0a91fcb63f0367d4cddc203a216f10f990f215ffda765f6e068546f16ef",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-zhuang-fangyi-gold",
+      "path": "prints/gold/indigo-operator-zhuang-fangyi-gold.png",
+      "nameZh": "21-庄方宜-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/21-庄方宜-金色.png"
+      },
+      "bytes": 1556875,
+      "sha256": "e71bf6aaa892ed5a5f425c6c0438c437ea324bce61b15a35bf5212517c013e68",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-mi-fu-paper",
+      "path": "prints/paper/indigo-operator-mi-fu-paper.png",
+      "nameZh": "22-弭弗-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/22-弭弗-普通.png"
+      },
+      "bytes": 1404063,
+      "sha256": "eceb59cc3e632c15299813842bef528dbfc84df664b7427546b1e27ab2145c01",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-mi-fu-glitter",
+      "path": "prints/glitter/indigo-operator-mi-fu-glitter.png",
+      "nameZh": "22-弭弗-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/22-弭弗-闪亮.png"
+      },
+      "bytes": 1809633,
+      "sha256": "cb3a38632c2b19e2f979ffa94664a55cee3ec58e0a1622bd0fe1533ce76e2287",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-mi-fu-holo",
+      "path": "prints/holo/indigo-operator-mi-fu-holo.png",
+      "nameZh": "22-弭弗-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/22-弭弗-全息.png"
+      },
+      "bytes": 1632260,
+      "sha256": "faf5ce216733cd51375e2651d79df2af407e8b1f1f9a68830fe915873bc1ead6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-mi-fu-gold",
+      "path": "prints/gold/indigo-operator-mi-fu-gold.png",
+      "nameZh": "22-弭弗-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/22-弭弗-金色.png"
+      },
+      "bytes": 1547593,
+      "sha256": "bc9cfb4eea1b09d73329343fdbe54dfabe4ec077c0ef14aa6d5417451b892d11",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-wulfgard-paper",
+      "path": "prints/paper/indigo-operator-wulfgard-paper.png",
+      "nameZh": "23-狼卫-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/23-狼卫-普通.png"
+      },
+      "bytes": 1408489,
+      "sha256": "023608aacf5bde6b1251324a124f8f84bfede36d1d81d9788c4a4909f3153e70",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-wulfgard-glitter",
+      "path": "prints/glitter/indigo-operator-wulfgard-glitter.png",
+      "nameZh": "23-狼卫-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/23-狼卫-闪亮.png"
+      },
+      "bytes": 1810442,
+      "sha256": "cdda0a2bbd32a8a788fc774f30ff9e666ffbe20699dc80f4f0cc5f778bb1da22",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-wulfgard-holo",
+      "path": "prints/holo/indigo-operator-wulfgard-holo.png",
+      "nameZh": "23-狼卫-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/23-狼卫-全息.png"
+      },
+      "bytes": 1630137,
+      "sha256": "7880d0ff4783ee6dd33126748f519d43105b05c7e18ab19780a23a5db2c4dadc",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-wulfgard-gold",
+      "path": "prints/gold/indigo-operator-wulfgard-gold.png",
+      "nameZh": "23-狼卫-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/23-狼卫-金色.png"
+      },
+      "bytes": 1550558,
+      "sha256": "5a42dadccda3ee634fde1ff2fb2c8fe2da787613d0605ae36d4888812fdd91b0",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-liino-paper",
+      "path": "prints/paper/indigo-operator-liino-paper.png",
+      "nameZh": "24-梨诺-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/24-梨诺-普通.png"
+      },
+      "bytes": 1418572,
+      "sha256": "93d9796d791c2abacf5af2a46ce9ee79c1abfb2f28bd1af68103b143c3db0e10",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-liino-glitter",
+      "path": "prints/glitter/indigo-operator-liino-glitter.png",
+      "nameZh": "24-梨诺-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/24-梨诺-闪亮.png"
+      },
+      "bytes": 1825091,
+      "sha256": "56bc9bdc04a80cdfe73b9bdc66336f1b21a0a5775fc41ccea9f1c6d44e66ad2b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-liino-holo",
+      "path": "prints/holo/indigo-operator-liino-holo.png",
+      "nameZh": "24-梨诺-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/24-梨诺-全息.png"
+      },
+      "bytes": 1641526,
+      "sha256": "a938b370bd717e081dbf8ae0749529fe1511ca42d09fe92375c91b49a305eaba",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-liino-gold",
+      "path": "prints/gold/indigo-operator-liino-gold.png",
+      "nameZh": "24-梨诺-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/24-梨诺-金色.png"
+      },
+      "bytes": 1560423,
+      "sha256": "ddd6d423fc26e99f0a8b291787f9d8dffef5b9a4b4448bcc9ed0e53d90514681",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-laevatain-paper",
+      "path": "prints/paper/indigo-operator-laevatain-paper.png",
+      "nameZh": "25-莱万汀-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/25-莱万汀-普通.png"
+      },
+      "bytes": 1409284,
+      "sha256": "077195bb1fd59c28f9cd5f190e2199330cef5e007f0003639fb590352ed5df71",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-laevatain-glitter",
+      "path": "prints/glitter/indigo-operator-laevatain-glitter.png",
+      "nameZh": "25-莱万汀-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/25-莱万汀-闪亮.png"
+      },
+      "bytes": 1813951,
+      "sha256": "57e9fbd79adfce06174bebe02f4ae2061c8e4fae93aa4d23fa813ade1d1189a5",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-laevatain-holo",
+      "path": "prints/holo/indigo-operator-laevatain-holo.png",
+      "nameZh": "25-莱万汀-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/25-莱万汀-全息.png"
+      },
+      "bytes": 1636462,
+      "sha256": "17607e1ffae4c8d0550bcdfa8900d1289eaffab7ac6243e168d480e019a4cc7c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-laevatain-gold",
+      "path": "prints/gold/indigo-operator-laevatain-gold.png",
+      "nameZh": "25-莱万汀-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/25-莱万汀-金色.png"
+      },
+      "bytes": 1550279,
+      "sha256": "1874d1d78556e4835aa3284adc70f9f6ae5c5474919d4a93801c4947ccdd0af4",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-snowshine-paper",
+      "path": "prints/paper/indigo-operator-snowshine-paper.png",
+      "nameZh": "26-昼雪-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/26-昼雪-普通.png"
+      },
+      "bytes": 1409585,
+      "sha256": "47a6fca754ace5fa7d2a0a88dcb57ed50dfecf71f44d9eed2dd31de9b1375532",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-snowshine-glitter",
+      "path": "prints/glitter/indigo-operator-snowshine-glitter.png",
+      "nameZh": "26-昼雪-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/26-昼雪-闪亮.png"
+      },
+      "bytes": 1808640,
+      "sha256": "1cf95df6ce574fcf4abe50217c0ce48feb8bb9de795d48897c3988a91321e433",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-snowshine-holo",
+      "path": "prints/holo/indigo-operator-snowshine-holo.png",
+      "nameZh": "26-昼雪-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/26-昼雪-全息.png"
+      },
+      "bytes": 1634513,
+      "sha256": "4e29bf20ece330ce784524a95b8bf0e54c00019fc6d4b8587e2e33470ea3c9b1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-snowshine-gold",
+      "path": "prints/gold/indigo-operator-snowshine-gold.png",
+      "nameZh": "26-昼雪-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/26-昼雪-金色.png"
+      },
+      "bytes": 1554600,
+      "sha256": "b93ba30273216ed824ed2e42969a016670347a8fb370de75bcf048da6cc8ed71",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-da-pan-paper",
+      "path": "prints/paper/indigo-operator-da-pan-paper.png",
+      "nameZh": "27-大潘-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/27-大潘-普通.png"
+      },
+      "bytes": 1416930,
+      "sha256": "fb51e7bf2313f2f30d65b82e765fe8a93a9392b445e1b8227878387596932189",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-da-pan-glitter",
+      "path": "prints/glitter/indigo-operator-da-pan-glitter.png",
+      "nameZh": "27-大潘-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/27-大潘-闪亮.png"
+      },
+      "bytes": 1809075,
+      "sha256": "b7b71479c274a312b2ea293011a6ac423225dfcabaf1928f8eff21f9ddee9c27",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-da-pan-holo",
+      "path": "prints/holo/indigo-operator-da-pan-holo.png",
+      "nameZh": "27-大潘-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/27-大潘-全息.png"
+      },
+      "bytes": 1640950,
+      "sha256": "b9ff65ef02e80c4488673032f23b55efdd1eaf0e784b7fc891587807e2661962",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-da-pan-gold",
+      "path": "prints/gold/indigo-operator-da-pan-gold.png",
+      "nameZh": "27-大潘-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/27-大潘-金色.png"
+      },
+      "bytes": 1556748,
+      "sha256": "fcc878b63af47f0f29034981d31867c0dbe5f4b64d22d3c7833ff5c7f9d1085d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-avywenna-paper",
+      "path": "prints/paper/indigo-operator-avywenna-paper.png",
+      "nameZh": "28-艾维文娜-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/28-艾维文娜-普通.png"
+      },
+      "bytes": 1401499,
+      "sha256": "b38a2d81c59129119688448ddbd5fa7300a5d3d3600df90a908c1d617ebc382b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-avywenna-glitter",
+      "path": "prints/glitter/indigo-operator-avywenna-glitter.png",
+      "nameZh": "28-艾维文娜-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/28-艾维文娜-闪亮.png"
+      },
+      "bytes": 1823090,
+      "sha256": "45be921af92f6350f9f4fd7c0302a9447b5ef4cfee7c9d416f2b9c5b92a50c4b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-avywenna-holo",
+      "path": "prints/holo/indigo-operator-avywenna-holo.png",
+      "nameZh": "28-艾维文娜-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/28-艾维文娜-全息.png"
+      },
+      "bytes": 1631872,
+      "sha256": "01a8c5b3e15f708669fab12a0f6247f502c609743adc903eaed5496e75e6f4a1",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-avywenna-gold",
+      "path": "prints/gold/indigo-operator-avywenna-gold.png",
+      "nameZh": "28-艾维文娜-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/28-艾维文娜-金色.png"
+      },
+      "bytes": 1545951,
+      "sha256": "7307a9649bf15df989853893e679f6fe4d33c82ff5bc7b4a2126791217321f89",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-fluorite-paper",
+      "path": "prints/paper/indigo-operator-fluorite-paper.png",
+      "nameZh": "29-萤石-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/29-萤石-普通.png"
+      },
+      "bytes": 1411395,
+      "sha256": "9816f1cf4a097a4c88b00dbf8f176b63fb88329214013dfa76ec0812007a5b91",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-fluorite-glitter",
+      "path": "prints/glitter/indigo-operator-fluorite-glitter.png",
+      "nameZh": "29-萤石-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/29-萤石-闪亮.png"
+      },
+      "bytes": 1819234,
+      "sha256": "215fb229c0f960cbf615552ac18163c2fe43ba864747a7992cd3feef49d5261c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-fluorite-holo",
+      "path": "prints/holo/indigo-operator-fluorite-holo.png",
+      "nameZh": "29-萤石-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/29-萤石-全息.png"
+      },
+      "bytes": 1639831,
+      "sha256": "64b50d3408eaed36745c7242fe9f0969c3abec39b7a35de2f352515e12741e45",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-fluorite-gold",
+      "path": "prints/gold/indigo-operator-fluorite-gold.png",
+      "nameZh": "29-萤石-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/29-萤石-金色.png"
+      },
+      "bytes": 1562056,
+      "sha256": "37c9b4753d77016d1acb25d7c2b80f92e32ccbea8b951461796700681217a8d9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-akekuri-paper",
+      "path": "prints/paper/indigo-operator-akekuri-paper.png",
+      "nameZh": "30-秋栗-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/30-秋栗-普通.png"
+      },
+      "bytes": 1408296,
+      "sha256": "f32c637c9223301a582a6c13e8ae77a2094a2c3e55f6ba7ea5350d24ac16d7cf",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-akekuri-glitter",
+      "path": "prints/glitter/indigo-operator-akekuri-glitter.png",
+      "nameZh": "30-秋栗-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/30-秋栗-闪亮.png"
+      },
+      "bytes": 1810775,
+      "sha256": "54c1c8dae1d1afa145f2c2e7ef0465eb82d64ee17d180cc972f88d18128c1877",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-akekuri-holo",
+      "path": "prints/holo/indigo-operator-akekuri-holo.png",
+      "nameZh": "30-秋栗-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/30-秋栗-全息.png"
+      },
+      "bytes": 1633930,
+      "sha256": "db9320eef612ccfbd0185b3a2eed94b4c37c6935ee558c92df41df5fa807a3b4",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-akekuri-gold",
+      "path": "prints/gold/indigo-operator-akekuri-gold.png",
+      "nameZh": "30-秋栗-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/30-秋栗-金色.png"
+      },
+      "bytes": 1548688,
+      "sha256": "f8a2377b45f45b8e9f8bbfb7b5e6676459a05d387a36d777d687bbee4158608b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-catcher-paper",
+      "path": "prints/paper/indigo-operator-catcher-paper.png",
+      "nameZh": "31-卡契尔-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/31-卡契尔-普通.png"
+      },
+      "bytes": 1413175,
+      "sha256": "29ffa8291a8bbc92d51965bc7a0ad29b581e5cf92212fb7dbb2aab7b41f11cd8",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-catcher-glitter",
+      "path": "prints/glitter/indigo-operator-catcher-glitter.png",
+      "nameZh": "31-卡契尔-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/31-卡契尔-闪亮.png"
+      },
+      "bytes": 1808000,
+      "sha256": "c57ac5c2f6c1ed85829c8997d568d848f27b8b14496bcee0d7ffbf8698c54a5e",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-catcher-holo",
+      "path": "prints/holo/indigo-operator-catcher-holo.png",
+      "nameZh": "31-卡契尔-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/31-卡契尔-全息.png"
+      },
+      "bytes": 1637191,
+      "sha256": "9d3a0726cea0519edb9139231f3f24ba86f7053723e6c89a94151fe2865306ae",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-catcher-gold",
+      "path": "prints/gold/indigo-operator-catcher-gold.png",
+      "nameZh": "31-卡契尔-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/31-卡契尔-金色.png"
+      },
+      "bytes": 1551461,
+      "sha256": "e4a3138a85ecd49aa87d636af465eea3cdea5395a94ff6d5ccd3213678ccc4ba",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-estella-paper",
+      "path": "prints/paper/indigo-operator-estella-paper.png",
+      "nameZh": "32-埃特拉-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/32-埃特拉-普通.png"
+      },
+      "bytes": 1408286,
+      "sha256": "85f7940d289573e9146e2531575700b94a54d9bd8ec220d20e1e4db1041e3bcf",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-estella-glitter",
+      "path": "prints/glitter/indigo-operator-estella-glitter.png",
+      "nameZh": "32-埃特拉-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/32-埃特拉-闪亮.png"
+      },
+      "bytes": 1801051,
+      "sha256": "f9bc51deee21fd3fc7edfb269c5d53e6c1c5d12ed91cd08cc721c21308b3d2e6",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-estella-holo",
+      "path": "prints/holo/indigo-operator-estella-holo.png",
+      "nameZh": "32-埃特拉-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/32-埃特拉-全息.png"
+      },
+      "bytes": 1631448,
+      "sha256": "5aa9c682a927ec7ef0f7c970350baa3dd07a20f233d8c3286dd01bf9eb565001",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-estella-gold",
+      "path": "prints/gold/indigo-operator-estella-gold.png",
+      "nameZh": "32-埃特拉-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/32-埃特拉-金色.png"
+      },
+      "bytes": 1554947,
+      "sha256": "58c5244c2d389e40efd114238f94dd63b311529d0c474a1342bc29c0b722cf21",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-antal-paper",
+      "path": "prints/paper/indigo-operator-antal-paper.png",
+      "nameZh": "33-安塔尔-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/33-安塔尔-普通.png"
+      },
+      "bytes": 1397720,
+      "sha256": "f750f52ae1ef0c56226fe2603a0c364375cfa1d8802f98ec76c26e4c6e008734",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-antal-glitter",
+      "path": "prints/glitter/indigo-operator-antal-glitter.png",
+      "nameZh": "33-安塔尔-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/33-安塔尔-闪亮.png"
+      },
+      "bytes": 1817367,
+      "sha256": "9eba85f1ef8aa66a425ab5430552be4039957e26795b5db7d770806b425382e2",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-antal-holo",
+      "path": "prints/holo/indigo-operator-antal-holo.png",
+      "nameZh": "33-安塔尔-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/33-安塔尔-全息.png"
+      },
+      "bytes": 1629218,
+      "sha256": "e740db2fca67a1e0ec6e62942a6101dcd136ee80e745b0db708137e9e52233e7",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-antal-gold",
+      "path": "prints/gold/indigo-operator-antal-gold.png",
+      "nameZh": "33-安塔尔-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/33-安塔尔-金色.png"
+      },
+      "bytes": 1542301,
+      "sha256": "1ff65efa12d1e4f8e8121414121d2ddc7a342f67f5822a161f81c894804d4991",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-paper-indigo-operator-gilberta-paper",
+      "path": "prints/paper/indigo-operator-gilberta-paper.png",
+      "nameZh": "34-洁尔佩塔-普通.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "subjectType": "operator",
+      "finish": "paper",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "1-普通/34-洁尔佩塔-普通.png"
+      },
+      "bytes": 1417301,
+      "sha256": "ec3a37330e9d1b92bedb902d96f4fb28490ca86036a36682a16031a12ef3197b",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-glitter-indigo-operator-gilberta-glitter",
+      "path": "prints/glitter/indigo-operator-gilberta-glitter.png",
+      "nameZh": "34-洁尔佩塔-闪亮.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "subjectType": "operator",
+      "finish": "glitter",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "2-闪亮/34-洁尔佩塔-闪亮.png"
+      },
+      "bytes": 1815457,
+      "sha256": "95aeedda0b11756bab306684562ca72abea1f6943152c6ce47a523683376574c",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-holo-indigo-operator-gilberta-holo",
+      "path": "prints/holo/indigo-operator-gilberta-holo.png",
+      "nameZh": "34-洁尔佩塔-全息.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "subjectType": "operator",
+      "finish": "holo",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "3-全息/34-洁尔佩塔-全息.png"
+      },
+      "bytes": 1641381,
+      "sha256": "15612e32713d4478d6d157128508056bf9a1f8f1fbca1173fced0df03c265c82",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "contingency-contract-indigo-prints-gold-indigo-operator-gilberta-gold",
+      "path": "prints/gold/indigo-operator-gilberta-gold.png",
+      "nameZh": "34-洁尔佩塔-金色.png",
+      "role": "print",
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "subjectType": "operator",
+      "finish": "gold",
+      "origin": {
+        "zip": "潮起云涌-136张透明印花.zip",
+        "entry": "4-金色/34-洁尔佩塔-金色.png"
+      },
+      "bytes": 1561589,
+      "sha256": "79d7a92d350064a3d2fc73e4597a38264ec2302dcc1eff1d6a991b2503f9a994",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "subjects": [
+    {
+      "id": "operator-akekuri",
+      "nameZh": "秋栗",
+      "aliases": [
+        "Akekuri"
+      ]
+    },
+    {
+      "id": "operator-alesh",
+      "nameZh": "阿列什",
+      "aliases": [
+        "Alesh"
+      ]
+    },
+    {
+      "id": "operator-antal",
+      "nameZh": "安塔尔",
+      "aliases": [
+        "Antal"
+      ]
+    },
+    {
+      "id": "operator-arcane",
+      "nameZh": "诀",
+      "aliases": [
+        "Arcane"
+      ]
+    },
+    {
+      "id": "operator-arclight",
+      "nameZh": "弧光",
+      "aliases": [
+        "Arclight"
+      ]
+    },
+    {
+      "id": "operator-ardelia",
+      "nameZh": "艾尔黛拉",
+      "aliases": [
+        "Ardelia"
+      ]
+    },
+    {
+      "id": "operator-argent-flow",
+      "nameZh": "明河",
+      "aliases": [
+        "Argent Flow"
+      ]
+    },
+    {
+      "id": "operator-avywenna",
+      "nameZh": "艾维文娜",
+      "aliases": [
+        "Avywenna"
+      ]
+    },
+    {
+      "id": "operator-camille",
+      "nameZh": "卡缪",
+      "aliases": [
+        "Camille"
+      ]
+    },
+    {
+      "id": "operator-catcher",
+      "nameZh": "卡契尔",
+      "aliases": [
+        "Catcher"
+      ]
+    },
+    {
+      "id": "operator-chen-qianyu",
+      "nameZh": "陈千语",
+      "aliases": [
+        "Chen Qianyu"
+      ]
+    },
+    {
+      "id": "operator-da-pan",
+      "nameZh": "大潘",
+      "aliases": [
+        "Da Pan"
+      ]
+    },
+    {
+      "id": "operator-ember",
+      "nameZh": "余烬",
+      "aliases": [
+        "Ember"
+      ]
+    },
+    {
+      "id": "operator-endministrator",
+      "nameZh": "管理员",
+      "aliases": [
+        "Endministrator"
+      ]
+    },
+    {
+      "id": "operator-estella",
+      "nameZh": "埃特拉",
+      "aliases": [
+        "Estella"
+      ]
+    },
+    {
+      "id": "operator-fluorite",
+      "nameZh": "萤石",
+      "aliases": [
+        "Fluorite"
+      ]
+    },
+    {
+      "id": "operator-gilberta",
+      "nameZh": "洁尔佩塔",
+      "aliases": [
+        "Gilberta"
+      ]
+    },
+    {
+      "id": "operator-laevatain",
+      "nameZh": "莱万汀",
+      "aliases": [
+        "Laevatain"
+      ]
+    },
+    {
+      "id": "operator-last-rite",
+      "nameZh": "别礼",
+      "aliases": [
+        "Last Rite"
+      ]
+    },
+    {
+      "id": "operator-lifeng",
+      "nameZh": "黎风",
+      "aliases": [
+        "Lifeng"
+      ]
+    },
+    {
+      "id": "operator-liino",
+      "nameZh": "梨诺",
+      "aliases": [
+        "Liino"
+      ]
+    },
+    {
+      "id": "operator-mi-fu",
+      "nameZh": "弭弗",
+      "aliases": [
+        "Mi Fu"
+      ]
+    },
+    {
+      "id": "operator-perlica",
+      "nameZh": "佩丽卡",
+      "aliases": [
+        "Perlica"
+      ]
+    },
+    {
+      "id": "operator-pogranichnik",
+      "nameZh": "骏卫",
+      "aliases": [
+        "Pogranichnik"
+      ]
+    },
+    {
+      "id": "operator-purrchena",
+      "nameZh": "噗切娜",
+      "aliases": [
+        "Purrchena"
+      ]
+    },
+    {
+      "id": "operator-rossi",
+      "nameZh": "洛茜",
+      "aliases": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "operator-si",
+      "nameZh": "祀",
+      "aliases": [
+        "Si"
+      ]
+    },
+    {
+      "id": "operator-snowshine",
+      "nameZh": "昼雪",
+      "aliases": [
+        "Snowshine"
+      ]
+    },
+    {
+      "id": "operator-tangtang",
+      "nameZh": "汤汤",
+      "aliases": [
+        "Tangtang"
+      ]
+    },
+    {
+      "id": "operator-typhoeus",
+      "nameZh": "提弗洛斯",
+      "aliases": [
+        "Typhoeus"
+      ]
+    },
+    {
+      "id": "operator-wulfgard",
+      "nameZh": "狼卫",
+      "aliases": [
+        "Wulfgard"
+      ]
+    },
+    {
+      "id": "operator-xaihi",
+      "nameZh": "赛希",
+      "aliases": [
+        "Xaihi"
+      ]
+    },
+    {
+      "id": "operator-yvonne",
+      "nameZh": "伊冯",
+      "aliases": [
+        "Yvonne"
+      ]
+    },
+    {
+      "id": "operator-zhuang-fangyi",
+      "nameZh": "庄方宜",
+      "aliases": [
+        "Zhuang Fangyi"
+      ]
+    }
+  ],
+  "scenes": [
+    "indigo"
+  ],
+  "finishes": [
+    "glitter",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [],
+  "references": [],
+  "display": {
+    "id": "blue",
+    "category": "危机合约",
+    "title": "浸蓝测试作战",
+    "subtitle": "34 位干员 · 136 张印花",
+    "note": "第 02 期。检视器和压缩包沿用「潮起云涌」文件名。可切回重燃，对比同一干员在两期海报中的不同笔迹。",
+    "color": "#3394ff",
+    "proofRef": {
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-previews-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "contingency-contract-indigo",
+        "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-chen-qianyu-holo"
+      }
+    ],
+    "aliases": [
+      "Indigo",
+      "潮起云涌"
+    ],
+    "editorId": "blue"
+  },
+  "editorId": "blue",
+  "prints": [
+    {
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-endministrator-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-endministrator-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-endministrator-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-endministrator",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-endministrator-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-chen-qianyu-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-chen-qianyu-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-chen-qianyu-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-chen-qianyu",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-chen-qianyu-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-perlica-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-perlica-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-perlica-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-perlica",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-perlica-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-yvonne-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-yvonne-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-yvonne-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-yvonne",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-yvonne-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-pogranichnik-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-pogranichnik-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-pogranichnik-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-pogranichnik",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-pogranichnik-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-ember-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-ember-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-ember-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ember",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ember-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-lifeng-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-lifeng-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-lifeng-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-lifeng",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-lifeng-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-last-rite-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-last-rite-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-last-rite-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-last-rite",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-last-rite-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-arclight-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-arclight-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-arclight-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arclight",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arclight-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-ardelia-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-ardelia-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-ardelia-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-ardelia",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-ardelia-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-tangtang-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-tangtang-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-tangtang-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-tangtang",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-tangtang-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-arcane-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-arcane-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-arcane-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-arcane",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-arcane-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-typhoeus-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-typhoeus-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-typhoeus-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-typhoeus",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-typhoeus-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-si-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-si-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-si-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-si",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-si-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-purrchena-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-purrchena-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-purrchena-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-purrchena",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-purrchena-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-argent-flow-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-argent-flow-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-argent-flow-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-argent-flow",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-argent-flow-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-xaihi-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-xaihi-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-xaihi-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-xaihi",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-xaihi-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-rossi-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-rossi-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-rossi-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-rossi",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-rossi-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-alesh-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-alesh-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-alesh-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-alesh",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-alesh-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-camille-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-camille-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-camille-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-camille",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-camille-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-zhuang-fangyi-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-zhuang-fangyi-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-zhuang-fangyi-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-zhuang-fangyi",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-zhuang-fangyi-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-mi-fu-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-mi-fu-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-mi-fu-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-mi-fu",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-mi-fu-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-wulfgard-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-wulfgard-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-wulfgard-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-wulfgard",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-wulfgard-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-liino-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-liino-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-liino-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-liino",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-liino-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-laevatain-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-laevatain-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-laevatain-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-laevatain",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-laevatain-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-snowshine-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-snowshine-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-snowshine-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-snowshine",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-snowshine-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-da-pan-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-da-pan-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-da-pan-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-da-pan",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-da-pan-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-avywenna-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-avywenna-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-avywenna-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-avywenna",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-avywenna-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-fluorite-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-fluorite-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-fluorite-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-fluorite",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-fluorite-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-akekuri-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-akekuri-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-akekuri-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-akekuri",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-akekuri-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-catcher-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-catcher-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-catcher-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-catcher",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-catcher-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-estella-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-estella-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-estella-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-estella",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-estella-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-antal-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-antal-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-antal-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-antal",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-antal-gold"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "finish": "paper",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-paper-indigo-operator-gilberta-paper"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "finish": "glitter",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-glitter-indigo-operator-gilberta-glitter"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "finish": "holo",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-holo-indigo-operator-gilberta-holo"
+    },
+    {
+      "scene": "indigo",
+      "subjectId": "operator-gilberta",
+      "finish": "gold",
+      "unitId": "contingency-contract-indigo",
+      "assetId": "contingency-contract-indigo-prints-gold-indigo-operator-gilberta-gold"
+    }
+  ]
+}

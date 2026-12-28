@@ -1,0 +1,13 @@
+{
+  "checked": "2026-12-28T18:00:42Z",
+  "release": "release-001",
+  "sourceCount": 239,
+  "bytes": 3782256977,
+  "unchangedFromFirst": 237,
+  "sourceZipMembers": 802,
+  "idsCompared": 604,
+  "mappingRows": 1041,
+  "oldInventorySha256": "b7fd7d3d66753d3925c267b582d0faaecf58a4f8cb32da259d04ab30095aef34",
+  "liveManifestSha256": "56cabca437004053c88d54523789add026bec0f4a31303d5aa58a9cae082fb1b",
+  "issues": []
+}

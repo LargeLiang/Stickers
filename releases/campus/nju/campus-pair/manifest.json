@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "campus-nju-campus-pair",
+  "groupIds": [
+    "nju-pair"
+  ],
+  "nameZh": "南京大学 · 双人双版",
+  "aliases": [
+    "NJU",
+    "南大"
+  ],
+  "assets": [
+    {
+      "id": "campus-nju-campus-pair-packages-nju-double",
+      "path": "packages/nju-double.zip",
+      "nameZh": "南京大学-双版-双人16张.zip",
+      "origin": {
+        "file": "南京大学/双人版/南京大学-双版-双人16张.zip",
+        "sha256": "80a4766dd3904303c52223f732244ded35e798fc47894f90da98e9988541e8fe"
+      },
+      "entries": [
+        {
+          "path": "campus/nju/campus-pair/prints/paper/nju-crest-signature-d-paper.png",
+          "previous": "南京大学-校徽版-签名D-普通.png",
+          "bytes": 4269811,
+          "crc32": "703b2663",
+          "sha256": "38bcf413e58f093049139effe70fe28e0cef29945dd592e1c5ae3fe860819b4a",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-paper-nju-crest-signature-d-paper"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/glitter/nju-crest-signature-d-glitter.png",
+          "previous": "南京大学-校徽版-签名D-闪亮.png",
+          "bytes": 5758638,
+          "crc32": "cb9472e0",
+          "sha256": "ced7c6547e3da4305fff9ffb464b0b32686f66417cc1bb6dae0a58e9fefa77fd",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-glitter-nju-crest-signature-d-glitter"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/holo/nju-crest-signature-d-holo.png",
+          "previous": "南京大学-校徽版-签名D-全息.png",
+          "bytes": 5092214,
+          "crc32": "a665ebf5",
+          "sha256": "5594e177823d009d40ef18ddfb5d09142f625368df44c756c882b9008a72fca9",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-holo-nju-crest-signature-d-holo"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/gold/nju-crest-signature-d-gold.png",
+          "previous": "南京大学-校徽版-签名D-金色.png",
+          "bytes": 4899417,
+          "crc32": "eba02fe2",
+          "sha256": "e9a824b4e199dec551fbfaae7f068627698467e734468b0e276fdcc28010f78a",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-gold-nju-crest-signature-d-gold"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/paper/nju-crest-signature-h-paper.png",
+          "previous": "南京大学-校徽版-签名H-普通.png",
+          "bytes": 4275661,
+          "crc32": "6b617183",
+          "sha256": "900ebd59e0a89a68b82fc5283c543b91fedf0e0da7ccd39e54c942cca3d5c6e2",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-paper-nju-crest-signature-h-paper"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/glitter/nju-crest-signature-h-glitter.png",
+          "previous": "南京大学-校徽版-签名H-闪亮.png",
+          "bytes": 5761382,
+          "crc32": "4a8d1890",
+          "sha256": "d9ed0018a9266364103ada6a00a403de7b34cac724d91523a78d86f51d5d1d59",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-glitter-nju-crest-signature-h-glitter"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/holo/nju-crest-signature-h-holo.png",
+          "previous": "南京大学-校徽版-签名H-全息.png",
+          "bytes": 5097281,
+          "crc32": "4f4d2c80",
+          "sha256": "8f1ee8c654324703ce4a682e3a33717582a2d4029ee8ace9a421031c55286f4d",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-holo-nju-crest-signature-h-holo"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/gold/nju-crest-signature-h-gold.png",
+          "previous": "南京大学-校徽版-签名H-金色.png",
+          "bytes": 4898870,
+          "crc32": "0fbe23a3",
+          "sha256": "3af6745e04a952b90677e5751131a1e6a4a56c5b96288f253c39546b6f05c765",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-gold-nju-crest-signature-h-gold"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/paper/nju-tower-pair-signature-d-paper.png",
+          "previous": "南京大学-紫金星阙-签名D-普通.png",
+          "bytes": 5044850,
+          "crc32": "6cb8efd8",
+          "sha256": "455719a349b42ae25548f873af11f13a80ca6c93d3e295382a72a232d31b9079",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-paper-nju-tower-pair-signature-d-paper"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/glitter/nju-tower-pair-signature-d-glitter.png",
+          "previous": "南京大学-紫金星阙-签名D-闪亮.png",
+          "bytes": 6845965,
+          "crc32": "dd2286fc",
+          "sha256": "b4fd1c616fe3b4656f36badb440021857aa8c54484aee5b097602ea57042c8cc",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-glitter-nju-tower-pair-signature-d-glitter"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/holo/nju-tower-pair-signature-d-holo.png",
+          "previous": "南京大学-紫金星阙-签名D-全息.png",
+          "bytes": 6197444,
+          "crc32": "4f8a80bf",
+          "sha256": "a031d6e0c8a6df9f78febee4ad0945d7b3cb3e928f3827c82cf516c1d475bf63",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-holo-nju-tower-pair-signature-d-holo"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/gold/nju-tower-pair-signature-d-gold.png",
+          "previous": "南京大学-紫金星阙-签名D-金色.png",
+          "bytes": 6078621,
+          "crc32": "18a44970",
+          "sha256": "353d2325903be13ea1c4b72e6e897a10bcc10ef3332c6942764207a48115e546",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-gold-nju-tower-pair-signature-d-gold"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/paper/nju-tower-pair-signature-h-paper.png",
+          "previous": "南京大学-紫金星阙-签名H-普通.png",
+          "bytes": 5116325,
+          "crc32": "2036815d",
+          "sha256": "72bbc64509267f334d7f1413ea87ed2889ec6a4465eb59267b919daea810b231",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-paper-nju-tower-pair-signature-h-paper"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/glitter/nju-tower-pair-signature-h-glitter.png",
+          "previous": "南京大学-紫金星阙-签名H-闪亮.png",
+          "bytes": 6987719,
+          "crc32": "b6cf398f",
+          "sha256": "35b129c97be99ae98556f5f2f64a7b24de9ec25cdef27ba29521f441f6559ee1",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-glitter-nju-tower-pair-signature-h-glitter"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/holo/nju-tower-pair-signature-h-holo.png",
+          "previous": "南京大学-紫金星阙-签名H-全息.png",
+          "bytes": 6258418,
+          "crc32": "785d3245",
+          "sha256": "cb8ea27c9ef8a28f32ec6b13dc221bf54c4171d9ca27e2f70d9ce0c350325000",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-holo-nju-tower-pair-signature-h-holo"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/gold/nju-tower-pair-signature-h-gold.png",
+          "previous": "南京大学-紫金星阙-签名H-金色.png",
+          "bytes": 6119840,
+          "crc32": "f7a754c1",
+          "sha256": "65178654ede9ccc0c6d140e6a832ef169909cc605b10ab3a05b06f66fe49a6c4",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-gold-nju-tower-pair-signature-h-gold"
+        }
+      ],
+      "bytes": 88705918,
+      "sha256": "b1e5e86558261223ecf724316967e3dfd5f32312ebd0ecece406235cc850cca8",
+      "role": "package",
+      "expected": 16
+    },
+    {
+      "id": "campus-nju-campus-pair-viewer",
+      "path": "viewer.html",
+      "nameZh": "南京大学-双版-签名D与H.html",
+      "role": "viewer",
+      "origin": {
+        "file": "南京大学/双人版/南京大学-双版-签名D与H.html"
+      },
+      "bytes": 316371,
+      "sha256": "5f36f34d9a5f19b2b2cfa9ae46854403a80a2adf60a33778ea2dee92d11c7651"
+    },
+    {
+      "id": "campus-nju-campus-pair-packages-nju-crest",
+      "path": "packages/nju-crest.zip",
+      "nameZh": "南京大学-校徽版-双人8张.zip",
+      "origin": {
+        "file": "南京大学/双人版/南京大学-校徽版-双人8张.zip",
+        "sha256": "6541b47f2906a8d0830d2027bcbc7ac7faa02cf9203100bcfaa1b6831c473fa5"
+      },
+      "entries": [
+        {
+          "path": "campus/nju/campus-pair/prints/paper/nju-crest-signature-d-paper.png",
+          "previous": "南京大学-校徽版-签名D-普通.png",
+          "bytes": 4269811,
+          "crc32": "703b2663",
+          "sha256": "38bcf413e58f093049139effe70fe28e0cef29945dd592e1c5ae3fe860819b4a",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-paper-nju-crest-signature-d-paper"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/glitter/nju-crest-signature-d-glitter.png",
+          "previous": "南京大学-校徽版-签名D-闪亮.png",
+          "bytes": 5758638,
+          "crc32": "cb9472e0",
+          "sha256": "ced7c6547e3da4305fff9ffb464b0b32686f66417cc1bb6dae0a58e9fefa77fd",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-glitter-nju-crest-signature-d-glitter"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/holo/nju-crest-signature-d-holo.png",
+          "previous": "南京大学-校徽版-签名D-全息.png",
+          "bytes": 5092214,
+          "crc32": "a665ebf5",
+          "sha256": "5594e177823d009d40ef18ddfb5d09142f625368df44c756c882b9008a72fca9",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-holo-nju-crest-signature-d-holo"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/gold/nju-crest-signature-d-gold.png",
+          "previous": "南京大学-校徽版-签名D-金色.png",
+          "bytes": 4899417,
+          "crc32": "eba02fe2",
+          "sha256": "e9a824b4e199dec551fbfaae7f068627698467e734468b0e276fdcc28010f78a",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-gold-nju-crest-signature-d-gold"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/paper/nju-crest-signature-h-paper.png",
+          "previous": "南京大学-校徽版-签名H-普通.png",
+          "bytes": 4275661,
+          "crc32": "6b617183",
+          "sha256": "900ebd59e0a89a68b82fc5283c543b91fedf0e0da7ccd39e54c942cca3d5c6e2",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-paper-nju-crest-signature-h-paper"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/glitter/nju-crest-signature-h-glitter.png",
+          "previous": "南京大学-校徽版-签名H-闪亮.png",
+          "bytes": 5761382,
+          "crc32": "4a8d1890",
+          "sha256": "d9ed0018a9266364103ada6a00a403de7b34cac724d91523a78d86f51d5d1d59",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-glitter-nju-crest-signature-h-glitter"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/holo/nju-crest-signature-h-holo.png",
+          "previous": "南京大学-校徽版-签名H-全息.png",
+          "bytes": 5097281,
+          "crc32": "4f4d2c80",
+          "sha256": "8f1ee8c654324703ce4a682e3a33717582a2d4029ee8ace9a421031c55286f4d",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-holo-nju-crest-signature-h-holo"
+        },
+        {
+          "path": "campus/nju/campus-pair/prints/gold/nju-crest-signature-h-gold.png",
+          "previous": "南京大学-校徽版-签名H-金色.png",
+          "bytes": 4898870,
+          "crc32": "0fbe23a3",
+          "sha256": "3af6745e04a952b90677e5751131a1e6a4a56c5b96288f253c39546b6f05c765",
+          "unitId": "campus-nju-campus-pair",
+          "assetId": "campus-nju-campus-pair-prints-gold-nju-crest-signature-h-gold"
+        }
+      ],
+      "bytes": 40054976,
+      "sha256": "089f099a7971a76eafe1399db5019ae6b28d08f00fb3fe531c26a0f36735d35e",
+      "role": "package",
+      "expected": 8
+    },
+    {
+      "id": "campus-nju-campus-pair-previews-nju-crest-holo",
+      "path": "previews/nju-crest-holo.png",
+      "nameZh": "南京大学-校徽版-双人全息.png",
+      "role": "preview-holo",
+      "origin": {
+        "file": "南京大学/双人版/南京大学-校徽版-双人全息.png"
+      },
+      "bytes": 2489187,
+      "sha256": "624c7ef0fe89457afb4564617ae781280b7d8ac9fd7b71f6bc0a2b51d3036e99",
+      "width": 1760,
+      "height": 1050
+    },
+    {
+      "id": "campus-nju-campus-pair-previews-nju-crest-finishes",
+      "path": "previews/nju-crest-finishes.png",
+      "nameZh": "南京大学-校徽版-双人四档.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "南京大学/双人版/南京大学-校徽版-双人四档.png"
+      },
+      "bytes": 4889124,
+      "sha256": "e7cf20f9ff0bd042b6ec11392b13e5232e2d3392ad023860b811b10410af7947",
+      "width": 2320,
+      "height": 1300
+    },
+    {
+      "id": "campus-nju-campus-pair-previews-nju-tower-pair-finishes",
+      "path": "previews/nju-tower-pair-finishes.png",
+      "nameZh": "南京大学-紫金星阙-双人四档.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "南京大学/双人版/南京大学-紫金星阙-双人四档.png"
+      },
+      "bytes": 5452718,
+      "sha256": "19c48766ef347beeada3ce6bec33a2d8e54c0f5eff2a3225a55b5dcce6f28e44",
+      "width": 2320,
+      "height": 1300
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-holo-nju-crest-signature-d-holo",
+      "path": "prints/holo/nju-crest-signature-d-holo.png",
+      "nameZh": "南京大学-校徽版-签名D-全息.png",
+      "role": "print",
+      "scene": "nju-crest",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-校徽版-签名D-全息.png"
+      },
+      "bytes": 5092214,
+      "sha256": "5594e177823d009d40ef18ddfb5d09142f625368df44c756c882b9008a72fca9",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-paper-nju-crest-signature-d-paper",
+      "path": "prints/paper/nju-crest-signature-d-paper.png",
+      "nameZh": "南京大学-校徽版-签名D-普通.png",
+      "role": "print",
+      "scene": "nju-crest",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-校徽版-签名D-普通.png"
+      },
+      "bytes": 4269811,
+      "sha256": "38bcf413e58f093049139effe70fe28e0cef29945dd592e1c5ae3fe860819b4a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-gold-nju-crest-signature-d-gold",
+      "path": "prints/gold/nju-crest-signature-d-gold.png",
+      "nameZh": "南京大学-校徽版-签名D-金色.png",
+      "role": "print",
+      "scene": "nju-crest",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-校徽版-签名D-金色.png"
+      },
+      "bytes": 4899417,
+      "sha256": "e9a824b4e199dec551fbfaae7f068627698467e734468b0e276fdcc28010f78a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-glitter-nju-crest-signature-d-glitter",
+      "path": "prints/glitter/nju-crest-signature-d-glitter.png",
+      "nameZh": "南京大学-校徽版-签名D-闪亮.png",
+      "role": "print",
+      "scene": "nju-crest",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-校徽版-签名D-闪亮.png"
+      },
+      "bytes": 5758638,
+      "sha256": "ced7c6547e3da4305fff9ffb464b0b32686f66417cc1bb6dae0a58e9fefa77fd",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-holo-nju-crest-signature-h-holo",
+      "path": "prints/holo/nju-crest-signature-h-holo.png",
+      "nameZh": "南京大学-校徽版-签名H-全息.png",
+      "role": "print",
+      "scene": "nju-crest",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-校徽版-签名H-全息.png"
+      },
+      "bytes": 5097281,
+      "sha256": "8f1ee8c654324703ce4a682e3a33717582a2d4029ee8ace9a421031c55286f4d",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-paper-nju-crest-signature-h-paper",
+      "path": "prints/paper/nju-crest-signature-h-paper.png",
+      "nameZh": "南京大学-校徽版-签名H-普通.png",
+      "role": "print",
+      "scene": "nju-crest",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-校徽版-签名H-普通.png"
+      },
+      "bytes": 4275661,
+      "sha256": "900ebd59e0a89a68b82fc5283c543b91fedf0e0da7ccd39e54c942cca3d5c6e2",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-gold-nju-crest-signature-h-gold",
+      "path": "prints/gold/nju-crest-signature-h-gold.png",
+      "nameZh": "南京大学-校徽版-签名H-金色.png",
+      "role": "print",
+      "scene": "nju-crest",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-校徽版-签名H-金色.png"
+      },
+      "bytes": 4898870,
+      "sha256": "3af6745e04a952b90677e5751131a1e6a4a56c5b96288f253c39546b6f05c765",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-glitter-nju-crest-signature-h-glitter",
+      "path": "prints/glitter/nju-crest-signature-h-glitter.png",
+      "nameZh": "南京大学-校徽版-签名H-闪亮.png",
+      "role": "print",
+      "scene": "nju-crest",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-校徽版-签名H-闪亮.png"
+      },
+      "bytes": 5761382,
+      "sha256": "d9ed0018a9266364103ada6a00a403de7b34cac724d91523a78d86f51d5d1d59",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-holo-nju-tower-pair-signature-d-holo",
+      "path": "prints/holo/nju-tower-pair-signature-d-holo.png",
+      "nameZh": "南京大学-紫金星阙-签名D-全息.png",
+      "role": "print",
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-紫金星阙-签名D-全息.png"
+      },
+      "bytes": 6197444,
+      "sha256": "a031d6e0c8a6df9f78febee4ad0945d7b3cb3e928f3827c82cf516c1d475bf63",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-paper-nju-tower-pair-signature-d-paper",
+      "path": "prints/paper/nju-tower-pair-signature-d-paper.png",
+      "nameZh": "南京大学-紫金星阙-签名D-普通.png",
+      "role": "print",
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-紫金星阙-签名D-普通.png"
+      },
+      "bytes": 5044850,
+      "sha256": "455719a349b42ae25548f873af11f13a80ca6c93d3e295382a72a232d31b9079",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-gold-nju-tower-pair-signature-d-gold",
+      "path": "prints/gold/nju-tower-pair-signature-d-gold.png",
+      "nameZh": "南京大学-紫金星阙-签名D-金色.png",
+      "role": "print",
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-紫金星阙-签名D-金色.png"
+      },
+      "bytes": 6078621,
+      "sha256": "353d2325903be13ea1c4b72e6e897a10bcc10ef3332c6942764207a48115e546",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-glitter-nju-tower-pair-signature-d-glitter",
+      "path": "prints/glitter/nju-tower-pair-signature-d-glitter.png",
+      "nameZh": "南京大学-紫金星阙-签名D-闪亮.png",
+      "role": "print",
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-紫金星阙-签名D-闪亮.png"
+      },
+      "bytes": 6845965,
+      "sha256": "b4fd1c616fe3b4656f36badb440021857aa8c54484aee5b097602ea57042c8cc",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-holo-nju-tower-pair-signature-h-holo",
+      "path": "prints/holo/nju-tower-pair-signature-h-holo.png",
+      "nameZh": "南京大学-紫金星阙-签名H-全息.png",
+      "role": "print",
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-紫金星阙-签名H-全息.png"
+      },
+      "bytes": 6258418,
+      "sha256": "cb8ea27c9ef8a28f32ec6b13dc221bf54c4171d9ca27e2f70d9ce0c350325000",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-paper-nju-tower-pair-signature-h-paper",
+      "path": "prints/paper/nju-tower-pair-signature-h-paper.png",
+      "nameZh": "南京大学-紫金星阙-签名H-普通.png",
+      "role": "print",
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-紫金星阙-签名H-普通.png"
+      },
+      "bytes": 5116325,
+      "sha256": "72bbc64509267f334d7f1413ea87ed2889ec6a4465eb59267b919daea810b231",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-gold-nju-tower-pair-signature-h-gold",
+      "path": "prints/gold/nju-tower-pair-signature-h-gold.png",
+      "nameZh": "南京大学-紫金星阙-签名H-金色.png",
+      "role": "print",
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-紫金星阙-签名H-金色.png"
+      },
+      "bytes": 6119840,
+      "sha256": "65178654ede9ccc0c6d140e6a832ef169909cc605b10ab3a05b06f66fe49a6c4",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "campus-nju-campus-pair-prints-glitter-nju-tower-pair-signature-h-glitter",
+      "path": "prints/glitter/nju-tower-pair-signature-h-glitter.png",
+      "nameZh": "南京大学-紫金星阙-签名H-闪亮.png",
+      "role": "print",
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-h",
+      "subjectType": "signature",
+      "finish": "glitter",
+      "origin": {
+        "file": "南京大学/双人版/透明印花/南京大学-紫金星阙-签名H-闪亮.png"
+      },
+      "bytes": 6987719,
+      "sha256": "35b129c97be99ae98556f5f2f64a7b24de9ec25cdef27ba29521f441f6559ee1",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "signature-d",
+      "nameZh": "签名 D",
+      "aliases": [
+        "D"
+      ]
+    },
+    {
+      "id": "signature-h",
+      "nameZh": "签名 H",
+      "aliases": [
+        "H"
+      ]
+    }
+  ],
+  "scenes": [
+    "nju-crest",
+    "nju-tower-pair"
+  ],
+  "finishes": [
+    "glitter",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [],
+  "references": [],
+  "display": {
+    "id": "nju-pair",
+    "category": "校园系列",
+    "title": "南京大学 · 双人双版",
+    "subtitle": "校徽版与紫金星阙 · 16 张印花",
+    "note": "签名 D 和 H 各有两款版式。双版包已含校徽版的八张，另有紫金星阙的八张。",
+    "color": "#aa72ff",
+    "proofRef": {
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-previews-nju-crest-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "campus-nju-campus-pair",
+        "assetId": "campus-nju-campus-pair-prints-holo-nju-crest-signature-h-holo"
+      },
+      {
+        "unitId": "campus-nju-campus-pair",
+        "assetId": "campus-nju-campus-pair-prints-paper-nju-tower-pair-signature-d-paper"
+      },
+      {
+        "unitId": "campus-nju-campus-pair",
+        "assetId": "campus-nju-campus-pair-prints-gold-nju-crest-signature-d-gold"
+      }
+    ],
+    "aliases": [
+      "NJU",
+      "南大"
+    ],
+    "editorId": "nju-pair"
+  },
+  "editorId": "nju-pair",
+  "prints": [
+    {
+      "scene": "nju-crest",
+      "subjectId": "signature-d",
+      "finish": "holo",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-holo-nju-crest-signature-d-holo"
+    },
+    {
+      "scene": "nju-crest",
+      "subjectId": "signature-d",
+      "finish": "paper",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-paper-nju-crest-signature-d-paper"
+    },
+    {
+      "scene": "nju-crest",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-gold-nju-crest-signature-d-gold"
+    },
+    {
+      "scene": "nju-crest",
+      "subjectId": "signature-d",
+      "finish": "glitter",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-glitter-nju-crest-signature-d-glitter"
+    },
+    {
+      "scene": "nju-crest",
+      "subjectId": "signature-h",
+      "finish": "holo",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-holo-nju-crest-signature-h-holo"
+    },
+    {
+      "scene": "nju-crest",
+      "subjectId": "signature-h",
+      "finish": "paper",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-paper-nju-crest-signature-h-paper"
+    },
+    {
+      "scene": "nju-crest",
+      "subjectId": "signature-h",
+      "finish": "gold",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-gold-nju-crest-signature-h-gold"
+    },
+    {
+      "scene": "nju-crest",
+      "subjectId": "signature-h",
+      "finish": "glitter",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-glitter-nju-crest-signature-h-glitter"
+    },
+    {
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-d",
+      "finish": "holo",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-holo-nju-tower-pair-signature-d-holo"
+    },
+    {
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-d",
+      "finish": "paper",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-paper-nju-tower-pair-signature-d-paper"
+    },
+    {
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-gold-nju-tower-pair-signature-d-gold"
+    },
+    {
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-d",
+      "finish": "glitter",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-glitter-nju-tower-pair-signature-d-glitter"
+    },
+    {
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-h",
+      "finish": "holo",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-holo-nju-tower-pair-signature-h-holo"
+    },
+    {
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-h",
+      "finish": "paper",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-paper-nju-tower-pair-signature-h-paper"
+    },
+    {
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-h",
+      "finish": "gold",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-gold-nju-tower-pair-signature-h-gold"
+    },
+    {
+      "scene": "nju-tower-pair",
+      "subjectId": "signature-h",
+      "finish": "glitter",
+      "unitId": "campus-nju-campus-pair",
+      "assetId": "campus-nju-campus-pair-prints-glitter-nju-tower-pair-signature-h-glitter"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>印花档案 · 作品库</title>
+  <link rel="icon" href="src/catalog/mark.svg">
+  <link rel="stylesheet" href="src/catalog/panel.css">
+  <link rel="stylesheet" href="src/catalog/studio.css">
+  <link rel="stylesheet" href="src/catalog/manage.css">
+  <link rel="stylesheet" href="src/viewer/presets.css">
+  <script defer src="generated/catalog/data.js"></script>
+  <script defer src="generated/viewers/choices.js"></script>
+  <script defer src="generated/viewers/subjects.js"></script>
+  <script defer src="src/core/presets.js"></script>
+  <script defer src="src/core/zip.js"></script>
+  <script defer src="src/viewer/layout.js"></script>
+  <script defer src="src/catalog/studio.js"></script>
+  <script defer src="src/catalog/manage.js"></script>
+  <script defer src="src/catalog/panel.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="move" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M8 6l4-4 4 4M8 18l4 4 4-4M6 8l-4 4 4 4M18 8l4 4-4 4"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.4M3 12h.4M3 19h.4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.5 7.1 1-5.1 5 .9 7-6-3.3-6.3 3.3 1.2-7-5.1-5 7.1-1Z"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10 2C9 9 8 11 1 13c7 1 8 3 9 10 2-7 3-9 10-10-7-2-8-4-10-11ZM19 0q-.7 4.3-5 5 4.3.7 5 5 .7-4.3 5-5-4.3-.7-5-5Z"/></symbol>
+  <symbol id="sort" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h6"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></symbol>
+  <symbol id="contrast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/></symbol>
+  <symbol id="folder" viewBox="0 0 24 24"><path d="M2.5 7V5a1 1 0 0 1 1-1H10l2 3h8a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5ZM3 10h18"/></symbol>
+</svg>
+<header>
+  <div class="wrap mast">
+    <a href="#works" class="brand"><img src="src/catalog/mark.svg" width="36" height="36" alt="">印花档案</a>
+    <nav aria-label="面板栏目">
+      <a href="#works">作品库</a>
+      <a href="#signatures">签名库</a>
+      <a href="#files">文件清单</a>
+      <a href="#guide">制作手册</a>
+    </nav>
+    <label class="query">
+      <svg aria-hidden="true"><use href="#search"/></svg>
+      <input id="query" type="search" aria-label="搜索作品、签名或文件" placeholder="搜索作品、签名或文件" autocomplete="off">
+      <kbd>/</kbd>
+    </label>
+    <a href="#saved" id="saved" aria-label="我的收藏" title="我的收藏"><svg aria-hidden="true"><use href="#star"/></svg>我的收藏<span id="savedCount"></span></a>
+  </div>
+</header>
+<main class="wrap">
+  <h1 class="sr" id="heading">印花作品库</h1>
+  <section id="feature" aria-label="精选系列" hidden>
+    <div class="feature-art" aria-hidden="true">
+      <svg class="orbits" viewBox="0 0 820 600" fill="none">
+        <g stroke="currentColor">
+          <circle cx="405" cy="309" r="282"/><circle cx="405" cy="309" r="258"/>
+          <circle cx="405" cy="309" r="252" stroke-dasharray="1 7" stroke-width="5"/>
+          <circle cx="405" cy="309" r="343"/><circle cx="405" cy="309" r="398"/>
+          <ellipse cx="405" cy="309" rx="445" ry="127" transform="rotate(-22 405 309)"/>
+          <ellipse cx="405" cy="309" rx="445" ry="143" transform="rotate(-22 405 309)"/>
+        </g>
+      </svg>
+      <div id="medals"></div>
+    </div>
+    <div class="feature-copy" aria-live="polite">
+      <div class="kicker"><svg aria-hidden="true"><use href="#spark"/></svg>精选系列</div>
+      <h2 id="featureTitle"></h2>
+      <p id="featureSummary"></p>
+      <div class="buttons">
+        <a class="primary" id="featureViewer" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#cube"/></svg>打开检视器</a>
+        <button id="featureDetails">查看详情<svg aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+    </div>
+    <div class="pager">
+      <button class="icon" id="previous" aria-label="上一个精选系列"><svg><use href="#left"/></svg></button>
+      <span id="counter"></span>
+      <button class="icon" id="next" aria-label="下一个精选系列"><svg><use href="#right"/></svg></button>
+    </div>
+  </section>
+  <section id="library" aria-labelledby="heading" hidden>
+    <div id="summary"></div>
+    <div class="toolbar">
+      <div id="categories" role="group" aria-label="按系列筛选"></div>
+      <div class="view" role="group" aria-label="显示方式">
+        <button id="tiles" aria-label="网格视图" title="网格视图"><svg><use href="#grid"/></svg></button>
+        <button id="rows" aria-label="列表视图" title="列表视图"><svg><use href="#list"/></svg></button>
+      </div>
+    </div>
+    <div id="cards"></div>
+  </section>
+  <section id="signatures" aria-label="签名库与版式对照" hidden>
+    <div class="section-title"><h2>签名库</h2><span id="signatureCount"></span>
+      <button id="inkPins" aria-pressed="false">只看收藏</button></div>
+    <div class="studio-columns">
+      <div class="ink-list"><div id="inkTypes" role="group" aria-label="笔迹类型"></div>
+        <div id="inkNames"></div></div>
+      <div class="ink-work" hidden>
+        <div class="ink-title"><canvas id="inkSource" width="318" height="116" aria-label="原始笔迹"></canvas>
+          <div><h2 id="inkTitle"></h2><p id="inkAliases"></p></div>
+          <button id="inkStar" aria-label="收藏签名"><svg><use href="#star"/></svg></button>
+          <select id="inkTier" aria-label="对照材质"><option value="0">普通</option><option value="1">闪亮</option><option value="2" selected>全息</option><option value="3">金色</option></select>
+        </div>
+        <div id="inkGrid" aria-label="版式对照"></div>
+      </div>
+      <div class="ink-tools" hidden>
+        <h3 id="plateTitle"></h3>
+        <a id="plateOpen" target="_blank" rel="noopener">带入检视器 <svg><use href="#arrow"/></svg></a>
+        <div id="inkFields"></div>
+        <div class="ink-row"><button id="inkUndo">撤销</button><button id="inkRedo">重做</button><button id="inkReset">复位</button><button id="inkPreset">预设</button></div>
+        <p id="inkScope">默认仅改当前版式。在其他版式勾选同步后，点击下方按钮复制排版。</p>
+        <button id="inkSync" disabled>同步到所选版式</button>
+        <button class="primary" id="inkSave">保存排版</button>
+        <p id="inkState" role="status"></p>
+        <div class="ink-export"><span>导出版式</span>
+          <select id="inkSize" aria-label="导出尺寸"><option>512</option><option selected>1024</option><option>2048</option></select></div>
+        <div class="ink-row"><button id="inkPNG">当前 PNG</button><button id="inkZip">全部 ZIP</button></div>
+        <div class="ink-row"><button id="inkImport">导入 JSON</button><button id="inkJSON">导出 JSON</button></div>
+        <input id="inkFile" type="file" accept="application/json,.json" hidden>
+        <p id="inkProgress" role="status"></p>
+      </div>
+    </div>
+    <p id="inkLoading" role="status"></p>
+  </section>
+  <section id="inventory" aria-label="成品文件清单" hidden>
+    <div class="section-title"><h2>文件清单</h2><span id="totals"></span>
+      <button id="exportList" title="导出当前筛选结果的文件名、路径和大小"><svg aria-hidden="true"><use href="#save"/></svg>导出清单</button>
+    </div>
+    <div class="toolbar">
+      <div id="kinds" role="group" aria-label="按文件类型筛选"></div>
+      <div class="selects">
+        <select id="scope" aria-label="按作品筛选"></select>
+        <label><svg aria-hidden="true"><use href="#sort"/></svg><select id="order" aria-label="文件排序">
+          <option value="group">按作品</option><option value="size">大小降序</option><option value="name">按名称</option>
+        </select></label>
+      </div>
+    </div>
+    <div id="files"></div>
+  </section>
+  <div id="empty" hidden><svg aria-hidden="true"><use href="#search"/></svg><h2></h2><p></p><button class="primary">查看全部作品</button></div>
+  <section id="guide" hidden>
+    <aside><h2>制作手册</h2><div id="chapters"></div><a href="docs/production-guide.md" target="_blank" rel="noopener" download><svg aria-hidden="true"><use href="#save"/></svg>保存 Markdown</a></aside>
+    <article id="manual"></article>
+  </section>
+  <p id="fallback">正在读取本地索引。若无法载入，请检查 generated/catalog 与 src/catalog 目录。也可直接打开<a href="viewer.html">干员检视器</a>。</p>
+  <div id="announce" class="sr" role="status"></div>
+</main>
+<footer class="wrap"><span id="stats"></span><a href="viewer.html" target="_blank" rel="noopener">干员开发版<svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+<dialog id="detail" aria-labelledby="detailTitle">
+  <div class="dialog-head"><h2 id="detailTitle"></h2><button class="icon dismiss" aria-label="关闭详情"><svg><use href="#close"/></svg></button></div>
+  <div class="scroll"><div id="intro"></div><div id="assets"></div></div>
+</dialog>
+<dialog id="preview" aria-labelledby="fileTitle">
+  <div class="dialog-head">
+    <div><h2 id="fileTitle"></h2><p id="fileInfo"></p></div>
+    <button id="background" class="icon" title="切换深浅背景" aria-label="切换深浅背景" aria-pressed="false"><svg><use href="#contrast"/></svg></button>
+    <button id="scale" class="icon" title="原始尺寸 / 适应窗口" aria-label="原始尺寸 / 适应窗口" aria-pressed="false"><svg><use href="#zoom"/></svg></button>
+    <a id="download" class="icon" title="保存原文件" aria-label="保存原文件" download><svg><use href="#save"/></svg></a>
+    <button class="icon dismiss" aria-label="关闭预览"><svg><use href="#close"/></svg></button>
+  </div>
+  <div id="archive" hidden>
+    <input id="within" type="search" placeholder="搜索包内文件" aria-label="搜索包内文件" autocomplete="off">
+    <p id="match" role="status"></p><ol id="members"></ol>
+  </div>
+  <div id="imageArea"><img id="image" alt=""><p hidden>无法载入原图，请核对发布清单与 releases 目录。</p></div>
+  <div id="browse"><button class="icon" aria-label="上一张"><svg><use href="#left"/></svg></button><span></span><button class="icon" aria-label="下一张"><svg><use href="#right"/></svg></button></div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+</body>
+</html>

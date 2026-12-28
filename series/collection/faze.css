@@ -1,0 +1,9 @@
+[data-edition=cologne]{--accent:#ff5364}
+[data-edition=cologne] #stage:not(.planar){background:radial-gradient(ellipse at 50% 44%,#663138,#381c25 42%,#23151d 67%,#120f14)}
+[data-edition=cologne] .isobars{stroke:#fb677d;opacity:.17}
+[data-edition=cologne] aside{background:linear-gradient(125deg,#241e22,#17161a 80%)}
+[data-edition=cologne] .primary:hover{background:#ff93a2}
+[data-edition=cologne] :is(.tile,.swatch)[aria-pressed=true]{background:linear-gradient(145deg,#531824,#2f1e27)}
+[data-team-only] #english,[data-team-only] .light:has(#signatureSize){display:none}
+[data-team-only] .light+.light{margin-top:0}
+@media(max-width:415px){#editions button{font-size:12px;padding:0 3px}#editions{gap:5px;left:49px}}

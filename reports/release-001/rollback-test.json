@@ -1,0 +1,51 @@
+{
+  "batch": "review-01",
+  "completed": "2026-12-28T17:31:43Z",
+  "scope": "isolated",
+  "active": "published",
+  "cases": [
+    {
+      "case": "missing-asset",
+      "result": "rejected",
+      "detail": "缺失或未登记的资源 ['personal/signature-original/previews/finishes.png']"
+    },
+    {
+      "case": "bad-manifest-hash",
+      "result": "rejected",
+      "detail": "分清单校验错误 contingency-contract/re-ignition/manifest.json"
+    },
+    {
+      "case": "bad-asset-hash",
+      "result": "rejected",
+      "detail": "哈希不符 finishes.png"
+    },
+    {
+      "case": "mixed-index",
+      "result": "rejected",
+      "detail": "资源和索引不属于同一版本"
+    },
+    {
+      "case": "interrupted-switch",
+      "result": "rejected",
+      "detail": "写入候选指针后、替换前中断"
+    },
+    {
+      "case": "switch",
+      "result": "candidate",
+      "manifestSha256": "715f46680d3c6ff95bc13a499100020d9c223c9db14f9aa3864d455e39f1b1f9",
+      "indexSha256": "3f7962229adfc76dd77cde4ee3da5bafa8993e3823a6533145788d5501254fb6",
+      "pageSha256": "6484d7882ab9c3bae810c82ea8630b2b3a52cca5a0c1cbeac0c856f1f53e3f82",
+      "files": 604,
+      "resourcesSha256": "38ef3e7f082de6f494dae5627e7ae952887801685b9f806606080a26764abeb9"
+    },
+    {
+      "case": "rollback",
+      "result": "published",
+      "manifestSha256": "b7fd7d3d66753d3925c267b582d0faaecf58a4f8cb32da259d04ab30095aef34",
+      "indexSha256": "0c74d3d4f0ec583b9aac0ff4fff4b91a38946ceb9025a6e159d6a6c23aad42e4",
+      "pageSha256": "4276b961d9e08e8205c85f2cd5cab3d46bba63f1f2fa763087271413868e066c",
+      "files": 239,
+      "resourcesSha256": "8f6b50c7b663fe13d0bd4a9801e9071d622ce28a812d1dc2ca132bab61a951a1"
+    }
+  ]
+}

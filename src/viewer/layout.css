@@ -1,0 +1,118 @@
+#layoutControls:not([hidden]) {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+}
+#layoutControls .layout-axis,
+#layoutControls .layout-actions {
+  display: grid;
+  align-items: center;
+  gap: 6px;
+  grid-template-columns: 1fr 36px minmax(56px, 26%) 36px;
+}
+#layoutControls label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+#layoutControls label b {
+  color: var(--accent);
+  font: 600 15px var(--mono);
+}
+#layoutControls :is(input, button) {
+  box-sizing: border-box;
+  min-width: 0;
+  height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #ffffff09;
+}
+#layoutControls input {
+  appearance: textfield;
+  padding: 0 4px;
+  background: #0003;
+  text-align: center;
+  font: 15px var(--mono);
+}
+#layoutControls input::-webkit-inner-spin-button,
+#layoutControls input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+#layoutControls .layout-axis button { font: 19px/1 var(--mono); }
+#layoutControls button:hover:enabled { border-color: var(--accent); color: var(--accent); }
+#layoutControls button:disabled { opacity: .45; }
+#layoutControls .layout-actions { grid-template-columns: 1fr 60px 74px; }
+#layoutControls #layoutStatus { font-size: 12px; color: #bbc0ca; }
+#layoutControls #layoutStatus[data-warning] { color: var(--accent); }
+#layoutControls #layoutSave {
+  background: var(--accent);
+  color: #101114;
+  font-weight: 600;
+}
+#layoutControls #layoutSave:hover:enabled { filter: brightness(1.14); }
+
+.layout-panel {margin-top:var(--space)}
+#layoutToggle {width:100%;min-height:36px;padding:0 12px;justify-content:flex-start;gap:8px;border-radius:3px;
+  background:#ffffff08;border:1px solid var(--line);font-size:13px;font-weight:600}
+#layoutToggle small {margin-left:auto;font-size:12px;font-weight:400;color:#b9bcc3}
+#layoutToggle small::before {content:'调整位置与大小'}
+#layoutToggle:not(:disabled):hover,#layoutToggle[aria-pressed=true] {color:var(--accent);border-color:var(--accent)}
+#layoutToggle[aria-pressed=true] {background:color-mix(in srgb,var(--accent) 8%,transparent)}
+#layoutToggle[aria-pressed=true] small::before {content:'退出排版'}
+#layoutToggle:disabled {opacity:.55}
+#layoutToggle:disabled small::before {content:'纯队徽无签名'}
+#layoutControls {margin-top:10px}
+.editing .platform,.editing .platform:active {cursor:move;touch-action:none}
+.editing .model::before,.editing .model::after {content:'';position:absolute;pointer-events:none;
+  inset:0 50% 0 auto;border-right:1px dashed #fff4;z-index:1}
+.editing .model::after {inset:auto 0 50%;border-right:none;border-top:1px dashed #fff4}
+.editing .footnote {color:var(--accent)}
+.editing+aside #autoRow {display:none}
+@media(min-width:851px){
+  aside {overflow-y:auto;scrollbar-width:thin}
+  aside .panel {padding-block:14px;--space:clamp(10px,1.75vh,26px)}
+  .editing+aside .panel {--space:clamp(8px,1.4vh,16px)}
+  .editing+aside .swatch canvas {width:min(90%,7vh)}
+  .editing+aside .light input[type=range] {margin-top:3px}
+}
+@media(min-width:851px) and (max-height:860px) {
+  .editing+aside .lighting {display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .editing+aside .lighting .light {margin:0;min-width:0}
+  .editing+aside .light .subhead {font-size:13px;gap:6px}
+  .editing+aside .light .subhead svg {display:none}
+}
+@media(max-width:850px){
+  #layoutToggle {min-height:34px}
+  .layout-panel {margin-top:12px}
+  .editing+aside .lighting {margin-top:10px}
+  body:not(.focus) #stage.editing {height:clamp(288px,40svh,550px)}
+}
+.ink-frame {display:none}
+.editing .ink-frame {display:block;position:absolute;pointer-events:none;z-index:3;
+  outline:1px dashed color-mix(in srgb,var(--accent) 80%,white);border-radius:2px}
+.editing .ink-frame.unsafe {outline:2px dashed #ff875d}
+.editing .model::before,.editing .model::after {z-index:2}
+.editing .model[data-snap-x]::before {left:var(--snap-X);right:auto;border-right:1px solid var(--accent)}
+.editing .model[data-snap-y]::after {top:var(--snap-Y);bottom:auto;border-top:1px solid var(--accent)}
+.editing .ink-frame button {position:absolute;pointer-events:auto;touch-action:none;
+  width:28px;height:28px;background:#161820;border:1px solid var(--accent);
+  color:var(--accent);font:20px/1 Arial;border-radius:50%}
+.editing .ink-frame [data-handle=turn] {top:-14px;right:-14px;cursor:grab}
+.editing .ink-frame [data-handle=size] {bottom:-14px;right:-14px;cursor:nwse-resize}
+.editing .locked .ink-frame {outline-style:solid;opacity:.45}
+.editing .locked .ink-frame button {display:none}
+#layoutControls .layout-tools {display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+#layoutControls button[aria-pressed=true] {color:var(--accent);border-color:var(--accent)}
+#layoutWarning {color:#ffab88;font-size:12px}
+@media(min-width:851px){
+  .editing+aside {align-items:safe center}
+  .editing+aside .panel {margin-block:auto}
+}
+@media(min-width:851px) and (max-height:840px){
+  .editing+aside .panel {--space:8px;padding-block:6px}
+  .editing+aside #layoutControls {gap:4px;margin-top:6px}
+  .editing+aside #layoutControls :is(button,input) {height:28px}
+  .editing+aside .swatch canvas {width:min(90%,5vh)}
+}

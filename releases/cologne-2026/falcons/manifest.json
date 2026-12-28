@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "release-001",
+  "version": "1.0.0",
+  "status": "released",
+  "id": "cologne-2026-falcons",
+  "groupIds": [
+    "falcons"
+  ],
+  "nameZh": "Team Falcons",
+  "aliases": [
+    "Cologne",
+    "猎鹰",
+    "个人签名合集",
+    "三系列"
+  ],
+  "assets": [
+    {
+      "id": "cologne-2026-falcons-packages-falcons-signatures",
+      "path": "packages/falcons-signatures.zip",
+      "nameZh": "科隆2026-Falcons-28张透明印花.zip",
+      "origin": {
+        "file": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "sha256": "81d60607b60e51f767027dadb33818bc7acf83c265dc084cf23aef4f921a0e49"
+      },
+      "entries": [
+        {
+          "path": "cologne-2026/falcons/prints/paper/falcons-l4rge-paper.png",
+          "previous": "科隆2026-Falcons-01-L4rGE-普通.png",
+          "bytes": 5371376,
+          "crc32": "c3d3f047",
+          "sha256": "6d95b110fc59e0805837a318f0113bd3f7e1c56e990a3e66a7472d9bfd329f6a",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-paper-falcons-l4rge-paper"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/foil/falcons-l4rge-foil.png",
+          "previous": "科隆2026-Falcons-01-L4rGE-闪亮.png",
+          "bytes": 5849523,
+          "crc32": "6fdf9f1e",
+          "sha256": "ab150be8547f6c32f129680cc84f47ed49e19cfdd223a3e7b29a2e13297bd541",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-foil-falcons-l4rge-foil"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/holo/falcons-l4rge-holo.png",
+          "previous": "科隆2026-Falcons-01-L4rGE-全息.png",
+          "bytes": 5532066,
+          "crc32": "29297612",
+          "sha256": "18d327e701d5f18199eb129213d98b943cc00cb4b4a31e77f2c127a39f309ede",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-holo-falcons-l4rge-holo"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-l4rge-gold.png",
+          "previous": "科隆2026-Falcons-01-L4rGE-金色.png",
+          "bytes": 6157597,
+          "crc32": "7188277c",
+          "sha256": "163deedf5ec8ecb315843c6c31be529ec81ee9fa7f0832ca07bdc4ab341fcff9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-l4rge-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/paper/falcons-signature-c-paper.png",
+          "previous": "科隆2026-Falcons-02-3kcat-普通.png",
+          "bytes": 5331987,
+          "crc32": "c4bd257f",
+          "sha256": "dc63cd11bd6bf71f746d27d0235ead20d03071b4316026c805a837a297c98fd7",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-c-paper"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/foil/falcons-signature-c-foil.png",
+          "previous": "科隆2026-Falcons-02-3kcat-闪亮.png",
+          "bytes": 5821744,
+          "crc32": "b0597d49",
+          "sha256": "2cd2b486abdd10bbf1c48525645dc087640adef71a35ce15fbadb366482fe9c0",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-c-foil"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/holo/falcons-signature-c-holo.png",
+          "previous": "科隆2026-Falcons-02-3kcat-全息.png",
+          "bytes": 5498890,
+          "crc32": "d2a09afb",
+          "sha256": "6f9a1fb8ee9e67f9498084dadc1beb804684be1e597424acc4b87b0f0b96e542",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-c-holo"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-c-gold.png",
+          "previous": "科隆2026-Falcons-02-3kcat-金色.png",
+          "bytes": 6122732,
+          "crc32": "6668f45a",
+          "sha256": "c4bd75710b32eddd512fe5b25111515a62e7973848e716abc7ca8c46a93c1695",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-c-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/paper/falcons-signature-d-paper.png",
+          "previous": "科隆2026-Falcons-03-签名 D-普通.png",
+          "bytes": 5328858,
+          "crc32": "88f1a36e",
+          "sha256": "a39a4e11c77606e7c65684afb3b3349963143cd606b9ab517275295307987e3a",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-d-paper"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/foil/falcons-signature-d-foil.png",
+          "previous": "科隆2026-Falcons-03-签名 D-闪亮.png",
+          "bytes": 5826455,
+          "crc32": "420d92b6",
+          "sha256": "2ac116f961b4f8d98443c0e6520cb568f0c968a94107e03eb414909a8c6808be",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-d-foil"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/holo/falcons-signature-d-holo.png",
+          "previous": "科隆2026-Falcons-03-签名 D-全息.png",
+          "bytes": 5487784,
+          "crc32": "78e120ed",
+          "sha256": "b2e7153e2e73c46a9f1f0aa22eed75a3edca7e904db72b7aa22321331a2f2cb6",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-d-holo"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-d-gold.png",
+          "previous": "科隆2026-Falcons-03-签名 D-金色.png",
+          "bytes": 6167819,
+          "crc32": "e746e453",
+          "sha256": "842620b17a1b44a8536a39e9bdd7db2f3dd262dc6db7bec6f14fff3442084166",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-d-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/paper/falcons-signature-e-paper.png",
+          "previous": "科隆2026-Falcons-04-Reverser-普通.png",
+          "bytes": 5336653,
+          "crc32": "b1083949",
+          "sha256": "751dcefeee652466dfaecad8a688748d8457764f6424e132c89dc11fbe4da8ab",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-e-paper"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/foil/falcons-signature-e-foil.png",
+          "previous": "科隆2026-Falcons-04-Reverser-闪亮.png",
+          "bytes": 5800479,
+          "crc32": "118ec67f",
+          "sha256": "7525b161073c3867d31d7fe0f21bc4b906005b3adf285a4e5d36453f164afed2",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-e-foil"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/holo/falcons-signature-e-holo.png",
+          "previous": "科隆2026-Falcons-04-Reverser-全息.png",
+          "bytes": 5493771,
+          "crc32": "664ee422",
+          "sha256": "f277741639bef993010d1ef72df11f5e7cffecb386ea2743277e8c73028f7064",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-e-holo"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-e-gold.png",
+          "previous": "科隆2026-Falcons-04-Reverser-金色.png",
+          "bytes": 6111572,
+          "crc32": "befba89b",
+          "sha256": "ec1a25ccce1156c834d64bf44e9f7722e52cc1d57b03bf37c5c43ba002035a0b",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-e-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/paper/falcons-signature-original-paper.png",
+          "previous": "科隆2026-Falcons-05-三千猫-普通.png",
+          "bytes": 5359778,
+          "crc32": "d6a45af8",
+          "sha256": "dbe43e10c2f049a5ebbb07b1c0c6f9cea6c5ef6cc27b92b3cf3c126427873bb2",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-original-paper"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/foil/falcons-signature-original-foil.png",
+          "previous": "科隆2026-Falcons-05-三千猫-闪亮.png",
+          "bytes": 5831879,
+          "crc32": "f4763c29",
+          "sha256": "686c33d91800888b268d0026f9a9ab149acb984bd0383f58ad8b20129433a77b",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-original-foil"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/holo/falcons-signature-original-holo.png",
+          "previous": "科隆2026-Falcons-05-三千猫-全息.png",
+          "bytes": 5513790,
+          "crc32": "31d36030",
+          "sha256": "cca8acf28fcc8cc7da4384795b5312246307440c6036d5ebd6ac020b9e750d54",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-original-holo"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-original-gold.png",
+          "previous": "科隆2026-Falcons-05-三千猫-金色.png",
+          "bytes": 6128089,
+          "crc32": "6fe399e9",
+          "sha256": "f2e9cfbf4fe983d848587d796eca519b671691baed0ff70e5bc40fbb57e71ea9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-original-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/paper/falcons-signature-a-paper.png",
+          "previous": "科隆2026-Falcons-06-签名 A-普通.png",
+          "bytes": 5337097,
+          "crc32": "b84f57fb",
+          "sha256": "f64b90bdb0583792a889f083c6cb3cbfc34db32e10c7b653c386077cf57a2158",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-a-paper"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/foil/falcons-signature-a-foil.png",
+          "previous": "科隆2026-Falcons-06-签名 A-闪亮.png",
+          "bytes": 5825937,
+          "crc32": "bd90d23b",
+          "sha256": "716cec1de83a6ed7e67a3bfc0f7e0b66bb789afc6d8c6494fb426b8b3874c51c",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-a-foil"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/holo/falcons-signature-a-holo.png",
+          "previous": "科隆2026-Falcons-06-签名 A-全息.png",
+          "bytes": 5493708,
+          "crc32": "0ee7cd6d",
+          "sha256": "3dd970486e667574da6c3a911d2070564be1bc7208cbd6155e8374b0f7cb4483",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-a-holo"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-a-gold.png",
+          "previous": "科隆2026-Falcons-06-签名 A-金色.png",
+          "bytes": 6145743,
+          "crc32": "843f7eb8",
+          "sha256": "726738deab2ae7da166449b4dd167bc566591f40983522e8b2a81d4f1adafb43",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-a-gold"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/paper/falcons-signature-b-paper.png",
+          "previous": "科隆2026-Falcons-07-签名 B-普通.png",
+          "bytes": 5314783,
+          "crc32": "8b2ea3c5",
+          "sha256": "3954fac0ef6ccc37518b883d5198072815776040b2d886d7c037a1e60b893017",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-b-paper"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/foil/falcons-signature-b-foil.png",
+          "previous": "科隆2026-Falcons-07-签名 B-闪亮.png",
+          "bytes": 5791817,
+          "crc32": "9c56e08e",
+          "sha256": "5276742207e57abc929f514d80d8c8cf5e03e637988015a73ed5296c867b2daa",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-b-foil"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/holo/falcons-signature-b-holo.png",
+          "previous": "科隆2026-Falcons-07-签名 B-全息.png",
+          "bytes": 5474314,
+          "crc32": "60ce8126",
+          "sha256": "9fa09c4210b41e33c2fb510ccb3c9d59f99d406067041621c9c2af348b7fb0be",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-b-holo"
+        },
+        {
+          "path": "cologne-2026/falcons/prints/gold/falcons-signature-b-gold.png",
+          "previous": "科隆2026-Falcons-07-签名 B-金色.png",
+          "bytes": 6077290,
+          "crc32": "ec85e9ad",
+          "sha256": "a49aa437d73958f6bd9b392a0252bf8188b56a16af0dc613dc60c913a64f11d9",
+          "unitId": "cologne-2026-falcons",
+          "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-b-gold"
+        }
+      ],
+      "bytes": 159539133,
+      "sha256": "85cc955a2f70b289ef40e64e2ecf18f64d9a98c216424becdb2f7d74c7ed2a74",
+      "role": "package",
+      "expected": 28
+    },
+    {
+      "id": "cologne-2026-falcons-previews-finishes",
+      "path": "previews/finishes.png",
+      "nameZh": "科隆2026-Falcons-四档对照.png",
+      "role": "preview-finishes",
+      "origin": {
+        "file": "个人签名合集/科隆2026-Falcons-四档对照.png"
+      },
+      "bytes": 7622017,
+      "sha256": "f3c22fb6930132102f3b2154ff08642f6def518764ef7633706f8956a80dc503",
+      "width": 2160,
+      "height": 3384
+    },
+    {
+      "id": "cologne-2026-falcons-previews-angles",
+      "path": "previews/angles.png",
+      "nameZh": "科隆2026-Falcons-多角度检视.png",
+      "role": "preview-angles",
+      "origin": {
+        "file": "个人签名合集/科隆2026-Falcons-多角度检视.png"
+      },
+      "bytes": 8585828,
+      "sha256": "9a5060dd2f90de3ed8e042d57f28bd816cb0674f09afccdcdd4edb8e918d4ade",
+      "width": 2160,
+      "height": 4170
+    },
+    {
+      "id": "cologne-2026-falcons-previews-overview",
+      "path": "previews/overview.png",
+      "nameZh": "科隆2026-Falcons-签名一览.png",
+      "role": "preview-overview",
+      "origin": {
+        "file": "个人签名合集/科隆2026-Falcons-签名一览.png"
+      },
+      "bytes": 2060592,
+      "sha256": "e7775721627ab3ab27bd43be9a97f95e1d2b1a7995e7fcd65fb6c3064350f0c8",
+      "width": 1800,
+      "height": 1080
+    },
+    {
+      "id": "cologne-2026-falcons-prints-paper-falcons-l4rge-paper",
+      "path": "prints/paper/falcons-l4rge-paper.png",
+      "nameZh": "科隆2026-Falcons-01-L4rGE-普通.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "paper",
+      "variant": "linked",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-01-L4rGE-普通.png"
+      },
+      "bytes": 5371376,
+      "sha256": "6d95b110fc59e0805837a318f0113bd3f7e1c56e990a3e66a7472d9bfd329f6a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-foil-falcons-l4rge-foil",
+      "path": "prints/foil/falcons-l4rge-foil.png",
+      "nameZh": "科隆2026-Falcons-01-L4rGE-闪亮.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "foil",
+      "variant": "linked",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-01-L4rGE-闪亮.png"
+      },
+      "bytes": 5849523,
+      "sha256": "ab150be8547f6c32f129680cc84f47ed49e19cfdd223a3e7b29a2e13297bd541",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-holo-falcons-l4rge-holo",
+      "path": "prints/holo/falcons-l4rge-holo.png",
+      "nameZh": "科隆2026-Falcons-01-L4rGE-全息.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "holo",
+      "variant": "linked",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-01-L4rGE-全息.png"
+      },
+      "bytes": 5532066,
+      "sha256": "18d327e701d5f18199eb129213d98b943cc00cb4b4a31e77f2c127a39f309ede",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-gold-falcons-l4rge-gold",
+      "path": "prints/gold/falcons-l4rge-gold.png",
+      "nameZh": "科隆2026-Falcons-01-L4rGE-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "subjectType": "signature",
+      "finish": "gold",
+      "variant": "linked",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-01-L4rGE-金色.png"
+      },
+      "bytes": 6157597,
+      "sha256": "163deedf5ec8ecb315843c6c31be529ec81ee9fa7f0832ca07bdc4ab341fcff9",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-paper-falcons-signature-c-paper",
+      "path": "prints/paper/falcons-signature-c-paper.png",
+      "nameZh": "科隆2026-Falcons-02-3kcat-普通.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-02-3kcat-普通.png"
+      },
+      "bytes": 5331987,
+      "sha256": "dc63cd11bd6bf71f746d27d0235ead20d03071b4316026c805a837a297c98fd7",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-foil-falcons-signature-c-foil",
+      "path": "prints/foil/falcons-signature-c-foil.png",
+      "nameZh": "科隆2026-Falcons-02-3kcat-闪亮.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-02-3kcat-闪亮.png"
+      },
+      "bytes": 5821744,
+      "sha256": "2cd2b486abdd10bbf1c48525645dc087640adef71a35ce15fbadb366482fe9c0",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-holo-falcons-signature-c-holo",
+      "path": "prints/holo/falcons-signature-c-holo.png",
+      "nameZh": "科隆2026-Falcons-02-3kcat-全息.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-02-3kcat-全息.png"
+      },
+      "bytes": 5498890,
+      "sha256": "6f9a1fb8ee9e67f9498084dadc1beb804684be1e597424acc4b87b0f0b96e542",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-gold-falcons-signature-c-gold",
+      "path": "prints/gold/falcons-signature-c-gold.png",
+      "nameZh": "科隆2026-Falcons-02-3kcat-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-02-3kcat-金色.png"
+      },
+      "bytes": 6122732,
+      "sha256": "c4bd75710b32eddd512fe5b25111515a62e7973848e716abc7ca8c46a93c1695",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-paper-falcons-signature-d-paper",
+      "path": "prints/paper/falcons-signature-d-paper.png",
+      "nameZh": "科隆2026-Falcons-03-签名 D-普通.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-03-签名 D-普通.png"
+      },
+      "bytes": 5328858,
+      "sha256": "a39a4e11c77606e7c65684afb3b3349963143cd606b9ab517275295307987e3a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-foil-falcons-signature-d-foil",
+      "path": "prints/foil/falcons-signature-d-foil.png",
+      "nameZh": "科隆2026-Falcons-03-签名 D-闪亮.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-03-签名 D-闪亮.png"
+      },
+      "bytes": 5826455,
+      "sha256": "2ac116f961b4f8d98443c0e6520cb568f0c968a94107e03eb414909a8c6808be",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-holo-falcons-signature-d-holo",
+      "path": "prints/holo/falcons-signature-d-holo.png",
+      "nameZh": "科隆2026-Falcons-03-签名 D-全息.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-03-签名 D-全息.png"
+      },
+      "bytes": 5487784,
+      "sha256": "b2e7153e2e73c46a9f1f0aa22eed75a3edca7e904db72b7aa22321331a2f2cb6",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-gold-falcons-signature-d-gold",
+      "path": "prints/gold/falcons-signature-d-gold.png",
+      "nameZh": "科隆2026-Falcons-03-签名 D-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-03-签名 D-金色.png"
+      },
+      "bytes": 6167819,
+      "sha256": "842620b17a1b44a8536a39e9bdd7db2f3dd262dc6db7bec6f14fff3442084166",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-paper-falcons-signature-e-paper",
+      "path": "prints/paper/falcons-signature-e-paper.png",
+      "nameZh": "科隆2026-Falcons-04-Reverser-普通.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-04-Reverser-普通.png"
+      },
+      "bytes": 5336653,
+      "sha256": "751dcefeee652466dfaecad8a688748d8457764f6424e132c89dc11fbe4da8ab",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-foil-falcons-signature-e-foil",
+      "path": "prints/foil/falcons-signature-e-foil.png",
+      "nameZh": "科隆2026-Falcons-04-Reverser-闪亮.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-04-Reverser-闪亮.png"
+      },
+      "bytes": 5800479,
+      "sha256": "7525b161073c3867d31d7fe0f21bc4b906005b3adf285a4e5d36453f164afed2",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-holo-falcons-signature-e-holo",
+      "path": "prints/holo/falcons-signature-e-holo.png",
+      "nameZh": "科隆2026-Falcons-04-Reverser-全息.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-04-Reverser-全息.png"
+      },
+      "bytes": 5493771,
+      "sha256": "f277741639bef993010d1ef72df11f5e7cffecb386ea2743277e8c73028f7064",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-gold-falcons-signature-e-gold",
+      "path": "prints/gold/falcons-signature-e-gold.png",
+      "nameZh": "科隆2026-Falcons-04-Reverser-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-04-Reverser-金色.png"
+      },
+      "bytes": 6111572,
+      "sha256": "ec1a25ccce1156c834d64bf44e9f7722e52cc1d57b03bf37c5c43ba002035a0b",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-paper-falcons-signature-original-paper",
+      "path": "prints/paper/falcons-signature-original-paper.png",
+      "nameZh": "科隆2026-Falcons-05-三千猫-普通.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-05-三千猫-普通.png"
+      },
+      "bytes": 5359778,
+      "sha256": "dbe43e10c2f049a5ebbb07b1c0c6f9cea6c5ef6cc27b92b3cf3c126427873bb2",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-foil-falcons-signature-original-foil",
+      "path": "prints/foil/falcons-signature-original-foil.png",
+      "nameZh": "科隆2026-Falcons-05-三千猫-闪亮.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-05-三千猫-闪亮.png"
+      },
+      "bytes": 5831879,
+      "sha256": "686c33d91800888b268d0026f9a9ab149acb984bd0383f58ad8b20129433a77b",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-holo-falcons-signature-original-holo",
+      "path": "prints/holo/falcons-signature-original-holo.png",
+      "nameZh": "科隆2026-Falcons-05-三千猫-全息.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-05-三千猫-全息.png"
+      },
+      "bytes": 5513790,
+      "sha256": "cca8acf28fcc8cc7da4384795b5312246307440c6036d5ebd6ac020b9e750d54",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-gold-falcons-signature-original-gold",
+      "path": "prints/gold/falcons-signature-original-gold.png",
+      "nameZh": "科隆2026-Falcons-05-三千猫-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-05-三千猫-金色.png"
+      },
+      "bytes": 6128089,
+      "sha256": "f2e9cfbf4fe983d848587d796eca519b671691baed0ff70e5bc40fbb57e71ea9",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-paper-falcons-signature-a-paper",
+      "path": "prints/paper/falcons-signature-a-paper.png",
+      "nameZh": "科隆2026-Falcons-06-签名 A-普通.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-06-签名 A-普通.png"
+      },
+      "bytes": 5337097,
+      "sha256": "f64b90bdb0583792a889f083c6cb3cbfc34db32e10c7b653c386077cf57a2158",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-foil-falcons-signature-a-foil",
+      "path": "prints/foil/falcons-signature-a-foil.png",
+      "nameZh": "科隆2026-Falcons-06-签名 A-闪亮.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-06-签名 A-闪亮.png"
+      },
+      "bytes": 5825937,
+      "sha256": "716cec1de83a6ed7e67a3bfc0f7e0b66bb789afc6d8c6494fb426b8b3874c51c",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-holo-falcons-signature-a-holo",
+      "path": "prints/holo/falcons-signature-a-holo.png",
+      "nameZh": "科隆2026-Falcons-06-签名 A-全息.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-06-签名 A-全息.png"
+      },
+      "bytes": 5493708,
+      "sha256": "3dd970486e667574da6c3a911d2070564be1bc7208cbd6155e8374b0f7cb4483",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-gold-falcons-signature-a-gold",
+      "path": "prints/gold/falcons-signature-a-gold.png",
+      "nameZh": "科隆2026-Falcons-06-签名 A-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-06-签名 A-金色.png"
+      },
+      "bytes": 6145743,
+      "sha256": "726738deab2ae7da166449b4dd167bc566591f40983522e8b2a81d4f1adafb43",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-paper-falcons-signature-b-paper",
+      "path": "prints/paper/falcons-signature-b-paper.png",
+      "nameZh": "科隆2026-Falcons-07-签名 B-普通.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "paper",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-07-签名 B-普通.png"
+      },
+      "bytes": 5314783,
+      "sha256": "3954fac0ef6ccc37518b883d5198072815776040b2d886d7c037a1e60b893017",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-foil-falcons-signature-b-foil",
+      "path": "prints/foil/falcons-signature-b-foil.png",
+      "nameZh": "科隆2026-Falcons-07-签名 B-闪亮.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "foil",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-07-签名 B-闪亮.png"
+      },
+      "bytes": 5791817,
+      "sha256": "5276742207e57abc929f514d80d8c8cf5e03e637988015a73ed5296c867b2daa",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-holo-falcons-signature-b-holo",
+      "path": "prints/holo/falcons-signature-b-holo.png",
+      "nameZh": "科隆2026-Falcons-07-签名 B-全息.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "holo",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-07-签名 B-全息.png"
+      },
+      "bytes": 5474314,
+      "sha256": "9fa09c4210b41e33c2fb510ccb3c9d59f99d406067041621c9c2af348b7fb0be",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "id": "cologne-2026-falcons-prints-gold-falcons-signature-b-gold",
+      "path": "prints/gold/falcons-signature-b-gold.png",
+      "nameZh": "科隆2026-Falcons-07-签名 B-金色.png",
+      "role": "print",
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "subjectType": "signature",
+      "finish": "gold",
+      "origin": {
+        "zip": "个人签名合集/科隆2026-Falcons-28张透明印花.zip",
+        "entry": "科隆2026-Falcons-07-签名 B-金色.png"
+      },
+      "bytes": 6077290,
+      "sha256": "a49aa437d73958f6bd9b392a0252bf8188b56a16af0dc613dc60c913a64f11d9",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "subjects": [
+    {
+      "id": "l4rge",
+      "nameZh": "L4rGE",
+      "aliases": [
+        "连锋"
+      ]
+    },
+    {
+      "id": "signature-a",
+      "nameZh": "签名 A",
+      "aliases": [
+        "A"
+      ]
+    },
+    {
+      "id": "signature-b",
+      "nameZh": "签名 B",
+      "aliases": [
+        "B",
+        "No1Ta"
+      ]
+    },
+    {
+      "id": "signature-c",
+      "nameZh": "3kcat",
+      "aliases": [
+        "签名 C",
+        "C"
+      ]
+    },
+    {
+      "id": "signature-d",
+      "nameZh": "签名 D",
+      "aliases": [
+        "D"
+      ]
+    },
+    {
+      "id": "signature-e",
+      "nameZh": "Reverser",
+      "aliases": [
+        "签名 E",
+        "E"
+      ]
+    },
+    {
+      "id": "signature-original",
+      "nameZh": "三千猫",
+      "aliases": [
+        "专属签名",
+        "原版"
+      ]
+    }
+  ],
+  "scenes": [
+    "falcons"
+  ],
+  "finishes": [
+    "foil",
+    "gold",
+    "holo",
+    "paper"
+  ],
+  "variants": [
+    "linked"
+  ],
+  "references": [],
+  "display": {
+    "id": "falcons",
+    "category": "科隆 2026",
+    "title": "Team Falcons",
+    "subtitle": "7 人签名 · 3 个系列 · 84 张印花",
+    "note": "检视器收录七人的科隆、重燃和浸蓝签名，每系列 28 张。Falcons 十人单排图另收在「个人签名对照」中。",
+    "color": "#1dc89e",
+    "proofRef": {
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-previews-finishes"
+    },
+    "coverRefs": [
+      {
+        "unitId": "cologne-2026-falcons",
+        "assetId": "cologne-2026-falcons-prints-holo-falcons-l4rge-holo"
+      },
+      {
+        "unitId": "cologne-2026-falcons",
+        "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-c-foil"
+      },
+      {
+        "unitId": "cologne-2026-falcons",
+        "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-d-gold"
+      }
+    ],
+    "aliases": [
+      "Cologne",
+      "猎鹰",
+      "个人签名合集",
+      "三系列"
+    ],
+    "editorId": "falcons"
+  },
+  "editorId": "falcons",
+  "prints": [
+    {
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "finish": "paper",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-paper-falcons-l4rge-paper"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "finish": "foil",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-foil-falcons-l4rge-foil"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "finish": "holo",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-holo-falcons-l4rge-holo"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "l4rge",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-l4rge-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "finish": "paper",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-c-paper"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "finish": "foil",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-c-foil"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "finish": "holo",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-c-holo"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-c",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-c-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "finish": "paper",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-d-paper"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "finish": "foil",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-d-foil"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "finish": "holo",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-d-holo"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-d",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-d-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "finish": "paper",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-e-paper"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "finish": "foil",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-e-foil"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "finish": "holo",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-e-holo"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-e",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-e-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "finish": "paper",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-original-paper"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "finish": "foil",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-original-foil"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "finish": "holo",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-original-holo"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-original",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-original-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "finish": "paper",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-a-paper"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "finish": "foil",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-a-foil"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "finish": "holo",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-a-holo"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-a",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-a-gold"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "finish": "paper",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-paper-falcons-signature-b-paper"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "finish": "foil",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-foil-falcons-signature-b-foil"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "finish": "holo",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-holo-falcons-signature-b-holo"
+    },
+    {
+      "scene": "falcons",
+      "subjectId": "signature-b",
+      "finish": "gold",
+      "unitId": "cologne-2026-falcons",
+      "assetId": "cologne-2026-falcons-prints-gold-falcons-signature-b-gold"
+    }
+  ]
+}

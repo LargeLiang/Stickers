@@ -1,0 +1,13 @@
+[
+  {"id":"l4rge","source":"L4rGE","name":"L4rGE","aliases":["连锋"],"variant":"linked"},
+  {"id":"signature-c","source":"C","name":"3kcat","aliases":["签名 C","C"]},
+  {"id":"signature-d","source":"D","name":"签名 D","aliases":["D"]},
+  {"id":"signature-e","source":"E","name":"Reverser","aliases":["签名 E","E"]},
+  {"id":"signature-original","source":"","name":"三千猫","aliases":["专属签名","原版"]},
+  {"id":"signature-a","source":"A","name":"签名 A","aliases":["A"]},
+  {"id":"signature-b","source":"B","name":"签名 B","aliases":["B","No1Ta"]},
+  {"id":"signature-f","source":"F","name":"feng","aliases":["签名 F","F"]},
+  {"id":"signature-g","source":"G","name":"apostata","aliases":["签名 G","G"]},
+  {"id":"signature-h","source":"H","name":"签名 H","aliases":["H"]},
+  {"id":"a1gae","source":"A1gae","name":"A1gae","aliases":[]}
+]

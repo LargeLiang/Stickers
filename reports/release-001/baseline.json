@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "review-01",
+  "status": "archived",
+  "captured": "2026-12-28T17:11:19Z",
+  "freeBytes": 63800598528,
+  "groups": 14,
+  "count": 239,
+  "bytes": 3782256977,
+  "formats": {
+    "ZIP": 31,
+    "HTML": 13,
+    "PNG": 189,
+    "GIF": 1,
+    "SVG": 5
+  },
+  "entries": 802,
+  "roles": {
+    "viewers": 12,
+    "replay": 1,
+    "generatedEditors": 10,
+    "rootViewer": true
+  },
+  "previousBaseline": {
+    "count": 237,
+    "added": [
+      "成品/个人签名合集/个人对照图/双排对照图-11张-重燃与浸蓝.zip",
+      "成品/个人签名合集/个人对照图/重燃与浸蓝/11-A1gae-重燃与浸蓝.png"
+    ],
+    "changed": []
+  },
+  "archiveSha256": "b7fd7d3d66753d3925c267b582d0faaecf58a4f8cb32da259d04ab30095aef34"
+}
